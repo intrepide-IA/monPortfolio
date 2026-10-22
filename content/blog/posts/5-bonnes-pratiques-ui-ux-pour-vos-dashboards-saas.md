@@ -5,7 +5,7 @@ date: "2026-04-09"
 excerpt: "Découvrez 5 bonnes pratiques UI/UX pour créer des dashboards SaaS clairs, intuitifs et efficaces, adaptés aux besoins des utilisateurs et aux contraintes des produits digitaux."
 coverImage: "/content/blog/images/5-bonnes-pratiques-ui-ux-pour-vos-dashboards-saas-cover.jpg"
 lang: "fr"
-published: false
+published: true
 ---
 
 ## Contexte

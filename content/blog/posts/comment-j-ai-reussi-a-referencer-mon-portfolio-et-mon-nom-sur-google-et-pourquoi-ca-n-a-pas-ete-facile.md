@@ -5,7 +5,7 @@ date: "2026-04-05"
 excerpt: "Après plusieurs tentatives, j’ai enfin réussi à faire apparaître mon portfolio et mon nom sur Google. Un parcours loin d’être simple, entre erreurs, apprentissages et premières victoires SEO."
 coverImage: "/content/blog/images/comment-j-ai-reussi-a-referencer-mon-portfolio-et-mon-nom-sur-google-et-pourquoi-ca-n-a-pas-ete-facile-cover.jpg"
 lang: "fr"
-published: false
+published: true
 ---
 
 ## Contexte

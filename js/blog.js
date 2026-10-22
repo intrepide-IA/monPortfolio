@@ -128,20 +128,21 @@
         return res.text().then((raw) => ({ raw, post }));
       })
       .then(({ raw, post }) => {
+        // Le manifeste (généré depuis le frontmatter YAML) fait foi ; meta = repli
         const { meta, body } = parseFrontmatter(raw);
-        const title = meta.title || post.title;
-        const desc = meta.excerpt || post.excerpt || "";
+        const title = post.title || meta.title;
+        const desc = post.excerpt || meta.excerpt || "";
         const fullTitle = title + " | Blog — Imdad ADENON";
         
         if (titleEl) titleEl.textContent = title;
-        if (dateEl) dateEl.textContent = formatDate(meta.date || post.date);
+        if (dateEl) dateEl.textContent = formatDate(post.date || meta.date);
         
         // Mise à jour des Meta classiques
         if (metaDesc) metaDesc.setAttribute("content", desc);
         if (metaTitle) metaTitle.setAttribute("content", fullTitle);
         document.title = fullTitle;
 
-        const cover = meta.coverImage || post.coverImage || "/assets/images/preview.png";
+        const cover = post.coverImage || meta.coverImage || "/assets/images/preview.png";
         
         // URL absolue pour les robots
         const baseUrl = window.location.origin;

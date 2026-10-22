@@ -1,0 +1,356 @@
+# Admin du portfolio (Sveltia CMS) — https://imdadadenon.vercel.app/admin/
+# Chaque « Publier » crée un commit sur GitHub → Vercel redéploie (~1 min).
+# Connexion : « Sign in with Token » + jeton GitHub (accès en écriture à ce dépôt).
+
+backend:
+  name: github
+  repo: intrepide-IA/monPortfolio
+  branch: main
+  commit_messages:
+    create: "admin: ajoute {{collection}} « {{slug}} »"
+    update: "admin: met à jour {{collection}} « {{slug}} »"
+    delete: "admin: supprime {{collection}} « {{slug}} »"
+    uploadMedia: "admin: ajoute l'image {{path}}"
+    deleteMedia: "admin: supprime l'image {{path}}"
+
+media_folder: assets/images
+public_folder: /assets/images
+
+site_url: https://imdadadenon.vercel.app
+display_url: https://imdadadenon.vercel.app
+locale: fr
+
+# ---------------------------------------------------------------------------
+# Champs réutilisés (ancres YAML)
+# ---------------------------------------------------------------------------
+x-case-study-lang: &case_study_lang
+  - { name: context, label: Contexte, widget: text, required: false }
+  - { name: problem, label: Problème, widget: text, required: false }
+  - { name: solution, label: Solution, widget: text, required: false }
+  - { name: design, label: Design, widget: text, required: false }
+  - { name: results, label: Résultats, widget: text, required: false }
+
+x-case-study: &case_study
+  name: caseStudy
+  label: Étude de cas
+  widget: object
+  required: false
+  collapsed: true
+  fields:
+    - { name: fr, label: Français, widget: object, fields: *case_study_lang }
+    - { name: en, label: English, widget: object, fields: *case_study_lang }
+
+x-impact: &impact
+  name: impact
+  label: Impact (affiché pour les projets récents)
+  widget: object
+  required: false
+  collapsed: true
+  fields:
+    - { name: fr, label: Français, widget: list, field: { name: item, label: Point, widget: string } }
+    - { name: en, label: English, widget: list, field: { name: item, label: Point, widget: string } }
+
+x-color: &color
+  name: categoryColor
+  label: Couleur de la catégorie
+  widget: select
+  default: blue
+  options: [blue, green, purple, pink, orange, yellow, red, cyan]
+
+x-status: &status
+  name: status
+  label: Statut
+  widget: select
+  default: completed
+  hint: "« in-development » affiche le libellé de statut traduit sur la carte."
+  options:
+    - { label: Terminé, value: completed }
+    - { label: En ligne, value: online }
+    - { label: En développement, value: in-development }
+    - { label: Privé, value: private }
+
+x-designer-translation: &designer_translation
+  - { name: description, label: Description, widget: text }
+  - { name: categoryLabel, label: Libellé de catégorie, widget: string }
+  - { name: status, label: Libellé de statut, widget: string, required: false }
+
+x-dev-translation: &dev_translation
+  - { name: description, label: Description, widget: text }
+  - { name: categoryLabel, label: Libellé de catégorie, widget: string }
+  - { name: status, label: Libellé de statut, widget: string, required: false }
+  - { name: technologies, label: Technologies, widget: list, required: false, field: { name: tech, label: Techno, widget: string } }
+
+x-designer-project: &designer_project
+  - { name: id, label: Identifiant (unique, sans espaces), widget: string, pattern: ['^[a-z0-9-]+$', 'minuscules, chiffres et tirets uniquement'] }
+  - { name: name, label: Nom du projet, widget: string }
+  - { name: category, label: Catégorie (code), widget: string, hint: "ex. saas-platform, fintech, e-commerce" }
+  - *color
+  - { name: image, label: Image, widget: image, hint: "PNG/JPG/WebP — compressez avant (idéalement < 500 Ko)" }
+  - { name: figmaLink, label: Lien Figma, widget: string, required: false }
+  - { name: websiteLink, label: Lien du site, widget: string, required: false }
+  - *status
+  - *impact
+  - name: translations
+    label: Textes
+    widget: object
+    fields:
+      - { name: fr, label: Français, widget: object, fields: *designer_translation }
+      - { name: en, label: English, widget: object, fields: *designer_translation }
+  - *case_study
+
+x-dev-project: &dev_project
+  - { name: id, label: Identifiant (unique, sans espaces), widget: string, pattern: ['^[a-z0-9-]+$', 'minuscules, chiffres et tirets uniquement'] }
+  - { name: name, label: Nom du projet, widget: string }
+  - { name: category, label: Catégorie (code), widget: string, hint: "ex. web-application, mobile-application" }
+  - *color
+  - { name: image, label: Image, widget: image, hint: "PNG/JPG/WebP — compressez avant (idéalement < 500 Ko)" }
+  - { name: demoLink, label: Lien démo, widget: string, required: false }
+  - { name: githubLink, label: Lien GitHub, widget: string, required: false }
+  - *status
+  - *impact
+  - name: translations
+    label: Textes
+    widget: object
+    fields:
+      - { name: fr, label: Français, widget: object, fields: *dev_translation }
+      - { name: en, label: English, widget: object, fields: *dev_translation }
+  - *case_study
+
+x-fr-en-title-subtitle: &title_subtitle
+  - { name: title, label: Titre, widget: string }
+  - { name: subtitle, label: Sous-titre, widget: string, required: false }
+
+x-fr-en-title-desc: &title_desc
+  - { name: title, label: Titre, widget: string }
+  - { name: desc, label: Description, widget: text }
+
+# ---------------------------------------------------------------------------
+collections:
+  - name: projets
+    label: Projets
+    icon: work
+    files:
+      - name: designer
+        label: Portfolio designer (accueil)
+        file: data/projects.json
+        format: json
+        fields:
+          - name: recentProjects
+            label: Projets récents (mis en avant)
+            label_singular: projet récent
+            widget: list
+            collapsed: true
+            summary: "{{fields.name}}"
+            fields: *designer_project
+          - name: allProjects
+            label: Tous les projets
+            label_singular: projet
+            widget: list
+            collapsed: true
+            summary: "{{fields.name}}"
+            fields: *designer_project
+
+      - name: developpeur
+        label: Portfolio développeur (/developer)
+        file: data/projects-dev.json
+        format: json
+        fields:
+          - name: recentProjects
+            label: Projets récents (mis en avant)
+            label_singular: projet récent
+            widget: list
+            collapsed: true
+            summary: "{{fields.name}}"
+            fields: *dev_project
+          - name: allProjects
+            label: Tous les projets
+            label_singular: projet
+            widget: list
+            collapsed: true
+            summary: "{{fields.name}}"
+            fields: *dev_project
+
+  - name: site
+    label: Contenu du site
+    icon: web
+    files:
+      - name: contenu
+        label: Accueil, services, témoignages…
+        file: data/site-content.json
+        format: json
+        fields:
+          - { name: _readme, widget: hidden }
+          - name: seo
+            label: SEO
+            widget: object
+            collapsed: true
+            fields:
+              - { name: canonical, label: URL canonique, widget: string }
+              - { name: extraKeywords, label: Mots-clés, widget: text }
+          - name: hero
+            label: En-tête (hero)
+            widget: object
+            collapsed: true
+            fields:
+              - name: fr
+                label: Français
+                widget: object
+                fields: &hero_lang
+                  - { name: badge, label: Badge, widget: string }
+                  - { name: nameLine, label: Nom, widget: string }
+                  - { name: role, label: Rôle, widget: string }
+                  - { name: tagline, label: Accroche, widget: text }
+                  - { name: ctaProjects, label: Bouton projets, widget: string }
+                  - { name: ctaDiscuss, label: Bouton contact, widget: string }
+                  - { name: ctaWhatsapp, label: Bouton WhatsApp, widget: string }
+                  - { name: ctaCalendly, label: Bouton Calendly, widget: string }
+                  - { name: ctaCv, label: Bouton CV, widget: string }
+              - { name: en, label: English, widget: object, fields: *hero_lang }
+              - { name: whatsappUrl, label: Lien WhatsApp, widget: string }
+              - { name: calendlyUrl, label: Lien Calendly (vide = bouton masqué), widget: string, required: false }
+              - { name: cvPath, label: Chemin du CV, widget: string }
+          - name: trust
+            label: Ils me font confiance
+            widget: object
+            collapsed: true
+            fields:
+              - name: fr
+                label: Français
+                widget: object
+                fields: &trust_lang
+                  - { name: title, label: Titre, widget: string }
+                  - { name: subtitle, label: Sous-titre, widget: string }
+                  - { name: fallback, label: Texte de repli, widget: string }
+              - { name: en, label: English, widget: object, fields: *trust_lang }
+              - name: items
+                label: Logos
+                label_singular: logo
+                widget: list
+                collapsed: true
+                summary: "{{fields.name}}"
+                fields:
+                  - { name: name, label: Nom, widget: string }
+                  - { name: url, label: Site, widget: string, required: false }
+                  - { name: logo, label: Logo, widget: image }
+                  - name: description
+                    label: Description
+                    widget: object
+                    fields:
+                      - { name: fr, label: Français, widget: string, required: false }
+                      - { name: en, label: English, widget: string, required: false }
+          - name: specializations
+            label: Spécialisations
+            widget: object
+            collapsed: true
+            fields:
+              - { name: fr, label: Français, widget: object, fields: [{ name: title, label: Titre, widget: string }] }
+              - { name: en, label: English, widget: object, fields: [{ name: title, label: Titre, widget: string }] }
+              - name: tags
+                label: Tags
+                widget: list
+                summary: "{{fields.fr}}"
+                fields:
+                  - { name: fr, label: Français, widget: string }
+                  - { name: en, label: English, widget: string }
+          - name: method
+            label: Méthode
+            widget: object
+            collapsed: true
+            fields:
+              - { name: fr, label: Français, widget: object, fields: *title_subtitle }
+              - { name: en, label: English, widget: object, fields: *title_subtitle }
+              - name: steps
+                label: Étapes
+                label_singular: étape
+                widget: list
+                collapsed: true
+                summary: "{{fields.fr.title}}"
+                fields:
+                  - { name: icon, label: Icône (Font Awesome), widget: string }
+                  - { name: fr, label: Français, widget: object, fields: *title_desc }
+                  - { name: en, label: English, widget: object, fields: *title_desc }
+          - name: services
+            label: Services
+            widget: object
+            collapsed: true
+            fields:
+              - { name: fr, label: Français, widget: object, fields: *title_subtitle }
+              - { name: en, label: English, widget: object, fields: *title_subtitle }
+              - name: items
+                label: Services
+                label_singular: service
+                widget: list
+                collapsed: true
+                summary: "{{fields.fr.title}}"
+                fields:
+                  - { name: icon, label: Icône (Font Awesome), widget: string }
+                  - { name: fr, label: Français, widget: object, fields: *title_desc }
+                  - { name: en, label: English, widget: object, fields: *title_desc }
+          - name: testimonials
+            label: Témoignages
+            widget: object
+            collapsed: true
+            fields:
+              - { name: fr, label: Français, widget: object, fields: *title_subtitle }
+              - { name: en, label: English, widget: object, fields: *title_subtitle }
+              - name: items
+                label: Avis
+                label_singular: avis
+                widget: list
+                collapsed: true
+                summary: "{{fields.fr.author}}"
+                fields:
+                  - { name: rating, label: Note (1-5), widget: number, value_type: int, min: 1, max: 5, default: 5 }
+                  - name: fr
+                    label: Français
+                    widget: object
+                    fields: &testimonial_lang
+                      - { name: quote, label: Citation, widget: text }
+                      - { name: author, label: Auteur, widget: string }
+                      - { name: role, label: Rôle / entreprise, widget: string }
+                  - { name: en, label: English, widget: object, fields: *testimonial_lang }
+          - name: contactExtras
+            label: Contact
+            widget: object
+            collapsed: true
+            fields:
+              - name: fr
+                label: Français
+                widget: object
+                fields: &contact_lang
+                  - { name: privacy, label: Mention confidentialité, widget: text }
+                  - { name: ctaBar, label: Bandeau d'appel, widget: string }
+              - { name: en, label: English, widget: object, fields: *contact_lang }
+          - name: jsonLd
+            label: Données structurées (Google)
+            widget: object
+            collapsed: true
+            fields:
+              - { name: jobTitle, label: Métier, widget: string }
+              - { name: descriptionFr, label: Description FR, widget: text }
+              - { name: descriptionEn, label: Description EN, widget: text }
+              - { name: knowsAbout, label: Compétences, widget: list, field: { name: skill, label: Compétence, widget: string } }
+
+  - name: blog
+    label: Blog
+    label_singular: article
+    icon: article
+    folder: content/blog/posts
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    identifier_field: title
+    slug: "{{title}}"
+    summary: "{{title}} — {{date}}"
+    sortable_fields: [date, title]
+    media_folder: /content/blog/images
+    public_folder: /content/blog/images
+    fields:
+      - { name: title, label: Titre, widget: string }
+      - { name: date, label: Date, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
+      - { name: excerpt, label: Résumé (liste + Google), widget: text }
+      - { name: coverImage, label: Image de couverture, widget: image, required: false }
+      - { name: lang, widget: hidden, default: fr }
+      - { name: published, label: Publié, widget: boolean, default: false, hint: "Décoché = brouillon invisible sur le site" }
+      - { name: body, label: Contenu, widget: markdown }

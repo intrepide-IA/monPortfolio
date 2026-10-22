@@ -46,7 +46,7 @@
       {
         "name": "Niyi Expertise",
         "url": "https://niyiexpertise.com/home",
-        "logo": "./assets/images/niyiexpertise.jpg",
+        "logo": "/assets/images/niyiexpertise.jpg",
         "description": {
           "fr": "",
           "en": ""
@@ -55,7 +55,7 @@
       {
         "name": "Sadelins",
         "url": "https://sadelins.com/",
-        "logo": "./assets/images/sadelins.png",
+        "logo": "/assets/images/sadelins.png",
         "description": {
           "fr": "",
           "en": ""
@@ -64,7 +64,7 @@
       {
         "name": "Suprizs",
         "url": "https://suprizs.com/",
-        "logo": "./assets/images/suprizs.png",
+        "logo": "/assets/images/suprizs.png",
         "description": {
           "fr": "",
           "en": ""
@@ -73,7 +73,7 @@
       {
         "name": "Scanr",
         "url": "https://scanr.site/",
-        "logo": "./assets/images/scanr.png",
+        "logo": "/assets/images/scanr.png",
         "description": {
           "fr": "",
           "en": ""
@@ -82,7 +82,7 @@
       {
         "name": "PromoRadio",
         "url": "https://promoradio.africa/",
-        "logo": "./assets/images/promoradiologo.png",
+        "logo": "/assets/images/promoradiologo.png",
         "description": {
           "fr": "",
           "en": ""
@@ -177,11 +177,11 @@
   "testimonials": {
     "fr": {
       "title": "Témoignages",
-      "subtitle": "Retours clients — remplacez par de vrais avis lorsque vous les avez."
+      "subtitle": "Ce que retiennent les équipes avec lesquelles j’ai travaillé."
     },
     "en": {
       "title": "Testimonials",
-      "subtitle": "Client feedback—replace with real quotes when available."
+      "subtitle": "What the teams I’ve worked with say about our collaboration."
     },
     "items": [
       {

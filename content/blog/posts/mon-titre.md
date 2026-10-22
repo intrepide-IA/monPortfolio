@@ -2,10 +2,10 @@
 title: "Le design de produits digitaux au Bénin"
 slug: mon-titre
 date: "2026-04-03"
-excerpt: "Design UI/UX et product design : Mon titre"
+excerpt: "Pourquoi le design de produits digitaux devient stratégique au Bénin, et trois recommandations pour concevoir des interfaces claires, accessibles et crédibles."
 coverImage: "https://img.freepik.com/free-photo/jolly-tech-savvy-woman-engaging-with-multimedia-dashboards-displays-showcasing-power-technology_482257-136403.jpg?t=st=1775252150~exp=1775255750~hmac=da3f278215f3769648da51e0e2ed0ef54941e96208277e3c7eca06d6ff1757e6&w=1480"
 lang: "fr"
-published: false
+published: true
 ---
 
 ## Contexte

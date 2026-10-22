@@ -4,7 +4,7 @@
       "slug": "5-bonnes-pratiques-ui-ux-pour-vos-dashboards-saas",
       "title": "5 bonnes pratiques UI/UX pour vos dashboards SaaS",
       "date": "2026-04-09",
-      "excerpt": "Le design de produits digitaux au Bénin et en Afrique de l’Ouest prend une place croissante : startups, PME et institutions cherchent des interfaces claires, accessibles et crédibles. Cet article pose les bases d’une…",
+      "excerpt": "Découvrez 5 bonnes pratiques UI/UX pour créer des dashboards SaaS clairs, intuitifs et efficaces, adaptés aux besoins des utilisateurs et aux contraintes des produits digitaux.",
       "coverImage": "/content/blog/images/5-bonnes-pratiques-ui-ux-pour-vos-dashboards-saas-cover.jpg",
       "lang": "fr",
       "published": true
@@ -13,7 +13,7 @@
       "slug": "comment-j-ai-reussi-a-referencer-mon-portfolio-et-mon-nom-sur-google-et-pourquoi-ca-n-a-pas-ete-facile",
       "title": "Comment j’ai réussi à référencer mon portfolio et mon nom sur Google (et pourquoi ça n’a pas été facile)",
       "date": "2026-04-05",
-      "excerpt": "Le design de produits digitaux au Bénin et en Afrique de l’Ouest prend une place croissante : startups, PME et institutions cherchent des interfaces claires, accessibles et crédibles. Cet article pose les bases d’une…",
+      "excerpt": "Après plusieurs tentatives, j’ai enfin réussi à faire apparaître mon portfolio et mon nom sur Google. Un parcours loin d’être simple, entre erreurs, apprentissages et premières victoires SEO.",
       "coverImage": "/content/blog/images/comment-j-ai-reussi-a-referencer-mon-portfolio-et-mon-nom-sur-google-et-pourquoi-ca-n-a-pas-ete-facile-cover.jpg",
       "lang": "fr",
       "published": true
@@ -28,20 +28,20 @@
       "published": true
     },
     {
-      "slug": "mon-titre",
-      "title": "Le design de produits digitaux au Bénin",
+      "slug": "mon-titre-d-article-seo",
+      "title": "Concevoir un produit digital efficace en UI/UX : guide pour startups et PME",
       "date": "2026-04-03",
-      "excerpt": "Design UI/UX et product design : Mon titre",
-      "coverImage": "https://img.freepik.com/free-photo/jolly-tech-savvy-woman-engaging-with-multimedia-dashboards-displays-showcasing-power-technology_482257-136403.jpg?t=st=1775252150~exp=1775255750~hmac=da3f278215f3769648da51e0e2ed0ef54941e96208277e3c7eca06d6ff1757e6&w=1480",
+      "excerpt": "Au Bénin et en Afrique de l’Ouest, la demande en produits digitaux performants explose. Startups, PME et institutions recherchent des interfaces simples, fiables et orientées utilisateur. Voici les bases d’une approche UI/UX efficace.",
+      "coverImage": "https://img.freepik.com/free-photo/representations-user-experience-interface-design_23-2150104491.jpg?t=st=1775252274~exp=1775255874~hmac=d75d70999980ac6034d58533a68500542c25cff05eb2984112cfa34e329c7762&w=1480",
       "lang": "fr",
       "published": true
     },
     {
-      "slug": "mon-titre-d-article-seo",
-      "title": "Concevoir un produit digital efficace en UI/UX : guide pour startups et PME",
+      "slug": "mon-titre",
+      "title": "Le design de produits digitaux au Bénin",
       "date": "2026-04-03",
-      "excerpt": "Le design de produits digitaux au Bénin et en Afrique de l’Ouest prend une place croissante : startups, PME et institutions cherchent des interfaces claires, accessibles et crédibles. Cet article pose les bases d’une…",
-      "coverImage": "https://img.freepik.com/free-photo/representations-user-experience-interface-design_23-2150104491.jpg?t=st=1775252274~exp=1775255874~hmac=d75d70999980ac6034d58533a68500542c25cff05eb2984112cfa34e329c7762&w=1480",
+      "excerpt": "Pourquoi le design de produits digitaux devient stratégique au Bénin, et trois recommandations pour concevoir des interfaces claires, accessibles et crédibles.",
+      "coverImage": "https://img.freepik.com/free-photo/jolly-tech-savvy-woman-engaging-with-multimedia-dashboards-displays-showcasing-power-technology_482257-136403.jpg?t=st=1775252150~exp=1775255750~hmac=da3f278215f3769648da51e0e2ed0ef54941e96208277e3c7eca06d6ff1757e6&w=1480",
       "lang": "fr",
       "published": true
     }
