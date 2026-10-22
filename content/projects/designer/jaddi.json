@@ -1,0 +1,37 @@
+{
+  "name": "JADDI",
+  "featured": false,
+  "order": 170,
+  "category": "website",
+  "categoryColor": "blue",
+  "image": "/assets/images/jaddi.png",
+  "figmaLink": "https://www.figma.com/proto/jwzxkzQ7TDBxhRLB6SfrzE/projet-JADDI?page-id=0%3A1&node-id=1-2&p=f&viewport=461%2C229%2C0.03&t=rDwP1Q77AX8Hhck0-1&scaling=scale-down&content-scaling=fixed",
+  "websiteLink": "https://jaddi-benin.org/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Une organisation engagée dans la promotion de l'écotourisme, la gestion durable de l'environnement, le soutien aux femmes et aux jeunes, ainsi que le développement des communautés locales.",
+      "categoryLabel": "Site web"
+    },
+    "en": {
+      "description": "An organization committed to promoting ecotourism, sustainable environmental management, supporting women and youth, and developing local communities.",
+      "categoryLabel": "Website"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Site institutionnel pour une ONG (écotourisme, environnement, communautés).",
+      "problem": "Structurer beaucoup d’axes d’action sans noyer le visiteur.",
+      "solution": "Architecture par piliers, pages dédiées, appels au soutien visibles.",
+      "design": "Visuels nature, hiérarchie claire, sections respirantes.",
+      "results": "Message associatif plus lisible et parcours vers le contact simplifié."
+    },
+    "en": {
+      "context": "Institutional site for an NGO (ecotourism, environment, communities).",
+      "problem": "Structure many action areas without overwhelming visitors.",
+      "solution": "Pillar-based IA, dedicated pages, visible support CTAs.",
+      "design": "Nature visuals, clear hierarchy, airy sections.",
+      "results": "Clearer NGO message and simpler path to contact."
+    }
+  }
+}

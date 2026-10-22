@@ -1,0 +1,49 @@
+{
+  "name": "KOWO Web",
+  "featured": true,
+  "order": 10,
+  "category": "admin-dashboard",
+  "categoryColor": "purple",
+  "image": "/assets/images/kowoweb.png",
+  "demoLink": "https://kowo.vercel.app/",
+  "githubLink": null,
+  "status": "completed",
+  "impact": {
+    "fr": [
+      "Digitalisation du processus d’analyse des demandes de financement",
+      "Optimisation du workflow entre banques et institutions de microfinance"
+    ],
+    "en": [
+      "Digitization of financing request analysis",
+      "Optimized workflow between banks and microfinance institutions"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "KOWO Web est le dashboard web développé pour permettre aux banques et institutions de microfinance d’analyser les demandes de financement provenant de l’application mobile KOWO.",
+      "categoryLabel": "Dashboard administratif",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "KOWO Web is the web dashboard developed for banks and microfinance institutions to analyze financing requests submitted through the KOWO mobile application.",
+      "categoryLabel": "Admin dashboard",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Le projet nécessitait une interface web dédiée aux institutions financières pour le traitement des demandes.",
+      "problem": "Absence d’un outil centralisé permettant d’analyser efficacement les dossiers de financement.",
+      "solution": "Développement frontend d’un dashboard de gestion et d’analyse des demandes.",
+      "design": "Développement de l’interface en React JSX avec un accent sur l’ergonomie, la lisibilité des données et la productivité.",
+      "results": "Dashboard fonctionnel facilitant l’analyse et le suivi des demandes de financement."
+    },
+    "en": {
+      "context": "The project required a dedicated web interface for financial institutions to process funding requests.",
+      "problem": "Lack of a centralized tool to efficiently review financing applications.",
+      "solution": "Frontend development of a management and analysis dashboard.",
+      "design": "React JSX interface development focused on usability, data readability and productivity.",
+      "results": "Functional dashboard simplifying financing request analysis and monitoring."
+    }
+  }
+}

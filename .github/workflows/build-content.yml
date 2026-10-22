@@ -1,0 +1,40 @@
+# Quand un projet ou un article est ajouté/modifié (ex. depuis /admin),
+# régénère les fichiers lus par le site et les commit :
+#   content/projects/** → data/projects.json, data/projects-dev.json
+#   content/blog/posts/** → data/blog-manifest.json
+name: Build content
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/projects/**"
+      - "content/blog/posts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save yaml@2
+      - run: node scripts/build-projects.mjs
+      - run: node scripts/build-blog-manifest.mjs
+      - name: Commit si quelque chose a changé
+        run: |
+          FILES="data/projects.json data/projects-dev.json data/blog-manifest.json"
+          if git diff --quiet -- $FILES; then
+            echo "Déjà à jour"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add $FILES
+          git commit -m "chore(content): régénère projets et manifeste du blog"
+          git push

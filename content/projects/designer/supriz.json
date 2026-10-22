@@ -1,0 +1,39 @@
+{
+  "name": "SUPRIZ",
+  "featured": false,
+  "order": 40,
+  "category": "event-platform",
+  "categoryColor": "pink",
+  "image": "/assets/images/supriz.png",
+  "figmaLink": "https://www.figma.com/proto/101tXnRL1j8ug7vqxYkC7q/message-supriz?page-id=4%3A21&node-id=12341-5042&p=f&viewport=1058%2C863%2C0.04&t=Yv6ASbpOZXW2i8Sg-1&scaling=min-zoom&content-scaling=fixed",
+  "websiteLink": "https://suprizs.com/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Supriz est une plateforme dédiée à la création de surprises personnalisées pour des événements comme les anniversaires, mariages ou célébrations, afin de rendre chaque moment inoubliable.",
+      "categoryLabel": "Plateforme événementielle",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "Supriz is a platform designed to create personalized surprises for events such as birthdays, weddings, and celebrations, making every moment truly memorable.",
+      "categoryLabel": "Event platform",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Plateforme d’événements et de surprises personnalisées.",
+      "problem": "Parcours de création d’événement à simplifier et à rendre rassurant.",
+      "solution": "Parcours guidé, étapes claires, feedback visuel sur les choix.",
+      "design": "UI cohérente sur les flux clés, états vides et confirmations.",
+      "results": "Parcours plus fluide et image de marque renforcée."
+    },
+    "en": {
+      "context": "Event platform for personalized surprises.",
+      "problem": "Event creation flow to simplify and make reassuring.",
+      "solution": "Guided journey, clear steps, visual feedback on choices.",
+      "design": "Consistent UI on key flows, empty states and confirmations.",
+      "results": "Smoother flow and stronger brand perception."
+    }
+  }
+}

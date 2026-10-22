@@ -1,0 +1,49 @@
+{
+  "name": "Locagest Pro",
+  "featured": false,
+  "order": 10,
+  "category": "mobile-application",
+  "categoryColor": "green",
+  "image": "/assets/images/locagest-pro.png",
+  "demoLink": null,
+  "githubLink": null,
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Application mobile développée en Flutter avec une base de données SQLite locale. Elle permet de gérer les loyers, la consommation d’électricité et les informations des locataires dans une maison standard, sans connexion internet.",
+      "categoryLabel": "Application Mobile",
+      "status": "En production",
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "SQLite"
+      ]
+    },
+    "en": {
+      "description": "Mobile application developed with Flutter using a local SQLite database. It manages rent payments, electricity consumption and tenant records for a standard household, fully offline.",
+      "categoryLabel": "Mobile Application",
+      "status": "In production",
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "SQLite"
+      ]
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "App Flutter hors-ligne pour gestion locative et énergie dans une maison.",
+      "problem": "Fiabilité des données sans réseau, saisies simples pour un usage quotidien.",
+      "solution": "SQLite local, écrans par cas d’usage (loyer, électricité, fiches locataires), validations.",
+      "design": "Flutter, state management adapté, modèle de données normalisé.",
+      "results": "Usage terrain sans dépendance réseau ; base de données cohérente sur le long terme."
+    },
+    "en": {
+      "context": "Offline Flutter app for rent and energy management in a household.",
+      "problem": "Data reliability offline and simple daily inputs.",
+      "solution": "Local SQLite, screens per use case (rent, power, tenant records), validation.",
+      "design": "Flutter, appropriate state management, normalized data model.",
+      "results": "Field use without network dependency; consistent long-term database."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "KILOFREE",
+  "featured": false,
+  "order": 90,
+  "category": "mobile-application",
+  "categoryColor": "green",
+  "image": "/assets/images/kilofree.png",
+  "figmaLink": "https://www.figma.com/proto/hu3ZasIuu2xLSxhI827QhA/KiloFree?page-id=2%3A309&node-id=526-3431&p=f&viewport=444%2C82%2C0.03&t=2BP3zcsI8wzsi3ME-1&scaling=scale-down&content-scaling=fixed",
+  "websiteLink": "https://kilofree.com/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "KiloFree est une application mobile française qui met en relation voyageurs et expéditeurs pour vendre ou acheter de l’espace libre dans les bagages. Publiez une offre, trouvez votre correspondance et concluez en toute simplicité.",
+      "categoryLabel": "Application mobile",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "KiloFree is a French mobile app connecting travelers and shippers to sell or buy unused baggage space. Post an offer, find your match, and complete your deal effortlessly.",
+      "categoryLabel": "Mobile application",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "App mobile — mise en relation voyageurs / expéditeurs.",
+      "problem": "Parcours d’offre et de recherche à rendre fluide sur petit écran.",
+      "solution": "Écrans priorisés, états vides, feedback utilisateur.",
+      "design": "Prototype navigable, composants mobiles, accessibilité de base.",
+      "results": "Expérience plus directe pour publier et trouver une correspondance."
+    },
+    "en": {
+      "context": "Mobile app connecting travelers and shippers.",
+      "problem": "Offer and search flows had to feel smooth on small screens.",
+      "solution": "Prioritized screens, empty states, user feedback.",
+      "design": "Clickable prototype, mobile components, basic accessibility.",
+      "results": "More straightforward publish-and-match experience."
+    }
+  }
+}

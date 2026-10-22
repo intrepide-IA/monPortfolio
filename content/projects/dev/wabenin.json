@@ -1,0 +1,51 @@
+{
+  "name": "WABENIN",
+  "featured": false,
+  "order": 20,
+  "category": "web-platform",
+  "categoryColor": "purple",
+  "image": "/assets/images/wabenin.png",
+  "demoLink": null,
+  "githubLink": null,
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Plateforme web développée avec React JSX et Laravel permettant de découvrir des sites touristiques au Bénin et de participer à des événements culturels. Projet réalisé comme travail de soutenance.",
+      "categoryLabel": "Plateforme Web",
+      "status": "En ligne",
+      "technologies": [
+        "React",
+        "JavaScript",
+        "Laravel",
+        "MySQL"
+      ]
+    },
+    "en": {
+      "description": "Web platform built with React JSX and Laravel that allows users to explore tourist locations in Benin and participate in cultural events. Developed as a graduation project.",
+      "categoryLabel": "Web Platform",
+      "status": "Online",
+      "technologies": [
+        "React",
+        "JavaScript",
+        "Laravel",
+        "MySQL"
+      ]
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Plateforme full-stack (React + API Laravel) pour le tourisme et les événements au Bénin.",
+      "problem": "Séparer clairement front SPA et back API, gérer auth et données métier.",
+      "solution": "API REST Laravel, front React consommant les endpoints, schéma MySQL relationnel.",
+      "design": "Architecture en couches, formulaires et listes optimisés pour la lecture.",
+      "results": "Projet de soutenance livré avec parcours découverte / événements fonctionnel."
+    },
+    "en": {
+      "context": "Full-stack platform (React + Laravel API) for tourism and events in Benin.",
+      "problem": "Clear separation of SPA front and API back, auth and domain data.",
+      "solution": "Laravel REST API, React front consuming endpoints, relational MySQL schema.",
+      "design": "Layered architecture, forms and lists optimized for readability.",
+      "results": "Graduation project delivered with working discovery / event flows."
+    }
+  }
+}

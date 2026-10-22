@@ -1,0 +1,39 @@
+{
+  "name": "PROMORADIO",
+  "featured": false,
+  "order": 110,
+  "category": "music-promotion",
+  "categoryColor": "pink",
+  "image": "/assets/images/promoradio.png",
+  "figmaLink": "https://www.figma.com/proto/nz2ePplRHqoKSxuzBett50/PromoRadio?page-id=0%3A1&node-id=177-684&p=f&viewport=212%2C104%2C0.05&t=vPlye6YuAnoCdL1b-1&scaling=scale-down-width&content-scaling=fixed",
+  "websiteLink": "https://promoradio.africa/",
+  "status": "online",
+  "translations": {
+    "fr": {
+      "description": "PromoRadion est une plateforme destinée aux talents émergents de la musique, leur permettant de promouvoir leurs œuvres sur les radios partenaires via un abonnement flexible et accessible.",
+      "categoryLabel": "Plateforme musicale",
+      "status": "en développement"
+    },
+    "en": {
+      "description": "PromoRadion is a platform designed for emerging music artists, helping them promote their work on partner radio stations through a simple and affordable subscription system.",
+      "categoryLabel": "Music platform",
+      "status": "in development"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Plateforme de promotion musicale pour artistes émergents et radios partenaires.",
+      "problem": "Expliquer l’offre d’abonnement et le dépôt de titres sans complexifier l’interface.",
+      "solution": "Onboarding artiste, présentation des formules, suivi de campagne simplifié.",
+      "design": "Identité dynamique « musique », parcours mobile-first pour les créateurs.",
+      "results": "Compréhension de l’offre améliorée — à valider en production."
+    },
+    "en": {
+      "context": "Music promotion platform for emerging artists and partner radios.",
+      "problem": "Explain subscription and track upload without a heavy UI.",
+      "solution": "Artist onboarding, plan presentation, simplified campaign tracking.",
+      "design": "Dynamic music identity, mobile-first flows for creators.",
+      "results": "Clearer offer understanding—to validate in production."
+    }
+  }
+}

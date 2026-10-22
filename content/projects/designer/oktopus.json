@@ -1,0 +1,39 @@
+{
+  "name": "OKTOPUS",
+  "featured": false,
+  "order": 180,
+  "category": "smart-note",
+  "categoryColor": "purple",
+  "image": "/assets/images/Oktopus.png",
+  "figmaLink": "https://www.figma.com/proto/zyEanauvev5PjpRsvKiieU/Oktopus-projet?page-id=0%3A1&node-id=1-2&p=f&viewport=108%2C106%2C0.03&t=ftlNGINBfO14odxV-1&scaling=scale-down-width&content-scaling=fixed",
+  "websiteLink": null,
+  "status": "in-development",
+  "translations": {
+    "fr": {
+      "description": "Oktopus est un bloc-notes intelligent qui aide à mieux structurer ses informations grâce à l'IA intégrée.",
+      "categoryLabel": "Bloc note intelligent",
+      "status": "en développement"
+    },
+    "en": {
+      "description": "Oktopus is an intelligent note-taking app that helps better structure information through integrated AI.",
+      "categoryLabel": "Smart note",
+      "status": "in development"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Bloc-notes intelligent avec aide à la structuration via IA (en conception).",
+      "problem": "Éviter la surcharge cognitive : l’IA doit aider sans imposer.",
+      "solution": "Zones de saisie claires, suggestions discrètes, historique des blocs.",
+      "design": "UI minimaliste, focus typo et hiérarchie des notes.",
+      "results": "Maquettes prêtes pour tests utilisateurs sur la valeur de l’IA."
+    },
+    "en": {
+      "context": "Smart notebook with AI-assisted structuring (in design).",
+      "problem": "Avoid cognitive overload—AI should assist without imposing.",
+      "solution": "Clear input areas, subtle suggestions, block history.",
+      "design": "Minimal UI focused on typography and note hierarchy.",
+      "results": "Mocks ready for user testing on AI value."
+    }
+  }
+}

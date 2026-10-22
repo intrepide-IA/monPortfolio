@@ -1,0 +1,49 @@
+{
+  "name": "Avis Client",
+  "featured": true,
+  "order": 30,
+  "category": "survey-platform",
+  "categoryColor": "yellow",
+  "image": "/assets/images/avisclient.png",
+  "figmaLink": "https://www.figma.com/proto/lALBoE2Zhv89l9kdr70UyI/Avis-client?node-id=235-2902&viewport=447%2C455%2C0.03&t=h6oU75klRs98eNyQ-1&scaling=scale-down&content-scaling=fixed&page-id=7%3A1343",
+  "websiteLink": "https://voxirate.niyiexpertise.com/",
+  "status": "completed",
+  "impact": {
+    "fr": [
+      "Centralisation des campagnes de collecte d’avis clients",
+      "Amélioration de l’analyse des retours utilisateurs pour la prise de décision"
+    ],
+    "en": [
+      "Centralized customer feedback campaign management",
+      "Improved user feedback analysis for decision-making"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "Avis Client est une plateforme développée sur mesure pour une pharmacie afin de gérer des campagnes internes et externes de collecte d’avis clients et d’analyser les résultats pour faciliter les prises de décision.",
+      "categoryLabel": "Plateforme d’enquête",
+      "status": "privé"
+    },
+    "en": {
+      "description": "Avis Client is a custom-built platform for a pharmacy, designed to manage internal and external customer feedback campaigns and analyze results for better decision-making.",
+      "categoryLabel": "Survey platform",
+      "status": "private"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "La pharmacie souhaitait structurer et digitaliser son processus de collecte d’avis clients.",
+      "problem": "Difficulté à centraliser les retours clients et à exploiter efficacement les données recueillies.",
+      "solution": "Création d’une interface permettant le lancement de campagnes, le suivi des réponses et l’analyse des résultats.",
+      "design": "Conception UX/UI axée sur la simplicité d’utilisation, la visualisation des données et la gestion efficace des campagnes.",
+      "results": "Meilleure organisation des campagnes et accès simplifié aux retours utilisateurs."
+    },
+    "en": {
+      "context": "The pharmacy wanted to digitize and streamline its customer feedback collection process.",
+      "problem": "Difficulty centralizing customer feedback and efficiently analyzing collected data.",
+      "solution": "Development of an interface for campaign creation, response tracking and result analysis.",
+      "design": "UX/UI design focused on usability, data visualization and efficient campaign management.",
+      "results": "Better campaign organization and simplified access to user feedback."
+    }
+  }
+}

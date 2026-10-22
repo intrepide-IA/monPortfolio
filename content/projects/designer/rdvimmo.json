@@ -1,0 +1,39 @@
+{
+  "name": "RDVIMMO",
+  "featured": false,
+  "order": 100,
+  "category": "real-estate-platform",
+  "categoryColor": "purple",
+  "image": "/assets/images/rdvimmo.png",
+  "figmaLink": "https://www.figma.com/proto/UnmuBhnd6ukAMcaRHQTTSk/RdvImmob.fr?page-id=2%3A2&node-id=13-1100&viewport=-3944%2C-8415%2C1&t=BuRUHcRUtGz7VZIu-1&scaling=scale-down&content-scaling=fixed",
+  "websiteLink": "https://rdvimmo.fr/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "RdvImmo est une plateforme française de services immobiliers qui met en relation les experts du secteur (diagnostiqueurs, notaires, avocats, agents) avec les clients à la recherche de prestations en ligne.",
+      "categoryLabel": "Plateforme immobilière",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "RdvImmo is a French real estate service platform connecting industry professionals (inspectors, notaries, lawyers, agents) with clients seeking property-related services online.",
+      "categoryLabel": "Real estate platform",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Mise en relation d’experts immobiliers et de clients pour des RDV en ligne.",
+      "problem": "Structurer l’offre (métiers, zones) et la prise de rendez-vous sans friction.",
+      "solution": "Parcours de recherche, fiches métiers, réservation et confirmation claires.",
+      "design": "Interface professionnelle, cartes et listes cohérentes sur desktop et mobile.",
+      "results": "Parcours de réservation plus clair pour les utilisateurs finaux."
+    },
+    "en": {
+      "context": "Connecting real estate experts with clients for online appointments.",
+      "problem": "Structure offers (roles, areas) and booking with minimal friction.",
+      "solution": "Search flows, role pages, clear booking and confirmation.",
+      "design": "Professional UI with consistent cards and lists on all devices.",
+      "results": "Clearer booking path for end users."
+    }
+  }
+}

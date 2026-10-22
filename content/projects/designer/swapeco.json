@@ -1,0 +1,39 @@
+{
+  "name": "SWAPECO",
+  "featured": false,
+  "order": 140,
+  "category": "eco-platform",
+  "categoryColor": "blue",
+  "image": "/assets/images/swapeco.png",
+  "figmaLink": "https://www.figma.com/proto/xhH2JdSyzmrKcaF5OGTenP/SwapEco?page-id=0%3A1&node-id=1720-19652&viewport=261%2C173%2C0.02&t=yjaTOMeuGPEcsUqn-1&scaling=scale-down&content-scaling=fixed",
+  "websiteLink": "https://swapeco.eu/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "SwapEco est une plateforme européenne qui promeut l’économie circulaire en facilitant l’échange et la valorisation des surplus locaux.",
+      "categoryLabel": "Plateforme éco-solidaire",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "SwapEco is a European platform that promotes circular economy by enabling exchange and reuse of local surpluses.",
+      "categoryLabel": "Eco-solidarity platform",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Plateforme européenne d’économie circulaire et d’échange de surplus.",
+      "problem": "Faire comprendre le modèle (don, échange, proximité) en quelques secondes.",
+      "solution": "Cartographie / listes par zone, fiches d’offre, mise en relation guidée.",
+      "design": "Univers vert et moderne, composants réutilisables pour les annonces.",
+      "results": "Meilleure adoption du concept par les nouveaux visiteurs."
+    },
+    "en": {
+      "context": "European circular economy platform for exchanging local surpluses.",
+      "problem": "Explain the model (gift, exchange, proximity) in seconds.",
+      "solution": "Area-based lists, offer cards, guided matching.",
+      "design": "Green modern look, reusable components for listings.",
+      "results": "Better concept adoption by first-time visitors."
+    }
+  }
+}

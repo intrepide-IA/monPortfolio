@@ -1,0 +1,39 @@
+{
+  "name": "UNYZER",
+  "featured": false,
+  "order": 150,
+  "category": "community-platform",
+  "categoryColor": "purple",
+  "image": "/assets/images/unyzer.png",
+  "figmaLink": "https://www.figma.com/proto/7gLuSL7fR25MTTF4m2GYcr/Unizer_App?page-id=2%3A95&node-id=217-5929&p=f&viewport=99%2C420%2C0.03&t=EBNMqRHK0hSOEkeQ-1&scaling=scale-down&content-scaling=fixed",
+  "websiteLink": null,
+  "status": "in-development",
+  "translations": {
+    "fr": {
+      "description": "Unyzer est une plateforme communautaire en France qui permettra aux citoyens de dénoncer les abus sociaux grâce à des actions collectives.",
+      "categoryLabel": "Plateforme communautaire",
+      "status": "en développement"
+    },
+    "en": {
+      "description": "Unyzer is a community platform in France that will allow citizens to report social abuses through collective action.",
+      "categoryLabel": "Community platform",
+      "status": "in development"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Plateforme citoyenne de signalement et d’actions collectives (en conception).",
+      "problem": "Équilibrer sécurité des contributeurs, clarté juridique et simplicité d’usage.",
+      "solution": "Parcours de signalement progressif, résumé avant envoi, rôles utilisateurs.",
+      "design": "Interface sobre, emphase sur la confidentialité et les étapes.",
+      "results": "Base UX prête pour itérations avec parties prenantes et juristes."
+    },
+    "en": {
+      "context": "Citizen platform for reporting and collective action (in design).",
+      "problem": "Balance contributor safety, legal clarity and ease of use.",
+      "solution": "Progressive reporting flow, summary before submit, user roles.",
+      "design": "Sober UI with emphasis on privacy and steps.",
+      "results": "UX baseline ready for iteration with stakeholders and legal."
+    }
+  }
+}

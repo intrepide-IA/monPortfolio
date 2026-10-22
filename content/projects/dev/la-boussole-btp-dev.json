@@ -1,0 +1,49 @@
+{
+  "name": "La Boussole BTP",
+  "featured": true,
+  "order": 30,
+  "category": "web-application",
+  "categoryColor": "blue",
+  "image": "/assets/images/la-boussole-btp.png",
+  "demoLink": "https://laboussolebtp.com/",
+  "githubLink": null,
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Site vitrine développé en React JSX pour une entreprise béninoise du BTP. La plateforme présente les services, domaines d’intervention et réalisations de l’entreprise avec une interface moderne et responsive.",
+      "categoryLabel": "Application Web",
+      "status": "En ligne",
+      "technologies": [
+        "React",
+        "JavaScript",
+        "Tailwind CSS"
+      ]
+    },
+    "en": {
+      "description": "Corporate website developed with React JSX for a Beninese construction company. The platform showcases services, expertise and completed projects through a modern and responsive interface.",
+      "categoryLabel": "Web Application",
+      "status": "Online",
+      "technologies": [
+        "React",
+        "JavaScript",
+        "Tailwind CSS"
+      ]
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Site vitrine React pour une PME du BTP au Bénin.",
+      "problem": "Structurer beaucoup de contenus (services, réalisations) sans alourdir la navigation.",
+      "solution": "Composants réutilisables, sections modulaires, performance (lazy images, découpage du code).",
+      "design": "React, Tailwind CSS, mise en page responsive mobile-first.",
+      "results": "Temps de chargement maîtrisé et parcours utilisateur plus clair pour les prospects."
+    },
+    "en": {
+      "context": "React showcase site for a Beninese construction SME.",
+      "problem": "Structure rich content (services, projects) without heavy navigation.",
+      "solution": "Reusable components, modular sections, performance (lazy images, code splitting).",
+      "design": "React, Tailwind CSS, mobile-first responsive layout.",
+      "results": "Controlled load times and a clearer journey for prospects."
+    }
+  }
+}

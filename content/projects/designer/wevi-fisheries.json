@@ -1,0 +1,37 @@
+{
+  "name": "WEVI FISHERIES",
+  "featured": false,
+  "order": 210,
+  "category": "aquaculture",
+  "categoryColor": "purple",
+  "image": "/assets/images/Wevi-fisheries.png",
+  "figmaLink": "https://www.figma.com/proto/V2cQUxwzjA0ssvt0A3A3S9/refont-Fisher?page-id=12%3A359&node-id=14-356&p=f&viewport=279%2C71%2C0.03&t=Aay42PH93AAszUwO-1&scaling=scale-down-width&content-scaling=fixed",
+  "websiteLink": "https://wevi.niyiexpertise.com/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Wevi-Fisheries est une entreprise spécialisée aquacole dans la collecte, la transformation des systèmes d'élevage et la distribution de poissons-chats africains.",
+      "categoryLabel": "Produits halieutiques du Bénin"
+    },
+    "en": {
+      "description": "Wevi-Fisheries is an aquaculture company specializing in the collection, transformation of farming systems, and distribution of African catfish.",
+      "categoryLabel": "Beninese fishery products"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Refonte digitale pour une entreprise aquacole et halieutique au Bénin.",
+      "problem": "Présenter filière, produits et savoir-faire avec crédibilité B2B.",
+      "solution": "Parcours par offres, visuels produit, contact et localisation mis en avant.",
+      "design": "Univers bleu / aquatique, mises en page aérées pour le catalogue.",
+      "results": "Image plus professionnelle et informations techniques mieux structurées."
+    },
+    "en": {
+      "context": "Digital redesign for a Beninese aquaculture and fishery company.",
+      "problem": "Present chain, products and expertise with B2B credibility.",
+      "solution": "Offer-based journey, product visuals, prominent contact and location.",
+      "design": "Blue aquatic theme, airy layouts for catalog content.",
+      "results": "More professional image and better structured technical info."
+    }
+  }
+}

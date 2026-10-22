@@ -1,0 +1,39 @@
+{
+  "name": "WHENUSU",
+  "featured": false,
+  "order": 160,
+  "category": "cultural-heritage",
+  "categoryColor": "pink",
+  "image": "/assets/images/whenusu.png",
+  "figmaLink": "https://www.figma.com/proto/fjDSZArzqZR9MsSVEAE0qs/WHENUSU?page-id=5%3A234&node-id=7-1462&p=f&viewport=342%2C53%2C0.04&t=rHu1CoHLQPN5AejW-1&scaling=scale-down&content-scaling=fixed",
+  "websiteLink": null,
+  "status": "in-development",
+  "translations": {
+    "fr": {
+      "description": "WHENUSU est une application béninoise qui valorise les traditions locales en cartographiant panégyriques et chants de chaque région.",
+      "categoryLabel": "Patrimoine culturel",
+      "status": "en développement"
+    },
+    "en": {
+      "description": "WHENUSU is a Beninese application that values local traditions by mapping panegyrics and songs from each region.",
+      "categoryLabel": "Cultural heritage",
+      "status": "in development"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Application de valorisation du patrimoine oral et des traditions par région.",
+      "problem": "Rendre la cartographie culturelle attractive sans perdre le respect du contenu.",
+      "solution": "Navigation par région, lecteur / fiches culturelles, contribution progressive.",
+      "design": "Identité visuelle inspirée du local, iconographie soignée.",
+      "results": "Prototype validable avec communautés pour enrichissement du fond."
+    },
+    "en": {
+      "context": "App promoting oral heritage and traditions by region.",
+      "problem": "Make cultural mapping engaging while respecting the content.",
+      "solution": "Region navigation, player / cultural sheets, progressive contribution.",
+      "design": "Local-inspired visual identity and careful iconography.",
+      "results": "Prototype ready for validation with communities."
+    }
+  }
+}

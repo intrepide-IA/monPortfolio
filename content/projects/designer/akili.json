@@ -1,0 +1,39 @@
+{
+  "name": "AKILI",
+  "featured": false,
+  "order": 50,
+  "category": "mobile-learning",
+  "categoryColor": "purple",
+  "image": "/assets/images/akili.png",
+  "figmaLink": "https://www.figma.com/proto/miqB4sgCN0pzci6Y65kRsm/AKILI?page-id=0%3A1&node-id=2-1321&p=f&viewport=1255%2C340%2C0.26&t=ZzKCAaaB2LlAj51C-1&scaling=min-zoom&content-scaling=fixed",
+  "websiteLink": "https://akili.cc/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Akili est une landing page conçue pour promouvoir une application mobile éducative canadienne basée sur l’apprentissage ludique via un système d’abonnement donnant accès à une licence.",
+      "categoryLabel": "Application éducative",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "Akili is a landing page promoting a Canadian educational mobile application focused on game-based learning through a subscription-based licensing model.",
+      "categoryLabel": "Educational application",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Landing pour une app éducative — conversion vers l’abonnement.",
+      "problem": "Message valeur peu immédiat au-dessus de la ligne de flottaison.",
+      "solution": "Storytelling produit, preuves sociales, CTA répétés sans agresser.",
+      "design": "Sections modulaires, illustration cohérente avec la marque.",
+      "results": "Meilleure lisibilité de l’offre (à mesurer côté analytics)."
+    },
+    "en": {
+      "context": "Landing page for an educational app—subscription conversion.",
+      "problem": "Value proposition not immediate enough above the fold.",
+      "solution": "Product storytelling, social proof, repeated CTAs without noise.",
+      "design": "Modular sections, brand-consistent visuals.",
+      "results": "Clearer offer (track with your analytics)."
+    }
+  }
+}

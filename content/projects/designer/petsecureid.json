@@ -1,0 +1,39 @@
+{
+  "name": "PETSECURE ID",
+  "featured": false,
+  "order": 70,
+  "category": "community-platform",
+  "categoryColor": "purple",
+  "image": "/assets/images/petsecureid.png",
+  "figmaLink": "https://www.figma.com/proto/MZCviizAtxbsjEreSozsYW/Pet-Secure-ID?page-id=351%3A1906&node-id=646-2962&viewport=3703%2C-621%2C0.15&t=Ed3S1xyPLYfNICgW-1&scaling=scale-down&content-scaling=fixed",
+  "websiteLink": "https://petsecureid.com/pet_secure_id/acceuil",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "PetSecure ID est une plateforme communautaire permettant l’identification des animaux domestiques via des médailles scannables et facilitant leur retrouvaille grâce à une communauté locale connectée.",
+      "categoryLabel": "Plateforme communautaire",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "PetSecure ID is a community platform that enables pet identification through scannable tags and helps reunite lost animals using a connected local community.",
+      "categoryLabel": "Community platform",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Plateforme communautaire autour de l’identification et de la retrouvaille d’animaux.",
+      "problem": "Rendre le parcours médaille, profil et alerte simple pour tout type d’utilisateur.",
+      "solution": "Parcours guidé, scan mis en avant, états de succès et d’erreur explicites.",
+      "design": "Écrans clairs, confiance renforcée par des visuels rassurants.",
+      "results": "Meilleure compréhension du service et engagement communautaire facilité."
+    },
+    "en": {
+      "context": "Community platform for pet ID and reuniting lost animals.",
+      "problem": "Make tag, profile and alert flows simple for all users.",
+      "solution": "Guided journey, scan-first UI, clear success and error states.",
+      "design": "Clean screens and reassuring visuals to build trust.",
+      "results": "Clearer service understanding and easier community engagement."
+    }
+  }
+}

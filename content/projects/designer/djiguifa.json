@@ -1,0 +1,39 @@
+{
+  "name": "DJIGUIFA",
+  "featured": false,
+  "order": 130,
+  "category": "e-commerce",
+  "categoryColor": "pink",
+  "image": "/assets/images/djiguifa.png",
+  "figmaLink": "https://www.figma.com/proto/Gpx25e98DDDkhdDZ0yE4Aw/Djiguifa?page-id=289%3A660&node-id=538-3955&p=f&viewport=209%2C95%2C0.05&t=DPsmOXnvWDmBu73F-1&scaling=scale-down&content-scaling=fixed",
+  "websiteLink": "https://djiguifa.com/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Djiguifa relie commerçants et clients maliens grâce à un système simple de bons d’achat sécurisés.",
+      "categoryLabel": "Plateforme e-commerce",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "Djiguifa connects Malian merchants and customers through a simple, secure voucher system.",
+      "categoryLabel": "E-commerce platform",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "E-commerce par bons d’achat entre commerçants et clients au Mali.",
+      "problem": "Gagner la confiance sur le paiement et simplifier l’usage des bons.",
+      "solution": "Parcours d’achat court, confirmation et suivi de commande explicites.",
+      "design": "UI adaptée aux usages mobiles, états de validation du bon.",
+      "results": "Réduction de la friction perçue sur le parcours d’achat."
+    },
+    "en": {
+      "context": "Voucher-based e-commerce between Malian merchants and customers.",
+      "problem": "Build trust in payment and simplify voucher usage.",
+      "solution": "Short purchase path, explicit confirmation and order tracking.",
+      "design": "Mobile-first UI with clear voucher validation states.",
+      "results": "Lower perceived friction on the purchase journey."
+    }
+  }
+}

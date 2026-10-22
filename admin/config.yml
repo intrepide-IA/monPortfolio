@@ -42,79 +42,58 @@ x-case-study: &case_study
 
 x-impact: &impact
   name: impact
-  label: Impact (affiché pour les projets récents)
+  label: Impact (points clés, surtout pour les projets mis en avant)
   widget: object
   required: false
   collapsed: true
   fields:
-    - { name: fr, label: Français, widget: list, field: { name: item, label: Point, widget: string } }
-    - { name: en, label: English, widget: list, field: { name: item, label: Point, widget: string } }
+    - { name: fr, label: Français, widget: list, required: false, field: { name: item, label: Point, widget: string } }
+    - { name: en, label: English, widget: list, required: false, field: { name: item, label: Point, widget: string } }
 
-x-color: &color
-  name: categoryColor
-  label: Couleur de la catégorie
-  widget: select
-  default: blue
-  options: [blue, green, purple, pink, orange, yellow, red, cyan]
+x-featured: &featured
+  name: featured
+  label: Mettre en avant (section « Projets récents »)
+  widget: boolean
+  default: false
+
+x-order: &order
+  name: order
+  label: Ordre d'affichage
+  widget: number
+  value_type: int
+  default: 100
+  hint: "Plus petit = affiché en premier (10, 20, 30…)."
 
 x-status: &status
   name: status
   label: Statut
   widget: select
   default: completed
-  hint: "« in-development » affiche le libellé de statut traduit sur la carte."
+  hint: "« En développement » affiche le libellé de statut sur la carte."
   options:
     - { label: Terminé, value: completed }
     - { label: En ligne, value: online }
     - { label: En développement, value: in-development }
     - { label: Privé, value: private }
+x-color: &color
+  name: categoryColor
+  label: Couleur du libellé de catégorie
+  widget: select
+  default: blue
+  options: [blue, green, purple, pink, orange, yellow, red, cyan]
+x-category: &category
+  { name: category, label: Code de catégorie (facultatif), widget: string, required: false, hint: "ex. saas-platform — non affiché sur le site" }
 
-x-designer-translation: &designer_translation
+x-designer-texts: &designer_texts
+  - { name: categoryLabel, label: Type de projet, widget: string, hint: "ex. Plateforme santé" }
   - { name: description, label: Description, widget: text }
-  - { name: categoryLabel, label: Libellé de catégorie, widget: string }
-  - { name: status, label: Libellé de statut, widget: string, required: false }
+  - { name: status, label: Libellé de statut (si en développement), widget: string, required: false }
 
-x-dev-translation: &dev_translation
+x-dev-texts: &dev_texts
+  - { name: categoryLabel, label: Type de projet, widget: string, hint: "ex. Application web" }
   - { name: description, label: Description, widget: text }
-  - { name: categoryLabel, label: Libellé de catégorie, widget: string }
-  - { name: status, label: Libellé de statut, widget: string, required: false }
   - { name: technologies, label: Technologies, widget: list, required: false, field: { name: tech, label: Techno, widget: string } }
-
-x-designer-project: &designer_project
-  - { name: id, label: Identifiant (unique, sans espaces), widget: string, pattern: ['^[a-z0-9-]+$', 'minuscules, chiffres et tirets uniquement'] }
-  - { name: name, label: Nom du projet, widget: string }
-  - { name: category, label: Catégorie (code), widget: string, hint: "ex. saas-platform, fintech, e-commerce" }
-  - *color
-  - { name: image, label: Image, widget: image, hint: "PNG/JPG/WebP — compressez avant (idéalement < 500 Ko)" }
-  - { name: figmaLink, label: Lien Figma, widget: string, required: false }
-  - { name: websiteLink, label: Lien du site, widget: string, required: false }
-  - *status
-  - *impact
-  - name: translations
-    label: Textes
-    widget: object
-    fields:
-      - { name: fr, label: Français, widget: object, fields: *designer_translation }
-      - { name: en, label: English, widget: object, fields: *designer_translation }
-  - *case_study
-
-x-dev-project: &dev_project
-  - { name: id, label: Identifiant (unique, sans espaces), widget: string, pattern: ['^[a-z0-9-]+$', 'minuscules, chiffres et tirets uniquement'] }
-  - { name: name, label: Nom du projet, widget: string }
-  - { name: category, label: Catégorie (code), widget: string, hint: "ex. web-application, mobile-application" }
-  - *color
-  - { name: image, label: Image, widget: image, hint: "PNG/JPG/WebP — compressez avant (idéalement < 500 Ko)" }
-  - { name: demoLink, label: Lien démo, widget: string, required: false }
-  - { name: githubLink, label: Lien GitHub, widget: string, required: false }
-  - *status
-  - *impact
-  - name: translations
-    label: Textes
-    widget: object
-    fields:
-      - { name: fr, label: Français, widget: object, fields: *dev_translation }
-      - { name: en, label: English, widget: object, fields: *dev_translation }
-  - *case_study
+  - { name: status, label: Libellé de statut (si en développement), widget: string, required: false }
 
 x-fr-en-title-subtitle: &title_subtitle
   - { name: title, label: Titre, widget: string }
@@ -126,49 +105,81 @@ x-fr-en-title-desc: &title_desc
 
 # ---------------------------------------------------------------------------
 collections:
-  - name: projets
-    label: Projets
-    icon: work
-    files:
-      - name: designer
-        label: Portfolio designer (accueil)
-        file: data/projects.json
-        format: json
+  - name: projets-designer
+    label: Projets designer
+    label_singular: projet
+    description: "Portfolio principal (page d'accueil). Un projet = une fiche."
+    icon: palette
+    folder: content/projects/designer
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: name
+    slug: "{{name}}"
+    summary: "{{name}}"
+    thumbnail: image
+    sortable_fields:
+      default: { field: order, direction: ascending }
+      fields: [order, name]
+    view_groups:
+      - { label: Mis en avant, field: featured }
+    fields:
+      - { name: name, label: Nom du projet, widget: string }
+      - { name: image, label: Image, widget: image, hint: "Compressez avant (idéalement < 500 Ko, WebP ou JPG)" }
+      - *featured
+      - *order
+      - name: translations
+        label: Textes
+        widget: object
         fields:
-          - name: recentProjects
-            label: Projets récents (mis en avant)
-            label_singular: projet récent
-            widget: list
-            collapsed: true
-            summary: "{{fields.name}}"
-            fields: *designer_project
-          - name: allProjects
-            label: Tous les projets
-            label_singular: projet
-            widget: list
-            collapsed: true
-            summary: "{{fields.name}}"
-            fields: *designer_project
+          - { name: fr, label: Français, widget: object, fields: *designer_texts }
+          - { name: en, label: English, widget: object, fields: *designer_texts }
+      - { name: figmaLink, label: Lien Figma, widget: string, required: false }
+      - { name: websiteLink, label: Lien du site, widget: string, required: false }
+      - *impact
+      - *case_study
+      - *status
+      - *color
+      - *category
 
-      - name: developpeur
-        label: Portfolio développeur (/developer)
-        file: data/projects-dev.json
-        format: json
+  - name: projets-dev
+    label: Projets développeur
+    label_singular: projet
+    description: "Portfolio développeur (/developer). Un projet = une fiche."
+    icon: code
+    folder: content/projects/dev
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: name
+    slug: "{{name}}"
+    summary: "{{name}}"
+    thumbnail: image
+    sortable_fields:
+      default: { field: order, direction: ascending }
+      fields: [order, name]
+    view_groups:
+      - { label: Mis en avant, field: featured }
+    fields:
+      - { name: name, label: Nom du projet, widget: string }
+      - { name: image, label: Image, widget: image, hint: "Compressez avant (idéalement < 500 Ko, WebP ou JPG)" }
+      - *featured
+      - *order
+      - name: translations
+        label: Textes
+        widget: object
         fields:
-          - name: recentProjects
-            label: Projets récents (mis en avant)
-            label_singular: projet récent
-            widget: list
-            collapsed: true
-            summary: "{{fields.name}}"
-            fields: *dev_project
-          - name: allProjects
-            label: Tous les projets
-            label_singular: projet
-            widget: list
-            collapsed: true
-            summary: "{{fields.name}}"
-            fields: *dev_project
+          - { name: fr, label: Français, widget: object, fields: *dev_texts }
+          - { name: en, label: English, widget: object, fields: *dev_texts }
+      - { name: demoLink, label: Lien démo, widget: string, required: false }
+      - { name: githubLink, label: Lien GitHub, widget: string, required: false }
+      - *impact
+      - *case_study
+      - *status
+      - *color
+      - *category
 
   - name: site
     label: Contenu du site

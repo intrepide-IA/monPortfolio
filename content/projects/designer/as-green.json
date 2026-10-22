@@ -1,0 +1,39 @@
+{
+  "name": "AS GREEN",
+  "featured": false,
+  "order": 60,
+  "category": "e-commerce",
+  "categoryColor": "green",
+  "image": "/assets/images/as-green.png",
+  "figmaLink": "https://www.figma.com/proto/zj7M8JqqcCRSRkQOWaIzR3/Refont-AS-green?page-id=445%3A567&node-id=445-568&p=f&viewport=218%2C64%2C0.04&t=1hiXLG3ilDSj87h6-1&scaling=min-zoom&content-scaling=fixed",
+  "websiteLink": "https://asgreens.com/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "AS Green est une plateforme conçue pour promouvoir des jus naturels d’ananas produits par une entreprise béninoise à portée internationale, avec possibilité de commande directe en ligne.",
+      "categoryLabel": "E-commerce agroalimentaire",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "AS Green is a platform designed to promote natural pineapple juices produced by an internationally oriented Beninese company, with direct online ordering.",
+      "categoryLabel": "Agri-food e-commerce",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "E-commerce agroalimentaire pour des jus d’ananas — commande en ligne.",
+      "problem": "Mettre en valeur le produit, la marque et le tunnel d’achat sans surcharger la page.",
+      "solution": "Grille produit claire, fiches détaillées, CTA de commande visibles.",
+      "design": "UI fraîche alignée sur l’univers naturel, responsive e-commerce.",
+      "results": "Parcours d’achat simplifié et image produit renforcée (à affiner avec vos stats)."
+    },
+    "en": {
+      "context": "Agri-food e-commerce for pineapple juices with online ordering.",
+      "problem": "Showcase product, brand and checkout flow without cluttering the page.",
+      "solution": "Clear product grid, detailed pages, visible purchase CTAs.",
+      "design": "Fresh UI aligned with a natural brand, responsive e-commerce.",
+      "results": "Simpler purchase path and stronger product image—tune with your analytics."
+    }
+  }
+}

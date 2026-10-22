@@ -1,0 +1,37 @@
+{
+  "name": "EXCLUSIVERT",
+  "featured": false,
+  "order": 200,
+  "category": "sustainable-industry",
+  "categoryColor": "blue",
+  "image": "/assets/images/Exclusivert.png",
+  "figmaLink": "https://www.figma.com/proto/5ePgKS9ZhZfyVVOEEHQVR6/EXCLUSIVOR?page-id=0%3A1&node-id=401-3955&p=f&viewport=-505%2C102%2C0.02&t=Mg5R8ffiuqhn5JE3-1&scaling=scale-down-width&content-scaling=fixed&starting-point-node-id=2%3A12997",
+  "websiteLink": "https://exclusivert.com/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Exclusivert est un site de solutions biosourcées qui transforme les pommes de terre déclassées en produits durables pour l'industrie et la consommation.",
+      "categoryLabel": "Industrie durable"
+    },
+    "en": {
+      "description": "Exclusivert is a site of biosourced solutions that transforms rejected potatoes into sustainable products for industry and consumption.",
+      "categoryLabel": "Sustainable industry"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Site vitrine d’une filière biosourcée à partir de pommes de terre déclassées.",
+      "problem": "Expliquer le process industriel tout en restant accessible au grand public.",
+      "solution": "Storytelling en étapes, chiffres clés, applications B2B / B2C séparées.",
+      "design": "Charte nature / industrie, sections modulaires pour les usages.",
+      "results": "Compréhension du modèle économique et écologique renforcée."
+    },
+    "en": {
+      "context": "Showcase site for a biosourced chain from rejected potatoes.",
+      "problem": "Explain industrial process while staying accessible to the public.",
+      "solution": "Step storytelling, key figures, split B2B / B2C applications.",
+      "design": "Nature-meets-industry art direction, modular sections.",
+      "results": "Stronger understanding of economic and ecological model."
+    }
+  }
+}

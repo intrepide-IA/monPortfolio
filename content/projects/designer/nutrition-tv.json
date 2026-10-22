@@ -1,0 +1,49 @@
+{
+  "name": "Nutrition TV",
+  "featured": true,
+  "order": 10,
+  "category": "health-platform",
+  "categoryColor": "green",
+  "image": "/assets/images/nutritiontv.png",
+  "figmaLink": "https://www.figma.com/proto/IahYfBXwDFL5k80YKzuWvR/Nutrition-TV?node-id=1654-9707&viewport=-161%2C-6755%2C0.28&t=KTHxhXSzKlHq1SMv-1&scaling=scale-down&content-scaling=fixed&page-id=8%3A2",
+  "websiteLink": "https://nutritiontv.fr/j/acceuil",
+  "status": "completed",
+  "impact": {
+    "fr": [
+      "Valorisation de la nutrition tropicale à travers une plateforme éducative spécialisée",
+      "Amélioration de l’accès aux contenus santé, aux échanges communautaires et à la prise de rendez-vous"
+    ],
+    "en": [
+      "Promotion of tropical nutrition through a specialized educational platform",
+      "Improved access to health content, community discussions and appointment booking"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "Nutrition TV est une plateforme dédiée à la nutrition tropicale permettant aux utilisateurs d’accéder à des ressources éducatives, des livres spécialisés, une communauté santé et un système de prise de rendez-vous avec Josie K, coach certifiée en nutrition tropicale.",
+      "categoryLabel": "Plateforme santé",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "Nutrition TV is a platform focused on tropical nutrition, giving users access to educational resources, specialized books, a health community and appointment booking with Josie K, a certified tropical nutrition coach.",
+      "categoryLabel": "Health platform",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Le besoin de démocratiser l’accès aux conseils en nutrition tropicale et de créer une communauté santé engagée était au cœur du projet.",
+      "problem": "Absence d’une plateforme centralisée combinant contenus éducatifs, accompagnement nutritionnel et interactions communautaires.",
+      "solution": "Conception d’une interface moderne permettant l’accès aux livres, discussions santé et réservations de consultations.",
+      "design": "Réalisation de la maquette UX/UI avec une attention portée à l’accessibilité des contenus, à la hiérarchie visuelle et à la fluidité des parcours utilisateurs.",
+      "results": "Plateforme claire et intuitive facilitant l’accès aux ressources nutritionnelles et aux services de coaching."
+    },
+    "en": {
+      "context": "The project aimed to democratize access to tropical nutrition guidance while building an engaged health community.",
+      "problem": "Lack of a centralized platform combining educational content, nutritional coaching and community interaction.",
+      "solution": "Design of a modern interface enabling access to books, health discussions and consultation booking.",
+      "design": "UX/UI design focused on content accessibility, visual hierarchy and smooth user journeys.",
+      "results": "An intuitive platform improving access to nutritional resources and coaching services."
+    }
+  }
+}

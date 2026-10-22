@@ -1,0 +1,39 @@
+{
+  "name": "SINISTRES-RE",
+  "featured": false,
+  "order": 120,
+  "category": "insurance-platform",
+  "categoryColor": "purple",
+  "image": "/assets/images/sinistre.png",
+  "figmaLink": "https://www.figma.com/proto/mgy045qCESma1WDi3Kswkz/sinistre?page-id=17%3A256&node-id=635-1016&viewport=-467%2C271%2C0.05&t=TjOWnCMFBb4KeSSt-1&scaling=scale-down-width&content-scaling=fixed",
+  "websiteLink": "https://sinistres-re.com/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Sinistres-Re aide les assurés à mieux défendre leurs droits face aux assureurs et à résoudre leurs litiges plus efficacement.",
+      "categoryLabel": "Plateforme d’assurance",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "Sinistres-Re helps policyholders assert their rights and resolve insurance disputes efficiently.",
+      "categoryLabel": "Insurance platform",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Accompagnement des assurés dans leurs litiges et démarches sinistre.",
+      "problem": "Rassurer et guider sur un sujet sensible avec des étapes juridiques claires.",
+      "solution": "Parcours par cas, contenus pédagogiques, formulaires et appels à l’action visibles.",
+      "design": "Ton sobre et crédible, hiérarchie forte pour la lecture longue.",
+      "results": "Utilisateurs mieux orientés dans leurs démarches (à ajuster selon retours terrain)."
+    },
+    "en": {
+      "context": "Supporting policyholders through insurance disputes and claims.",
+      "problem": "Reassure users on a sensitive topic with clear legal steps.",
+      "solution": "Case-based flows, educational content, visible forms and CTAs.",
+      "design": "Sober, credible tone and strong hierarchy for long-form reading.",
+      "results": "Better user guidance in their steps—refine with real feedback."
+    }
+  }
+}

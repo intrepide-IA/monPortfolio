@@ -1,0 +1,49 @@
+{
+  "name": "KOWO Mobile",
+  "featured": true,
+  "order": 20,
+  "category": "fintech-mobile",
+  "categoryColor": "orange",
+  "image": "/assets/images/kowomobile.png",
+  "figmaLink": "https://www.figma.com/proto/hHK1pFV6xVDkyBCjUZ0mBy/KOWO?node-id=8-372&p=f&viewport=409%2C48%2C0.08&t=v4v5w2NUpzHVUxq5-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1",
+  "websiteLink": "",
+  "status": "completed",
+  "impact": {
+    "fr": [
+      "Contribution à l’inclusion financière des MPME béninoises",
+      "Conception d’une expérience accessible aux utilisateurs analphabètes"
+    ],
+    "en": [
+      "Contribution to financial inclusion for Beninese SMEs",
+      "Designed an accessible experience for illiterate users"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "KOWO Mobile est une solution imaginée lors d’un hackathon pour aider les MPME béninoises à se formaliser et accéder plus facilement au financement grâce à une application mobile inclusive.",
+      "categoryLabel": "Application fintech",
+      "status": "prototype"
+    },
+    "en": {
+      "description": "KOWO Mobile is a hackathon project designed to help Beninese SMEs formalize their activities and gain easier access to financing through an inclusive mobile application.",
+      "categoryLabel": "Fintech mobile app",
+      "status": "prototype"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Le projet répondait aux problématiques d’accès au financement des petites entreprises béninoises.",
+      "problem": "Les MPME et utilisateurs analphabètes rencontrent des difficultés à accéder aux solutions financières classiques.",
+      "solution": "Conception d’une application mobile intuitive et inclusive adaptée à différents niveaux de littératie.",
+      "design": "Travail UX/UI focalisé sur l’accessibilité, les icônes visuelles et des parcours simplifiés.",
+      "results": "Prototype fonctionnel présenté dans le cadre du hackathon avec une approche centrée inclusion et accessibilité."
+    },
+    "en": {
+      "context": "The project addressed financing accessibility issues for Beninese SMEs.",
+      "problem": "SMEs and illiterate users face difficulties accessing traditional financial services.",
+      "solution": "Design of an intuitive and inclusive mobile application adapted to different literacy levels.",
+      "design": "UX/UI work focused on accessibility, visual cues and simplified user flows.",
+      "results": "Functional prototype presented during the hackathon with a strong inclusion-focused approach."
+    }
+  }
+}

@@ -19,7 +19,7 @@ portfolio/
 ├── index.html                    HTML allégé (structure uniquement)
 │
 ├── data/
-│   └── projects.json            FICHIER PRINCIPAL À MODIFIER
+│   └── projects.json            GÉNÉRÉ — ne pas modifier à la main
 │
 ├── js/
 │   ├── main.js                  Orchestrateur principal
@@ -39,45 +39,24 @@ portfolio/
 
 Comment utiliser
 
-Ajouter un nouveau projet
+Ajouter / modifier un projet, un article ou un texte du site
 
-C'est maintenant ULTRA SIMPLE !
+Passer par l'admin : https://imdadadenon.vercel.app/admin/
+(connexion « Se connecter avec un jeton d'accès » + jeton GitHub fine-grained,
+dépôt monPortfolio, permission Contents : Read and write).
 
-Ouvrir `data/projects.json` et ajouter :
-
-```json
-{
-  "id": "mon-projet",
-  "name": "MON PROJET",
-  "category": "web-app",
-  "categoryColor": "blue",
-  "image": "./mon-projet.png",
-  "figmaLink": "https://figma.com/...",
-  "websiteLink": "https://mon-site.com",
-  "status": "completed",
-  "translations": {
-    "fr": {
-      "description": "Description en français",
-      "categoryLabel": "Application web"
-    },
-    "en": {
-      "description": "English description",
-      "categoryLabel": "Web application"
-    }
-  }
-}
-```
-
-C'est tout !  Le projet s'affiche automatiquement.
+- Un projet = un fichier : `content/projects/designer/<id>.json` ou `content/projects/dev/<id>.json`
+  (`featured: true` = section « Projets récents », `order` = ordre d'affichage).
+- `data/projects.json`, `data/projects-dev.json` et `data/blog-manifest.json` sont **générés**
+  par la GitHub Action `.github/workflows/build-content.yml`. En local :
+  `node scripts/build-projects.mjs` et `node scripts/build-blog-manifest.mjs`.
+- Faire un `git pull` avant de travailler en local : l'admin commit directement sur main.
 
 ---
 
  Déplacer un projet vers "Anciens projets"
 
-1. Copier le projet depuis `recentProjects`
-2. Le coller dans `allProjects`
-3. Ajouter `categoryColor` et `categoryLabel`
-4. Supprimer de `recentProjects`
+Dans l'admin, décocher « Mettre en avant » sur la fiche du projet.
 
 ---
 

@@ -1,0 +1,37 @@
+{
+  "name": "TGK-COMPANY",
+  "featured": false,
+  "order": 220,
+  "category": "maritime",
+  "categoryColor": "pink",
+  "image": "/assets/images/Tgk-company.png",
+  "figmaLink": "https://www.figma.com/proto/RjnYevLCudb0iU7owNE0rZ/Projet-TGK-company?page-id=11%3A309&node-id=11-310&p=f&viewport=345%2C176%2C0.02&t=HO70wyUy6feIDbsV-1&scaling=scale-down-width&content-scaling=fixed",
+  "websiteLink": "https://tgk-company.com/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Construire l'avenir de l'excellence maritime. Fournir des solutions maritimes, de construction navale et de réparation de moteurs avec une expertise et un dévouement inégalés.",
+      "categoryLabel": "Fabrication et vente de barque"
+    },
+    "en": {
+      "description": "Building the future of maritime excellence. Providing maritime solutions, shipbuilding, and engine repair services with unmatched expertise and dedication.",
+      "categoryLabel": "Boat manufacturing and sales"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Site corporate pour construction navale, réparation et services maritimes.",
+      "problem": "Valoriser l’expertise technique et rassurer sur la qualité des ouvrages.",
+      "solution": "Galeries réalisations, segmentation services, prise de contact directe.",
+      "design": "Esthétique maritime premium, grandes images et typo lisible.",
+      "results": "Positionnement « excellence » mieux reflété dans l’expérience web."
+    },
+    "en": {
+      "context": "Corporate site for shipbuilding, repair and maritime services.",
+      "problem": "Showcase technical expertise and quality of workmanship.",
+      "solution": "Project galleries, segmented services, direct contact paths.",
+      "design": "Premium maritime look, large imagery and readable type.",
+      "results": "“Excellence” positioning better reflected in the web experience."
+    }
+  }
+}

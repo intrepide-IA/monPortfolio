@@ -1,0 +1,39 @@
+{
+  "name": "SCANR",
+  "featured": false,
+  "order": 20,
+  "category": "saas-platform",
+  "categoryColor": "green",
+  "image": "/assets/images/scanrsite.png",
+  "figmaLink": "",
+  "websiteLink": "https://scanr.site/",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "Scanr est une plateforme SaaS qui permet aux restaurants de créer, gérer et vendre leurs menus en ligne, avec génération de QR codes et portail dédié à chaque établissement.",
+      "categoryLabel": "Plateforme SaaS",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "Scanr is a SaaS platform that enables restaurants to create, manage and sell their menus online, with QR code generation and a dedicated portal for each business.",
+      "categoryLabel": "SaaS platform",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Les restaurants ont besoin de solutions digitales pour gérer leurs menus et offrir une expérience moderne aux clients.",
+      "problem": "Gestion manuelle des menus, manque de visibilité en ligne et expérience client limitée.",
+      "solution": "Plateforme centralisée permettant la création de menus, la génération de QR codes et la vente en ligne.",
+      "design": "Intervention UX : recommandations sur la structure des pages, amélioration des parcours utilisateurs et optimisation de l’accessibilité des menus.",
+      "results": "Expérience utilisateur plus fluide et meilleure accessibilité des services (aucune donnée chiffrée publique disponible)."
+    },
+    "en": {
+      "context": "Restaurants need digital tools to manage menus and provide a modern customer experience.",
+      "problem": "Manual menu management, low online visibility and limited customer experience.",
+      "solution": "Centralized platform for menu creation, QR code generation and online ordering.",
+      "design": "UX contribution: recommendations on page structure, user flows improvement and menu accessibility optimization.",
+      "results": "Smoother user experience and better service accessibility (no public metrics available)."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "LA BOUSSOLE BTP",
+  "featured": false,
+  "order": 30,
+  "category": "corporate-website",
+  "categoryColor": "blue",
+  "image": "/assets/images/la-boussole-btp.png",
+  "figmaLink": "https://www.figma.com/proto/9m6ZsDtTXJt2VuTFWN0zBn/Urgence-1j?page-id=267%3A821&node-id=268-822&viewport=438%2C66%2C0.26&t=4MQzHrcdWNou3iEl-1&scaling=min-zoom&content-scaling=fixed",
+  "websiteLink": "https://laboussolebtp.com",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "La Boussole BTP est un site vitrine conçu pour présenter les services, réalisations et domaines d’intervention d’une entreprise béninoise spécialisée dans le BTP.",
+      "categoryLabel": "Site vitrine",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "La Boussole BTP is a corporate website designed to showcase the services, projects and expertise of a Beninese construction and public works company.",
+      "categoryLabel": "Corporate website",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Entreprise béninoise du BTP : présenter services et réalisations avec clarté.",
+      "problem": "Informations dispersées, parcours peu guidé pour les prospects.",
+      "solution": "Architecture de contenu, hiérarchie visuelle et parcours de contact simplifié.",
+      "design": "Maquettes Figma, composants réutilisables, adaptation responsive.",
+      "results": "Parcours plus lisible, meilleure mise en avant des expertises (complétez avec vos métriques)."
+    },
+    "en": {
+      "context": "Beninese construction company: showcase services and projects clearly.",
+      "problem": "Scattered information and a weak journey for prospects.",
+      "solution": "Content architecture, visual hierarchy and a simpler contact flow.",
+      "design": "Figma mockups, reusable components, responsive adaptation.",
+      "results": "Clearer journey and stronger expertise positioning—add your metrics."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "DMK Exchange",
+  "featured": false,
+  "order": 10,
+  "category": "fintech",
+  "categoryColor": "blue",
+  "image": "/assets/images/dmkexchange.png",
+  "figmaLink": "https://www.figma.com/proto/yumwWlSRi3QrPbk8clS727/DKM-Exchange?node-id=2008-4&viewport=-569%2C481%2C0.47&t=uUl5zRKoXmusQCen-1&scaling=min-zoom&content-scaling=fixed&page-id=2003%3A2",
+  "websiteLink": "",
+  "status": "completed",
+  "translations": {
+    "fr": {
+      "description": "DMK Exchange est une solution desktop développée sur mesure pour une entreprise spécialisée dans l’échange de monnaies FCFA et Naira afin de gérer efficacement les opérations internes.",
+      "categoryLabel": "Solution fintech",
+      "status": "privé"
+    },
+    "en": {
+      "description": "DMK Exchange is a custom desktop solution designed for a company specialized in FCFA and Naira currency exchange operations.",
+      "categoryLabel": "Fintech solution",
+      "status": "private"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "L’entreprise avait besoin d’un outil interne adapté à ses processus métier spécifiques.",
+      "problem": "Gestion manuelle complexe des opérations de change et manque d’outils adaptés.",
+      "solution": "Création d’une application desktop locale répondant aux besoins opérationnels du client.",
+      "design": "Conception UX/UI centrée sur l’efficacité opérationnelle, la rapidité d’exécution et la clarté des interfaces.",
+      "results": "Amélioration de l’organisation des opérations et meilleure efficacité de traitement."
+    },
+    "en": {
+      "context": "The company needed an internal tool tailored to its operational workflow.",
+      "problem": "Complex manual handling of exchange operations and lack of suitable tools.",
+      "solution": "Development of a local desktop application matching the client’s operational requirements.",
+      "design": "UX/UI design focused on operational efficiency, execution speed and interface clarity.",
+      "results": "Improved organization and operational efficiency."
+    }
+  }
+}

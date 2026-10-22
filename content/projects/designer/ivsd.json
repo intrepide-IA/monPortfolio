@@ -1,0 +1,39 @@
+{
+  "name": "IVSD",
+  "featured": false,
+  "order": 80,
+  "category": "civic-tech",
+  "categoryColor": "blue",
+  "image": "/assets/images/ivsd.png",
+  "figmaLink": "https://www.figma.com/proto/bcDg91HelY6a7xqtoTtuHj/Projet-%C3%A9lectoral-IVSD?page-id=23%3A234&node-id=55-234&p=f&viewport=1329%2C1051%2C0.06&t=laBuiAv98kw5hMb7-1&scaling=scale-down&content-scaling=fixed",
+  "websiteLink": null,
+  "status": "private",
+  "translations": {
+    "fr": {
+      "description": "IVSD est une plateforme Civic Tech conçue pour renforcer la transparence des élections présidentielles au Cameroun en analysant les résultats par bureau et centre de vote.",
+      "categoryLabel": "Civic Tech",
+      "status": "solution privée"
+    },
+    "en": {
+      "description": "IVSD is a Civic Tech platform designed to enhance transparency in presidential elections in Cameroon by analyzing results at polling station and voting center levels.",
+      "categoryLabel": "Civic Tech",
+      "status": "private solution"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Outil Civic Tech pour la lecture et la comparaison des résultats électoraux.",
+      "problem": "Visualiser des volumes de données complexes (bureaux, centres) sans perdre le lecteur.",
+      "solution": "Tableaux et filtres hiérarchisés, codes couleur, accès rapide au détail.",
+      "design": "Dashboards denses mais lisibles, accessibilité des chiffres priorisée.",
+      "results": "Lecture des tendances facilitée pour les équipes et partenaires (projet confidentiel)."
+    },
+    "en": {
+      "context": "Civic Tech tool for reading and comparing election results.",
+      "problem": "Visualize complex data volumes without overwhelming users.",
+      "solution": "Hierarchical tables and filters, color coding, quick drill-down.",
+      "design": "Dense yet readable dashboards with emphasis on numeric clarity.",
+      "results": "Easier trend reading for teams and partners (confidential project)."
+    }
+  }
+}
