@@ -1,0 +1,49 @@
+{
+  "name": "AfroQash",
+  "featured": true,
+  "order": 20,
+  "category": "fintech-mobile",
+  "categoryColor": "yellow",
+  "image": "/assets/images/afroqash-mobile.jpg",
+  "figmaLink": "https://www.figma.com/proto/G0X0GH3rUmINdzoX5WMPQG/AfroQash?node-id=84-628&page-id=84%3A146&t=DwQKoEoiCCdCTmh4-1",
+  "websiteLink": "https://afroqash.com/",
+  "status": "online",
+  "impact": {
+    "fr": [
+      "Paiement sans contact de téléphone à téléphone pour les commerces de proximité",
+      "Parcours pensés pour des commerçants peu à l'aise avec les applications complexes"
+    ],
+    "en": [
+      "Phone-to-phone contactless payment for local shops",
+      "Journeys designed for merchants who are not comfortable with complex apps"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "AfroQash est une application mobile de paiement sans contact par NFC, de smartphone à smartphone, pensée pour les commerces de proximité en Afrique de l'Ouest. J'ai conçu seul l'application mobile.",
+      "categoryLabel": "Fintech mobile",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "AfroQash is an NFC contactless payment mobile app, phone to phone, built for local shops in West Africa. I designed the mobile app on my own.",
+      "categoryLabel": "Mobile fintech",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Dans les boutiques, marchés et restaurants, l'essentiel des paiements se fait encore en espèces.",
+      "problem": "Rendu de monnaie, erreurs de caisse, risque lié aux espèces, contestations de paiement et applications trop complexes pour une partie des commerçants.",
+      "solution": "Une application qui permet d'envoyer et de recevoir de l'argent d'un simple contact entre deux téléphones, avec portefeuille, historique et lien Mobile Money.",
+      "design": "Conception complète de l'application mobile : accueil avec solde et actions rapides (payer, encaisser, recharger, retirer), paiement NFC, confirmation par code PIN, portefeuille et historique, avec des parcours courts et lisibles pour tous les niveaux d'aisance numérique.",
+      "results": "Application disponible sur Android."
+    },
+    "en": {
+      "context": "In shops, markets and restaurants, most payments are still made in cash.",
+      "problem": "Giving change, till errors, cash-related risks, payment disputes and apps too complex for some merchants.",
+      "solution": "An app to send and receive money with a simple tap between two phones, with a wallet, history and Mobile Money link.",
+      "design": "Full design of the mobile app: home screen with balance and quick actions (pay, collect, top up, withdraw), NFC payment, PIN confirmation, wallet and history, with short, readable journeys for every level of digital confidence.",
+      "results": "App available on Android."
+    }
+  }
+}

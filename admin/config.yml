@@ -297,13 +297,63 @@ collections:
                   - { name: icon, label: Icône (Font Awesome), widget: string }
                   - { name: fr, label: Français, widget: object, fields: *title_desc }
                   - { name: en, label: English, widget: object, fields: *title_desc }
+          - name: offers
+            label: Offres
+            widget: object
+            collapsed: true
+            fields:
+              - { name: email, label: "E-mail qui reçoit les demandes (offres et avis)", widget: string }
+              - name: fr
+                label: Textes communs (FR)
+                widget: object
+                fields: &offers_shared
+                  - { name: cta, label: Texte du bouton, widget: string }
+                  - { name: popular, label: "Badge de l'offre mise en avant", widget: string }
+                  - { name: note, label: Note sous les offres, widget: string, required: false }
+              - { name: en, label: Textes communs (EN), widget: object, fields: *offers_shared }
+              - name: design
+                label: Offres design (page designer)
+                widget: object
+                collapsed: true
+                fields: &offers_profile
+                  - { name: fr, label: Français, widget: object, fields: *title_subtitle }
+                  - { name: en, label: English, widget: object, fields: *title_subtitle }
+                  - name: items
+                    label: Offres
+                    label_singular: offre
+                    widget: list
+                    collapsed: true
+                    summary: "{{fields.fr.title}} ({{fields.price.fr}})"
+                    fields:
+                      - { name: highlight, label: Mettre en avant, widget: boolean, default: false }
+                      - name: price
+                        label: Prix affiché
+                        widget: object
+                        fields:
+                          - { name: fr, label: Français, widget: string, hint: "ex. À partir de 150 € ou Sur devis" }
+                          - { name: en, label: English, widget: string, hint: "ex. From €150 or Custom quote" }
+                      - name: fr
+                        label: Français
+                        widget: object
+                        fields: &offer_texts
+                          - { name: title, label: "Nom de l'offre", widget: string }
+                          - { name: desc, label: Description, widget: text }
+                          - { name: features, label: Inclus, widget: list, field: { name: feature, label: Élément, widget: string } }
+                      - { name: en, label: English, widget: object, fields: *offer_texts }
+              - { name: dev, label: Offres développement (page développeur), widget: object, collapsed: true, fields: *offers_profile }
           - name: testimonials
             label: Témoignages
             widget: object
             collapsed: true
             fields:
-              - { name: fr, label: Français, widget: object, fields: *title_subtitle }
-              - { name: en, label: English, widget: object, fields: *title_subtitle }
+              - name: fr
+                label: Français
+                widget: object
+                fields: &testimonials_meta
+                  - { name: title, label: Titre, widget: string }
+                  - { name: subtitle, label: Sous-titre, widget: string, required: false }
+                  - { name: leaveReview, label: Bouton « Laisser un avis », widget: string, required: false }
+              - { name: en, label: English, widget: object, fields: *testimonials_meta }
               - name: items
                 label: Avis
                 label_singular: avis

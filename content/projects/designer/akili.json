@@ -1,7 +1,7 @@
 {
   "name": "AKILI",
   "featured": false,
-  "order": 50,
+  "order": 120,
   "category": "mobile-learning",
   "categoryColor": "purple",
   "image": "/assets/images/akili.png",
@@ -22,14 +22,14 @@
   },
   "caseStudy": {
     "fr": {
-      "context": "Landing pour une app éducative — conversion vers l’abonnement.",
+      "context": "Landing page pour une app éducative, pensée pour convertir vers l’abonnement.",
       "problem": "Message valeur peu immédiat au-dessus de la ligne de flottaison.",
       "solution": "Storytelling produit, preuves sociales, CTA répétés sans agresser.",
       "design": "Sections modulaires, illustration cohérente avec la marque.",
       "results": "Meilleure lisibilité de l’offre (à mesurer côté analytics)."
     },
     "en": {
-      "context": "Landing page for an educational app—subscription conversion.",
+      "context": "Landing page for an educational app, built to convert to subscription.",
       "problem": "Value proposition not immediate enough above the fold.",
       "solution": "Product storytelling, social proof, repeated CTAs without noise.",
       "design": "Modular sections, brand-consistent visuals.",

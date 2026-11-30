@@ -1,0 +1,63 @@
+{
+  "name": "GVMLease",
+  "featured": false,
+  "order": 50,
+  "category": "mobile-application",
+  "categoryColor": "green",
+  "image": "/assets/images/gvmlease.jpg",
+  "demoLink": "https://gvm-frontend.web.niyiexpertise.com/",
+  "githubLink": null,
+  "status": "completed",
+  "impact": {
+    "fr": [
+      "Rappels d'échéance par notifications push",
+      "Carte des stations en temps réel et facturation intégrées à l'application"
+    ],
+    "en": [
+      "Due date reminders through push notifications",
+      "Real-time station map and invoicing built into the app"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "Développement de l'application mobile GVMLease en Flutter : notifications push de rappel d'échéance, carte des stations en temps réel, intégration de la facturation, ainsi que des corrections sur le frontend web.",
+      "categoryLabel": "Application mobile",
+      "status": "Terminé",
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Notifications push",
+        "Carte temps réel",
+        "React"
+      ]
+    },
+    "en": {
+      "description": "Development of the GVMLease mobile app in Flutter: push notifications for due date reminders, a real-time station map, invoicing integration, plus fixes on the web frontend.",
+      "categoryLabel": "Mobile application",
+      "status": "Completed",
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Push notifications",
+        "Real-time map",
+        "React"
+      ]
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Application de paiement à crédit pour des conducteurs de motos électriques Spiro.",
+      "problem": "Les conducteurs devaient être prévenus à temps de leurs échéances et trouver facilement les stations de recharge.",
+      "solution": "Ajout des notifications push de rappel, intégration de la carte en temps réel et de la facturation dans l'application mobile, corrections sur le frontend web.",
+      "design": "Flutter pour l'application mobile, React pour les corrections sur le frontend web, travail en équipe.",
+      "results": "Fonctionnalités livrées dans l'application."
+    },
+    "en": {
+      "context": "Credit payment app for Spiro electric motorbike riders.",
+      "problem": "Riders needed timely reminders of their instalments and an easy way to find charging stations.",
+      "solution": "Added reminder push notifications, integrated the real-time map and invoicing into the mobile app, and fixed issues on the web frontend.",
+      "design": "Flutter for the mobile app, React for fixes on the web frontend, as part of a team.",
+      "results": "Features shipped in the app."
+    }
+  }
+}

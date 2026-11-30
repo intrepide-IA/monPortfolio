@@ -1,7 +1,7 @@
 {
   "name": "AS GREEN",
   "featured": false,
-  "order": 60,
+  "order": 130,
   "category": "e-commerce",
   "categoryColor": "green",
   "image": "/assets/images/as-green.png",
@@ -22,7 +22,7 @@
   },
   "caseStudy": {
     "fr": {
-      "context": "E-commerce agroalimentaire pour des jus d’ananas — commande en ligne.",
+      "context": "E-commerce agroalimentaire pour des jus d’ananas, avec commande en ligne.",
       "problem": "Mettre en valeur le produit, la marque et le tunnel d’achat sans surcharger la page.",
       "solution": "Grille produit claire, fiches détaillées, CTA de commande visibles.",
       "design": "UI fraîche alignée sur l’univers naturel, responsive e-commerce.",
@@ -33,7 +33,7 @@
       "problem": "Showcase product, brand and checkout flow without cluttering the page.",
       "solution": "Clear product grid, detailed pages, visible purchase CTAs.",
       "design": "Fresh UI aligned with a natural brand, responsive e-commerce.",
-      "results": "Simpler purchase path and stronger product image—tune with your analytics."
+      "results": "Simpler purchase path and stronger product image."
     }
   }
 }

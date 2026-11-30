@@ -1,6 +1,300 @@
 {
   "recentProjects": [
     {
+      "categoryColor": "orange",
+      "status": "online",
+      "id": "ocd-africa",
+      "name": "OCD Live",
+      "category": "web-platform",
+      "image": "/assets/images/ocd-africa.jpg",
+      "demoLink": "https://ocdlive-africa.vercel.app/",
+      "githubLink": null,
+      "impact": {
+        "fr": [
+          "Réservation d'un live TikTok en studio ou à distance en quelques clics",
+          "Site réalisé dans le cadre d'un challenge public"
+        ],
+        "en": [
+          "Booking a TikTok live session in the studio or remotely in a few clicks",
+          "Website built as part of a public challenge"
+        ]
+      },
+      "translations": {
+        "fr": {
+          "description": "Site que j'ai développé pour le challenge lancé par l'influenceur Bovann sur TikTok autour de son projet OCD Live : les vendeurs réservent un live pour présenter leurs produits, au studio à Lomé ou depuis chez eux.",
+          "categoryLabel": "Plateforme web",
+          "status": "En ligne",
+          "technologies": [
+            "Next.js",
+            "React"
+          ]
+        },
+        "en": {
+          "description": "Website I built for the challenge launched by TikTok influencer Bovann around his OCD Live project: sellers book a live session to present their products, at the studio in Lomé or from home.",
+          "categoryLabel": "Web platform",
+          "status": "Online",
+          "technologies": [
+            "Next.js",
+            "React"
+          ]
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "OCD Live aide les vendeurs à présenter leurs produits en direct sur TikTok. L'influenceur Bovann a ouvert un challenge pour imaginer le site du projet.",
+          "problem": "Expliquer l'offre et amener le visiteur à réserver son live le plus vite possible.",
+          "solution": "Une page d'accueil centrée sur deux formats (présentiel au studio, à distance), avec packages, fonctionnement, FAQ et parcours de réservation.",
+          "design": "Next.js, mise en page responsive, appels à l'action visibles dès le premier écran.",
+          "results": "Site en ligne, proposé dans le cadre du challenge."
+        },
+        "en": {
+          "context": "OCD Live helps sellers present their products live on TikTok. Influencer Bovann opened a challenge to design the project's website.",
+          "problem": "Explaining the offer and getting visitors to book their live session as quickly as possible.",
+          "solution": "A home page built around two formats (in the studio, remote), with packages, how it works, FAQ and a booking flow.",
+          "design": "Next.js, responsive layout, calls to action visible from the first screen.",
+          "results": "Website live, submitted for the challenge."
+        }
+      }
+    },
+    {
+      "categoryColor": "cyan",
+      "status": "online",
+      "id": "onile",
+      "name": "Onílé",
+      "category": "property-management",
+      "image": "/assets/images/onile.jpg",
+      "demoLink": "https://onileapp.vercel.app/",
+      "githubLink": null,
+      "impact": {
+        "fr": [
+          "Loyers, électricité prépayée, contrats et reçus suivis depuis un seul téléphone",
+          "Application gratuite, ouverte à tous les propriétaires"
+        ],
+        "en": [
+          "Rent, prepaid electricity, contracts and receipts tracked from a single phone",
+          "Free app, open to every landlord"
+        ]
+      },
+      "translations": {
+        "fr": {
+          "description": "Onílé est une application de gestion locative que j'ai créée pour gérer la maison dont je m'occupe : loyers, échéances, factures, contrats et électricité prépayée. Elle fonctionne sans internet, envoie reçus et factures sur WhatsApp, et est aujourd'hui ouverte gratuitement à tous.",
+          "categoryLabel": "Gestion locative",
+          "status": "En ligne",
+          "technologies": [
+            "React Native",
+            "WhatsApp",
+            "Mode hors ligne"
+          ]
+        },
+        "en": {
+          "description": "Onílé is a property management app I created to run the house I manage: rent, due dates, invoices, contracts and prepaid electricity. It works offline, sends receipts and invoices over WhatsApp, and is now free for anyone to use.",
+          "categoryLabel": "Property management",
+          "status": "Online",
+          "technologies": [
+            "React Native",
+            "WhatsApp",
+            "Offline mode"
+          ]
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "Je gère une maison en location à Cotonou. Le suivi se faisait dans un cahier : qui a payé, qui est en retard, combien reste-t-il d'électricité dans chaque chambre.",
+          "problem": "Avances de plusieurs mois, paiements partiels, cautions, compteurs prépayés et échanges avec les locataires sur WhatsApp : difficile de garder des comptes justes.",
+          "solution": "Une application qui crée les échéances chaque mois, répartit les avances, calcule l'index de coupure de l'électricité, prévient avant les retards et envoie les documents sur WhatsApp avec un message déjà rédigé. Contrat et état des lieux signés au doigt sur place.",
+          "design": "Développée en React Native par moi, en tant que fondateur. Pensée pour la façon dont on loue réellement au Bénin : trois mois de caution, premier loyer le mois suivant, compteur prépayé.",
+          "results": "J'utilise l'application au quotidien pour ma propre gestion, et elle est maintenant disponible gratuitement sur Android."
+        },
+        "en": {
+          "context": "I manage a rented house in Cotonou. Tracking was done in a notebook: who paid, who is late, how much electricity is left in each room.",
+          "problem": "Rent paid months in advance, partial payments, deposits, prepaid meters and tenant exchanges on WhatsApp made it hard to keep accurate accounts.",
+          "solution": "An app that creates due dates every month, spreads advance payments, calculates the electricity cut-off reading, warns before late payments and sends documents over WhatsApp with a pre-written message. Contract and inventory signed by finger on site.",
+          "design": "Built in React Native by me as founder. Designed for how renting really works in Benin: three months' deposit, first rent the following month, prepaid meter.",
+          "results": "I use the app every day to manage my own property, and it is now available for free on Android."
+        }
+      }
+    },
+    {
+      "categoryColor": "green",
+      "status": "online",
+      "id": "geobiz",
+      "name": "GEOBIZ",
+      "category": "web-platform",
+      "image": "/assets/images/geobiz.jpg",
+      "demoLink": "https://geobiz-benin.vercel.app/",
+      "githubLink": null,
+      "impact": {
+        "fr": [
+          "Des commerces de proximité rendus visibles sur Google avec des informations vérifiées sur place",
+          "Des missions rémunérées pour des étudiants agents terrain"
+        ],
+        "en": [
+          "Local businesses made visible on Google with information verified on site",
+          "Paid missions for student field agents"
+        ]
+      },
+      "translations": {
+        "fr": {
+          "description": "GEOBIZ, plateforme dont je suis le fondateur, rend les commerces béninois visibles sur Google : un agent vérifié passe photographier l'établissement, l'équipe contrôle chaque information et la fiche Google est créée ou complétée. Paiement par Mobile Money et suivi des missions en ligne.",
+          "categoryLabel": "Plateforme web",
+          "status": "En ligne",
+          "technologies": [
+            "React",
+            "Vite",
+            "Mobile Money"
+          ]
+        },
+        "en": {
+          "description": "GEOBIZ, a platform I founded, makes Beninese businesses visible on Google: a verified agent photographs the premises, the team checks every detail and the Google listing is created or completed. Mobile Money payment and online mission tracking.",
+          "categoryLabel": "Web platform",
+          "status": "Online",
+          "technologies": [
+            "React",
+            "Vite",
+            "Mobile Money"
+          ]
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "Beaucoup de maquis, boutiques, pharmacies et salons au Bénin n'ont pas de fiche Google, ou une fiche incomplète.",
+          "problem": "Les clients cherchent « près de moi » sur Google et ne trouvent ni l'adresse, ni les horaires, ni le numéro.",
+          "solution": "Une plateforme où le commerçant s'inscrit, choisit une offre, paie en Mobile Money, puis un agent terrain vient prendre les photos et vérifier les informations. Le commerçant suit l'avancement depuis son espace. Un parcours dédié permet aussi de recruter des agents.",
+          "design": "Développée par moi, en tant que fondateur, en React et Vite. Interface mobile d'abord, offres et frais expliqués clairement, sans renouvellement automatique.",
+          "results": "Plateforme en ligne et en cours de développement."
+        },
+        "en": {
+          "context": "Many eateries, shops, pharmacies and salons in Benin have no Google listing, or an incomplete one.",
+          "problem": "Customers search \"near me\" on Google and can't find the address, opening hours or phone number.",
+          "solution": "A platform where merchants sign up, choose a plan and pay with Mobile Money, then a field agent comes to take photos and check the details. Merchants follow progress from their dashboard. A dedicated flow also recruits agents.",
+          "design": "Built by me as founder with React and Vite. Mobile-first interface, plans and fees explained plainly, no automatic renewal.",
+          "results": "Platform live and under active development."
+        }
+      }
+    }
+  ],
+  "allProjects": [
+    {
+      "categoryColor": "purple",
+      "status": "online",
+      "id": "residence-jodikca-dev",
+      "name": "Résidence Jodikca",
+      "category": "web-application",
+      "image": "/assets/images/residence-jodikca.jpg",
+      "demoLink": "https://residencejodikca.com/",
+      "githubLink": null,
+      "impact": {
+        "fr": [
+          "Site public et administration intégrés de bout en bout",
+          "Interface responsive sur mobile, tablette et desktop"
+        ],
+        "en": [
+          "Public website and back office built end to end",
+          "Responsive interface on mobile, tablet and desktop"
+        ]
+      },
+      "translations": {
+        "fr": {
+          "description": "Développeur frontend sur le projet : intégration des vues du site public et de l'administration de la résidence, jusqu'à la responsivité.",
+          "categoryLabel": "Application web",
+          "status": "En ligne",
+          "technologies": [
+            "React",
+            "Vite",
+            "i18next"
+          ]
+        },
+        "en": {
+          "description": "Frontend developer on the project: built the views of the public website and of the residence's back office, including responsiveness.",
+          "categoryLabel": "Web application",
+          "status": "Online",
+          "technologies": [
+            "React",
+            "Vite",
+            "i18next"
+          ]
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "Résidence hôtelière à Cotonou qui souhaitait un site de réservation et une administration pour gérer l'ensemble de l'établissement.",
+          "problem": "Traduire fidèlement les maquettes en interface fonctionnelle, côté public comme côté administration, sur toutes les tailles d'écran.",
+          "solution": "Intégration des pages publiques (accueil, à propos, galerie, recherche de disponibilités, réservation) et des écrans d'administration, connectés à l'API du projet.",
+          "design": "React, Vite, site bilingue FR/EN avec i18next et choix de la devise d'affichage, mise en page responsive.",
+          "results": "Site en ligne sur residencejodikca.com."
+        },
+        "en": {
+          "context": "A serviced residence in Cotonou that needed a booking website and a back office to run the whole property.",
+          "problem": "Turning the mockups into a working interface, public side and back office, on every screen size.",
+          "solution": "Built the public pages (home, about, gallery, availability search, booking) and the back office screens, connected to the project's API.",
+          "design": "React, Vite, bilingual FR/EN site with i18next and display currency selection, responsive layout.",
+          "results": "Website live at residencejodikca.com."
+        }
+      }
+    },
+    {
+      "categoryColor": "green",
+      "status": "completed",
+      "id": "gvmlease-dev",
+      "name": "GVMLease",
+      "category": "mobile-application",
+      "image": "/assets/images/gvmlease.jpg",
+      "demoLink": "https://gvm-frontend.web.niyiexpertise.com/",
+      "githubLink": null,
+      "impact": {
+        "fr": [
+          "Rappels d'échéance par notifications push",
+          "Carte des stations en temps réel et facturation intégrées à l'application"
+        ],
+        "en": [
+          "Due date reminders through push notifications",
+          "Real-time station map and invoicing built into the app"
+        ]
+      },
+      "translations": {
+        "fr": {
+          "description": "Développement de l'application mobile GVMLease en Flutter : notifications push de rappel d'échéance, carte des stations en temps réel, intégration de la facturation, ainsi que des corrections sur le frontend web.",
+          "categoryLabel": "Application mobile",
+          "status": "Terminé",
+          "technologies": [
+            "Flutter",
+            "Dart",
+            "Notifications push",
+            "Carte temps réel",
+            "React"
+          ]
+        },
+        "en": {
+          "description": "Development of the GVMLease mobile app in Flutter: push notifications for due date reminders, a real-time station map, invoicing integration, plus fixes on the web frontend.",
+          "categoryLabel": "Mobile application",
+          "status": "Completed",
+          "technologies": [
+            "Flutter",
+            "Dart",
+            "Push notifications",
+            "Real-time map",
+            "React"
+          ]
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "Application de paiement à crédit pour des conducteurs de motos électriques Spiro.",
+          "problem": "Les conducteurs devaient être prévenus à temps de leurs échéances et trouver facilement les stations de recharge.",
+          "solution": "Ajout des notifications push de rappel, intégration de la carte en temps réel et de la facturation dans l'application mobile, corrections sur le frontend web.",
+          "design": "Flutter pour l'application mobile, React pour les corrections sur le frontend web, travail en équipe.",
+          "results": "Fonctionnalités livrées dans l'application."
+        },
+        "en": {
+          "context": "Credit payment app for Spiro electric motorbike riders.",
+          "problem": "Riders needed timely reminders of their instalments and an easy way to find charging stations.",
+          "solution": "Added reminder push notifications, integrated the real-time map and invoicing into the mobile app, and fixed issues on the web frontend.",
+          "design": "Flutter for the mobile app, React for fixes on the web frontend, as part of a team.",
+          "results": "Features shipped in the app."
+        }
+      }
+    },
+    {
       "categoryColor": "purple",
       "status": "completed",
       "id": "kowo-web",
@@ -45,6 +339,54 @@
           "solution": "Frontend development of a management and analysis dashboard.",
           "design": "React JSX interface development focused on usability, data readability and productivity.",
           "results": "Functional dashboard simplifying financing request analysis and monitoring."
+        }
+      }
+    },
+    {
+      "categoryColor": "green",
+      "status": "completed",
+      "id": "locagest-pro",
+      "name": "Locagest Pro",
+      "category": "mobile-application",
+      "image": "/assets/images/locagest-pro.png",
+      "demoLink": null,
+      "githubLink": null,
+      "translations": {
+        "fr": {
+          "description": "Application mobile développée en Flutter avec une base de données SQLite locale. Elle permet de gérer les loyers, la consommation d’électricité et les informations des locataires dans une maison standard, sans connexion internet.",
+          "categoryLabel": "Application Mobile",
+          "status": "En production",
+          "technologies": [
+            "Flutter",
+            "Dart",
+            "SQLite"
+          ]
+        },
+        "en": {
+          "description": "Mobile application developed with Flutter using a local SQLite database. It manages rent payments, electricity consumption and tenant records for a standard household, fully offline.",
+          "categoryLabel": "Mobile Application",
+          "status": "In production",
+          "technologies": [
+            "Flutter",
+            "Dart",
+            "SQLite"
+          ]
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "App Flutter hors-ligne pour gestion locative et énergie dans une maison.",
+          "problem": "Fiabilité des données sans réseau, saisies simples pour un usage quotidien.",
+          "solution": "SQLite local, écrans par cas d’usage (loyer, électricité, fiches locataires), validations.",
+          "design": "Flutter, state management adapté, modèle de données normalisé.",
+          "results": "Usage terrain sans dépendance réseau ; base de données cohérente sur le long terme."
+        },
+        "en": {
+          "context": "Offline Flutter app for rent and energy management in a household.",
+          "problem": "Data reliability offline and simple daily inputs.",
+          "solution": "Local SQLite, screens per use case (rent, power, tenant records), validation.",
+          "design": "Flutter, appropriate state management, normalized data model.",
+          "results": "Field use without network dependency; consistent long-term database."
         }
       }
     },
@@ -97,104 +439,6 @@
       }
     },
     {
-      "categoryColor": "blue",
-      "status": "completed",
-      "id": "la-boussole-btp-dev",
-      "name": "La Boussole BTP",
-      "category": "web-application",
-      "image": "/assets/images/la-boussole-btp.png",
-      "demoLink": "https://laboussolebtp.com/",
-      "githubLink": null,
-      "translations": {
-        "fr": {
-          "description": "Site vitrine développé en React JSX pour une entreprise béninoise du BTP. La plateforme présente les services, domaines d’intervention et réalisations de l’entreprise avec une interface moderne et responsive.",
-          "categoryLabel": "Application Web",
-          "status": "En ligne",
-          "technologies": [
-            "React",
-            "JavaScript",
-            "Tailwind CSS"
-          ]
-        },
-        "en": {
-          "description": "Corporate website developed with React JSX for a Beninese construction company. The platform showcases services, expertise and completed projects through a modern and responsive interface.",
-          "categoryLabel": "Web Application",
-          "status": "Online",
-          "technologies": [
-            "React",
-            "JavaScript",
-            "Tailwind CSS"
-          ]
-        }
-      },
-      "caseStudy": {
-        "fr": {
-          "context": "Site vitrine React pour une PME du BTP au Bénin.",
-          "problem": "Structurer beaucoup de contenus (services, réalisations) sans alourdir la navigation.",
-          "solution": "Composants réutilisables, sections modulaires, performance (lazy images, découpage du code).",
-          "design": "React, Tailwind CSS, mise en page responsive mobile-first.",
-          "results": "Temps de chargement maîtrisé et parcours utilisateur plus clair pour les prospects."
-        },
-        "en": {
-          "context": "React showcase site for a Beninese construction SME.",
-          "problem": "Structure rich content (services, projects) without heavy navigation.",
-          "solution": "Reusable components, modular sections, performance (lazy images, code splitting).",
-          "design": "React, Tailwind CSS, mobile-first responsive layout.",
-          "results": "Controlled load times and a clearer journey for prospects."
-        }
-      }
-    }
-  ],
-  "allProjects": [
-    {
-      "categoryColor": "green",
-      "status": "completed",
-      "id": "locagest-pro",
-      "name": "Locagest Pro",
-      "category": "mobile-application",
-      "image": "/assets/images/locagest-pro.png",
-      "demoLink": null,
-      "githubLink": null,
-      "translations": {
-        "fr": {
-          "description": "Application mobile développée en Flutter avec une base de données SQLite locale. Elle permet de gérer les loyers, la consommation d’électricité et les informations des locataires dans une maison standard, sans connexion internet.",
-          "categoryLabel": "Application Mobile",
-          "status": "En production",
-          "technologies": [
-            "Flutter",
-            "Dart",
-            "SQLite"
-          ]
-        },
-        "en": {
-          "description": "Mobile application developed with Flutter using a local SQLite database. It manages rent payments, electricity consumption and tenant records for a standard household, fully offline.",
-          "categoryLabel": "Mobile Application",
-          "status": "In production",
-          "technologies": [
-            "Flutter",
-            "Dart",
-            "SQLite"
-          ]
-        }
-      },
-      "caseStudy": {
-        "fr": {
-          "context": "App Flutter hors-ligne pour gestion locative et énergie dans une maison.",
-          "problem": "Fiabilité des données sans réseau, saisies simples pour un usage quotidien.",
-          "solution": "SQLite local, écrans par cas d’usage (loyer, électricité, fiches locataires), validations.",
-          "design": "Flutter, state management adapté, modèle de données normalisé.",
-          "results": "Usage terrain sans dépendance réseau ; base de données cohérente sur le long terme."
-        },
-        "en": {
-          "context": "Offline Flutter app for rent and energy management in a household.",
-          "problem": "Data reliability offline and simple daily inputs.",
-          "solution": "Local SQLite, screens per use case (rent, power, tenant records), validation.",
-          "design": "Flutter, appropriate state management, normalized data model.",
-          "results": "Field use without network dependency; consistent long-term database."
-        }
-      }
-    },
-    {
       "categoryColor": "purple",
       "status": "completed",
       "id": "wabenin",
@@ -241,6 +485,54 @@
           "solution": "Laravel REST API, React front consuming endpoints, relational MySQL schema.",
           "design": "Layered architecture, forms and lists optimized for readability.",
           "results": "Graduation project delivered with working discovery / event flows."
+        }
+      }
+    },
+    {
+      "categoryColor": "blue",
+      "status": "completed",
+      "id": "la-boussole-btp-dev",
+      "name": "La Boussole BTP",
+      "category": "web-application",
+      "image": "/assets/images/la-boussole-btp.png",
+      "demoLink": "https://laboussolebtp.com/",
+      "githubLink": null,
+      "translations": {
+        "fr": {
+          "description": "Site vitrine développé en React JSX pour une entreprise béninoise du BTP. La plateforme présente les services, domaines d’intervention et réalisations de l’entreprise avec une interface moderne et responsive.",
+          "categoryLabel": "Application Web",
+          "status": "En ligne",
+          "technologies": [
+            "React",
+            "JavaScript",
+            "Tailwind CSS"
+          ]
+        },
+        "en": {
+          "description": "Corporate website developed with React JSX for a Beninese construction company. The platform showcases services, expertise and completed projects through a modern and responsive interface.",
+          "categoryLabel": "Web Application",
+          "status": "Online",
+          "technologies": [
+            "React",
+            "JavaScript",
+            "Tailwind CSS"
+          ]
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "Site vitrine React pour une PME du BTP au Bénin.",
+          "problem": "Structurer beaucoup de contenus (services, réalisations) sans alourdir la navigation.",
+          "solution": "Composants réutilisables, sections modulaires, performance (lazy images, découpage du code).",
+          "design": "React, Tailwind CSS, mise en page responsive mobile-first.",
+          "results": "Temps de chargement maîtrisé et parcours utilisateur plus clair pour les prospects."
+        },
+        "en": {
+          "context": "React showcase site for a Beninese construction SME.",
+          "problem": "Structure rich content (services, projects) without heavy navigation.",
+          "solution": "Reusable components, modular sections, performance (lazy images, code splitting).",
+          "design": "React, Tailwind CSS, mobile-first responsive layout.",
+          "results": "Controlled load times and a clearer journey for prospects."
         }
       }
     }

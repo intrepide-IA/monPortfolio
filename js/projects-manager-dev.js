@@ -70,6 +70,8 @@ class ProjectsManager {
     const lang = this.currentLang;
     const cs = project.caseStudy[lang] || project.caseStudy.fr;
     const L = this.getCaseStudyLabels();
+    const impactLines =
+      (project.impact && (project.impact[lang] || project.impact.fr)) || [];
     const row = (label, text) =>
       text
         ? `<div class="case-study-row">
@@ -86,10 +88,20 @@ class ProjectsManager {
         ${row(L.solution, cs.solution)}
         ${row(L.design, cs.design)}
         ${
-          cs.results
+          cs.results || impactLines.length
             ? `<div class="rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-4 mt-2">
             <p class="text-xs uppercase tracking-wide text-emerald-300/90 mb-1">${escapeHtml(L.results)}</p>
-            <p class="text-gray-200 leading-relaxed">${escapeHtml(cs.results)}</p>
+            ${cs.results ? `<p class="text-gray-200 leading-relaxed">${escapeHtml(cs.results)}</p>` : ""}
+            ${
+              impactLines.length
+                ? `<ul class="text-gray-200 space-y-1.5 list-none mt-3">${impactLines
+                    .map(
+                      (line) =>
+                        `<li class="flex items-start gap-2"><i class="fas fa-check text-emerald-400 mt-1 flex-shrink-0"></i><span>${escapeHtml(line)}</span></li>`
+                    )
+                    .join("")}</ul>`
+                : ""
+            }
           </div>`
             : ""
         }
@@ -170,7 +182,7 @@ class ProjectsManager {
         </div>
         <p class="text-gray-300 mt-6 mb-6">${trans.description}</p>
         <div class="relative h-40 mt-6 rounded-xl overflow-hidden group">
-          <img class="w-full h-full object-cover transition duration-500 group-hover:scale-[1.02]" src="${project.image}" alt="${escapeHtml(project.name)} — aperçu projet" loading="lazy" decoding="async">
+          <img class="w-full h-full object-cover transition duration-500 group-hover:scale-[1.02]" src="${project.image}" alt="Aperçu du projet ${escapeHtml(project.name)}" loading="lazy" decoding="async">
           ${csDesktop}
         </div>
         ${csMobile}
@@ -227,7 +239,7 @@ class ProjectsManager {
     return `
       <div class="feature-panel holographic rounded-2xl overflow-hidden transition-all duration-700 hover:transform hover:scale-105">
         <div class="relative h-64 group">
-          <img class="w-full h-full object-cover transition duration-500 group-hover:scale-[1.02]" src="${project.image}" alt="${escapeHtml(project.name)} — aperçu projet" loading="lazy" decoding="async">
+          <img class="w-full h-full object-cover transition duration-500 group-hover:scale-[1.02]" src="${project.image}" alt="Aperçu du projet ${escapeHtml(project.name)}" loading="lazy" decoding="async">
           <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent pointer-events-none"></div>
           <div class="absolute bottom-0 left-0 p-6 pointer-events-none">
             <h3 class="text-2xl font-bold mb-1">${project.name}</h3>
@@ -301,9 +313,25 @@ class ProjectsManager {
       return;
     }
 
-    container.innerHTML = allProjects
+    const { current, items } = paginateProjects(allProjects, this.allProjectsPage);
+    this.allProjectsPage = current;
+
+    container.innerHTML = items
       .map((project) => this.generateFullProjectCard(project))
       .join("");
+
+    renderProjectsPagination({
+      container,
+      total: allProjects.length,
+      page: current,
+      lang: this.currentLang,
+      onChange: (page) => {
+        this.allProjectsPage = page;
+        this.renderAllProjects();
+        if (typeof window.initScrollAnimations === "function") window.initScrollAnimations();
+        container.closest("section")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      },
+    });
   }
 
   updateProjects() {

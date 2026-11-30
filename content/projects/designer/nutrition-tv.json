@@ -1,7 +1,7 @@
 {
   "name": "Nutrition TV",
-  "featured": true,
-  "order": 10,
+  "featured": false,
+  "order": 60,
   "category": "health-platform",
   "categoryColor": "green",
   "image": "/assets/images/nutritiontv.png",

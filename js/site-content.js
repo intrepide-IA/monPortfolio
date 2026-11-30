@@ -330,6 +330,22 @@
     const lang = getLang();
     const meta = siteData.testimonials[lang] || siteData.testimonials.fr;
     const items = siteData.testimonials.items || [];
+    // « Laisser un avis » : e-mail pré-rempli pour recueillir de vrais avis clients
+    const reviewEmail = ((siteData.offers && siteData.offers.email) || "").trim();
+    const reviewSubject = lang === "en" ? "Review of our collaboration" : "Avis sur notre collaboration";
+    const reviewBody =
+      lang === "en"
+        ? "Hello Imdad,\n\nName:\nRole and company:\nProject:\nRating (1 to 5):\n\nMy review:\n\nI agree to this review being published on your portfolio: yes / no\n"
+        : "Bonjour Imdad,\n\nNom :\nFonction et entreprise :\nProjet :\nNote (1 à 5) :\n\nMon avis :\n\nJ'accepte que cet avis soit publié sur votre portfolio : oui / non\n";
+    const reviewCta =
+      reviewEmail && meta.leaveReview
+        ? `<div class="text-center mt-10">
+            <a href="mailto:${reviewEmail}?subject=${encodeURIComponent(reviewSubject)}&body=${encodeURIComponent(reviewBody)}"
+               class="inline-flex items-center gap-2 rounded-full border border-purple-400/60 px-6 py-3 text-purple-200 hover:bg-purple-500/15 transition-colors">
+              <i class="fas fa-pen" aria-hidden="true"></i>${escapeHtml(meta.leaveReview)}
+            </a>
+          </div>`
+        : "";
     const prevLabel = lang === "en" ? "Previous testimonial" : "Témoignage précédent";
     const nextLabel = lang === "en" ? "Next testimonial" : "Témoignage suivant";
 
@@ -371,6 +387,7 @@
           </div>
           <div class="testimonials-carousel__dots flex flex-wrap justify-center gap-2 mt-8 min-h-[1.25rem]" role="tablist" aria-label="${escapeHtml(meta.title)}"></div>
         </div>
+        ${reviewCta}
       </div>`;
 
     initTestimonialsCarousel(items.length);
@@ -397,6 +414,7 @@
     renderSpecializations();
     renderMethod();
     renderServices();
+    renderOffers();
     renderTestimonials();
     renderContactExtras();
   }

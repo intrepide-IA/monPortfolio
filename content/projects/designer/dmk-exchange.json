@@ -1,7 +1,7 @@
 {
   "name": "DMK Exchange",
   "featured": false,
-  "order": 10,
+  "order": 50,
   "category": "fintech",
   "categoryColor": "blue",
   "image": "/assets/images/dmkexchange.png",

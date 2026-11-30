@@ -1,7 +1,7 @@
 {
   "name": "SCANR",
   "featured": false,
-  "order": 20,
+  "order": 80,
   "category": "saas-platform",
   "categoryColor": "green",
   "image": "/assets/images/scanrsite.png",

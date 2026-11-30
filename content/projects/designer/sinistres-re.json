@@ -1,7 +1,7 @@
 {
   "name": "SINISTRES-RE",
   "featured": false,
-  "order": 120,
+  "order": 190,
   "category": "insurance-platform",
   "categoryColor": "purple",
   "image": "/assets/images/sinistre.png",
@@ -33,7 +33,7 @@
       "problem": "Reassure users on a sensitive topic with clear legal steps.",
       "solution": "Case-based flows, educational content, visible forms and CTAs.",
       "design": "Sober, credible tone and strong hierarchy for long-form reading.",
-      "results": "Better user guidance in their steps—refine with real feedback."
+      "results": "Better user guidance in their steps."
     }
   }
 }

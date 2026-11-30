@@ -1,0 +1,49 @@
+{
+  "name": "GVMLease",
+  "featured": true,
+  "order": 30,
+  "category": "mobility-fintech",
+  "categoryColor": "green",
+  "image": "/assets/images/gvmlease.jpg",
+  "figmaLink": "https://www.figma.com/proto/w64uQSt2AZEgt7wFQSTfEX/GVMLease?node-id=79-29687&page-id=79%3A29686&t=XLitDmX5lioDZuq3-1",
+  "websiteLink": "https://gvm-frontend.web.niyiexpertise.com/",
+  "status": "completed",
+  "impact": {
+    "fr": [
+      "Paiement des échéances en Mobile Money sans déplacement en agence",
+      "Contrat, échéancier, moto et stations de recharge réunis dans une seule application"
+    ],
+    "en": [
+      "Instalments paid with Mobile Money, no trip to the agency",
+      "Contract, schedule, motorbike and charging stations in a single app"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "GVMLease permet aux conducteurs qui acquièrent une moto électrique Spiro à crédit de payer leurs échéances, d'être notifiés à chaque échéance, de suivre leur contrat et de trouver les stations de recharge. J'ai conçu l'application mobile, le site web et l'administration.",
+      "categoryLabel": "Mobilité et paiement",
+      "status": "terminé"
+    },
+    "en": {
+      "description": "GVMLease lets riders who buy a Spiro electric motorbike on credit pay their instalments, get notified before each due date, follow their contract and find charging stations. I designed the mobile app, the website and the back office.",
+      "categoryLabel": "Mobility & payments",
+      "status": "completed"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Des conducteurs de moto électrique Spiro remboursent leur moto par petites échéances quotidiennes ou périodiques.",
+      "problem": "Suivre les paiements, les retards et les contrats à la main est lourd pour les conducteurs comme pour le gestionnaire.",
+      "solution": "Une application mobile pour payer, consulter son échéancier et son contrat, recevoir des rappels et localiser les stations, et une administration pour tout paramétrer : packages, contrats, motos, blocage en cas d'impayé.",
+      "design": "Maquettes de l'application mobile, du site web et de l'administration : parcours en huit étapes du choix du package au premier paiement, contrat numérique signé et renvoyé depuis l'application, tableau de suivi financier.",
+      "results": "Parcours complet conçu de bout en bout, du conducteur à l'administrateur."
+    },
+    "en": {
+      "context": "Spiro electric motorbike riders repay their bike through small daily or periodic instalments.",
+      "problem": "Tracking payments, late payments and contracts by hand is heavy for riders and for the operator.",
+      "solution": "A mobile app to pay, check the schedule and contract, get reminders and find stations, plus a back office to configure everything: packages, contracts, motorbikes, blocking in case of unpaid instalments.",
+      "design": "Mockups of the mobile app, website and back office: an eight-step journey from choosing a package to the first payment, a digital contract signed and returned from the app, and a financial tracking dashboard.",
+      "results": "A complete journey designed end to end, from rider to administrator."
+    }
+  }
+}

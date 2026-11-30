@@ -1,6 +1,60 @@
 {
   "posts": [
     {
+      "slug": "concevoir-parcours-paiement-mobile-money-qui-rassure",
+      "title": "Concevoir un parcours de paiement Mobile Money qui rassure",
+      "date": "2026-11-30",
+      "excerpt": "Échéancier, rappels, reçus, contrat numérique : ce que la conception de GVMLease m'a appris sur les parcours de paiement récurrent en Mobile Money.",
+      "coverImage": "/content/blog/images/concevoir-parcours-paiement-mobile-money-qui-rassure-cover.jpg",
+      "lang": "fr",
+      "published": true
+    },
+    {
+      "slug": "concevoir-une-app-de-paiement-nfc-pour-les-commercants",
+      "title": "Concevoir une app de paiement NFC pour les commerçants de proximité",
+      "date": "2026-11-30",
+      "excerpt": "Rendu de monnaie, contestations, aisance numérique variable : comment j'ai abordé la conception de l'application mobile AfroQash.",
+      "coverImage": "/content/blog/images/concevoir-une-app-de-paiement-nfc-pour-les-commercants-cover.jpg",
+      "lang": "fr",
+      "published": true
+    },
+    {
+      "slug": "concevoir-une-application-qui-fonctionne-sans-internet",
+      "title": "Concevoir une application qui fonctionne sans internet : les leçons d'Onílé",
+      "date": "2026-11-30",
+      "excerpt": "Pourquoi j'ai construit Onílé, mon application de gestion locative en React Native, pour fonctionner hors ligne, et ce que ça change dans la conception.",
+      "coverImage": "/content/blog/images/concevoir-une-application-qui-fonctionne-sans-internet-cover.jpg",
+      "lang": "fr",
+      "published": true
+    },
+    {
+      "slug": "construire-une-landing-page-qui-donne-envie-de-reserver",
+      "title": "Construire une landing page qui donne envie de réserver",
+      "date": "2026-11-30",
+      "excerpt": "Une offre, deux formats, un bouton : retour sur le site OCD Live, développé en Next.js pour le challenge lancé par l'influenceur Bovann.",
+      "coverImage": "/content/blog/images/construire-une-landing-page-qui-donne-envie-de-reserver-cover.jpg",
+      "lang": "fr",
+      "published": true
+    },
+    {
+      "slug": "de-la-maquette-au-code-site-de-reservation-hotelier-react",
+      "title": "De la maquette au code : intégrer un site de réservation hôtelière en React",
+      "date": "2026-11-30",
+      "excerpt": "Site public, réservation, administration, bilingue et multi-devises : retour d'expérience sur l'intégration frontend de Résidence Jodikca.",
+      "coverImage": "/content/blog/images/de-la-maquette-au-code-site-de-reservation-hotelier-react-cover.jpg",
+      "lang": "fr",
+      "published": true
+    },
+    {
+      "slug": "rendre-un-commerce-visible-sur-google-au-benin",
+      "title": "Rendre un commerce visible sur Google au Bénin : ce que GEOBIZ m'apprend",
+      "date": "2026-11-30",
+      "excerpt": "Fiche Google, vraies photos, informations vérifiées : pourquoi j'ai lancé GEOBIZ et comment j'ai pensé le produit pour les commerces de proximité.",
+      "coverImage": "/content/blog/images/rendre-un-commerce-visible-sur-google-au-benin-cover.jpg",
+      "lang": "fr",
+      "published": true
+    },
+    {
       "slug": "5-bonnes-pratiques-ui-ux-pour-vos-dashboards-saas",
       "title": "5 bonnes pratiques UI/UX pour vos dashboards SaaS",
       "date": "2026-04-09",
@@ -19,7 +73,7 @@
       "published": true
     },
     {
-      "slug": "exemple-bienvenue-blog",
+      "slug": "bienvenue-blog-design-ux",
       "title": "Bienvenue sur le blog design & UX",
       "date": "2026-04-03",
       "excerpt": "Comment ce blog complète le portfolio : articles UI/UX, product design et retours d’expérience au Bénin.",
@@ -28,7 +82,7 @@
       "published": true
     },
     {
-      "slug": "mon-titre-d-article-seo",
+      "slug": "concevoir-produit-digital-ui-ux-startups-pme",
       "title": "Concevoir un produit digital efficace en UI/UX : guide pour startups et PME",
       "date": "2026-04-03",
       "excerpt": "Au Bénin et en Afrique de l’Ouest, la demande en produits digitaux performants explose. Startups, PME et institutions recherchent des interfaces simples, fiables et orientées utilisateur. Voici les bases d’une approche UI/UX efficace.",
@@ -37,7 +91,7 @@
       "published": true
     },
     {
-      "slug": "mon-titre",
+      "slug": "design-produits-digitaux-benin",
       "title": "Le design de produits digitaux au Bénin",
       "date": "2026-04-03",
       "excerpt": "Pourquoi le design de produits digitaux devient stratégique au Bénin, et trois recommandations pour concevoir des interfaces claires, accessibles et crédibles.",

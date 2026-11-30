@@ -1,0 +1,49 @@
+{
+  "name": "Résidence Jodikca",
+  "featured": true,
+  "order": 10,
+  "category": "hospitality-platform",
+  "categoryColor": "purple",
+  "image": "/assets/images/residence-jodikca.jpg",
+  "figmaLink": "https://www.figma.com/proto/3rdyHpQ0jAJzta67RyMcqI/R%C3%A9sidence-Jodikca?node-id=272-3869&page-id=7%3A465&t=B8FYXYgjUr1g9mEu-1",
+  "websiteLink": "https://residencejodikca.com/",
+  "status": "online",
+  "impact": {
+    "fr": [
+      "Réservation et paiement en ligne directement depuis le site de la résidence",
+      "Une administration unique pour piloter chambres, réservations et contenus"
+    ],
+    "en": [
+      "Online booking and payment directly from the residence website",
+      "A single back office to manage rooms, bookings and content"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "Résidence Jodikca est une résidence hôtelière située à Cadjehoun, à Cotonou. J'ai conçu la maquette du site public, qui présente la résidence et permet de réserver et de payer en ligne, ainsi que l'administration qui gère l'ensemble de la résidence.",
+      "categoryLabel": "Plateforme hôtelière",
+      "status": "en ligne"
+    },
+    "en": {
+      "description": "Résidence Jodikca is a serviced residence in Cadjehoun, Cotonou. I designed the public website, which presents the residence and lets visitors book and pay online, as well as the back office used to run the whole residence.",
+      "categoryLabel": "Hospitality platform",
+      "status": "online"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Résidence hôtelière à Cotonou proposant chambres, appartements, restaurant, rooftop et espaces de travail, pour des séjours courts comme longs.",
+      "problem": "Les réservations passaient par le téléphone et les messages, sans vue d'ensemble des disponibilités ni paiement en ligne.",
+      "solution": "Un site vitrine avec recherche de disponibilités, réservation et paiement en ligne, couplé à une administration pour gérer chambres, tarifs, réservations et contenus.",
+      "design": "Maquettes web et mobile du parcours public (découverte, galerie, réservation, paiement) et de l'administration, avec une identité chaleureuse fidèle à l'esprit de la résidence. Site bilingue FR/EN avec choix de devise.",
+      "results": "Site en ligne : les visiteurs consultent les disponibilités et réservent sans intermédiaire."
+    },
+    "en": {
+      "context": "Serviced residence in Cotonou offering rooms, apartments, a restaurant, a rooftop and workspaces, for short and long stays.",
+      "problem": "Bookings went through phone calls and messages, with no overview of availability and no online payment.",
+      "solution": "A showcase website with availability search, online booking and payment, paired with a back office to manage rooms, rates, bookings and content.",
+      "design": "Web and mobile mockups of the public journey (discovery, gallery, booking, payment) and of the back office, with a warm identity true to the residence. Bilingual FR/EN site with currency selection.",
+      "results": "Website live: visitors check availability and book without an intermediary."
+    }
+  }
+}

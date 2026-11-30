@@ -1,0 +1,59 @@
+{
+  "name": "Onílé",
+  "featured": true,
+  "order": 20,
+  "category": "property-management",
+  "categoryColor": "cyan",
+  "image": "/assets/images/onile.jpg",
+  "demoLink": "https://onileapp.vercel.app/",
+  "githubLink": null,
+  "status": "online",
+  "impact": {
+    "fr": [
+      "Loyers, électricité prépayée, contrats et reçus suivis depuis un seul téléphone",
+      "Application gratuite, ouverte à tous les propriétaires"
+    ],
+    "en": [
+      "Rent, prepaid electricity, contracts and receipts tracked from a single phone",
+      "Free app, open to every landlord"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "Onílé est une application de gestion locative que j'ai créée pour gérer la maison dont je m'occupe : loyers, échéances, factures, contrats et électricité prépayée. Elle fonctionne sans internet, envoie reçus et factures sur WhatsApp, et est aujourd'hui ouverte gratuitement à tous.",
+      "categoryLabel": "Gestion locative",
+      "status": "En ligne",
+      "technologies": [
+        "React Native",
+        "WhatsApp",
+        "Mode hors ligne"
+      ]
+    },
+    "en": {
+      "description": "Onílé is a property management app I created to run the house I manage: rent, due dates, invoices, contracts and prepaid electricity. It works offline, sends receipts and invoices over WhatsApp, and is now free for anyone to use.",
+      "categoryLabel": "Property management",
+      "status": "Online",
+      "technologies": [
+        "React Native",
+        "WhatsApp",
+        "Offline mode"
+      ]
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Je gère une maison en location à Cotonou. Le suivi se faisait dans un cahier : qui a payé, qui est en retard, combien reste-t-il d'électricité dans chaque chambre.",
+      "problem": "Avances de plusieurs mois, paiements partiels, cautions, compteurs prépayés et échanges avec les locataires sur WhatsApp : difficile de garder des comptes justes.",
+      "solution": "Une application qui crée les échéances chaque mois, répartit les avances, calcule l'index de coupure de l'électricité, prévient avant les retards et envoie les documents sur WhatsApp avec un message déjà rédigé. Contrat et état des lieux signés au doigt sur place.",
+      "design": "Développée en React Native par moi, en tant que fondateur. Pensée pour la façon dont on loue réellement au Bénin : trois mois de caution, premier loyer le mois suivant, compteur prépayé.",
+      "results": "J'utilise l'application au quotidien pour ma propre gestion, et elle est maintenant disponible gratuitement sur Android."
+    },
+    "en": {
+      "context": "I manage a rented house in Cotonou. Tracking was done in a notebook: who paid, who is late, how much electricity is left in each room.",
+      "problem": "Rent paid months in advance, partial payments, deposits, prepaid meters and tenant exchanges on WhatsApp made it hard to keep accurate accounts.",
+      "solution": "An app that creates due dates every month, spreads advance payments, calculates the electricity cut-off reading, warns before late payments and sends documents over WhatsApp with a pre-written message. Contract and inventory signed by finger on site.",
+      "design": "Built in React Native by me as founder. Designed for how renting really works in Benin: three months' deposit, first rent the following month, prepaid meter.",
+      "results": "I use the app every day to manage my own property, and it is now available for free on Android."
+    }
+  }
+}

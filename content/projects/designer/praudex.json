@@ -1,0 +1,49 @@
+{
+  "name": "PRAUDEX",
+  "featured": false,
+  "order": 40,
+  "category": "corporate-website",
+  "categoryColor": "blue",
+  "image": "/assets/images/praudex.jpg",
+  "figmaLink": "https://www.figma.com/proto/qWCjZJsCVMHgEq3quebyiF/Praudex?node-id=443-1066&page-id=0%3A1&t=Mm7cjMocyqObJORJ-1",
+  "websiteLink": "https://praudex.front.niyiexpertise.com/p/home",
+  "status": "completed",
+  "impact": {
+    "fr": [
+      "Une vitrine claire des expertises du cabinet et de ses implantations en Afrique",
+      "Une administration pour publier événements, formations, références et publications"
+    ],
+    "en": [
+      "A clear showcase of the firm's expertise and its offices across Africa",
+      "A back office to publish events, trainings, references and publications"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "PRAUDEX est un cabinet international de services et de conseil aux entreprises : audit interne, gouvernance, risques et conformité, systèmes d'information. J'ai conçu la maquette du site web, sa version mobile et l'administration du site.",
+      "categoryLabel": "Site institutionnel",
+      "status": "terminé"
+    },
+    "en": {
+      "description": "PRAUDEX is an international business services and consulting firm: internal audit, governance, risk and compliance, information systems. I designed the website, its mobile version and the site's back office.",
+      "categoryLabel": "Corporate website",
+      "status": "completed"
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Cabinet présent dans plusieurs pays d'Afrique de l'Ouest et du Centre, qui accompagne les organisations sur la gouvernance, la maîtrise des risques et la digitalisation.",
+      "problem": "Présenter des expertises techniques, des événements et une bibliothèque de publications de façon lisible pour des décideurs.",
+      "solution": "Un site structuré autour des expertises, des événements et formations, des références, de la bibliothèque Docutech et des opportunités, géré depuis une administration.",
+      "design": "Maquettes desktop et mobile du site public et de l'administration, avec une identité sobre et institutionnelle, une navigation par expertise et des appels à l'action vers le contact.",
+      "results": "Maquettes livrées et intégrées par l'équipe de développement."
+    },
+    "en": {
+      "context": "A firm operating in several West and Central African countries, supporting organisations on governance, risk management and digitalisation.",
+      "problem": "Presenting technical expertise, events and a library of publications in a way decision-makers can read at a glance.",
+      "solution": "A website structured around expertise, events and trainings, references, the Docutech library and opportunities, managed from a back office.",
+      "design": "Desktop and mobile mockups of the public site and back office, with a sober, institutional identity, navigation by area of expertise and calls to action towards contact.",
+      "results": "Mockups delivered and built by the development team."
+    }
+  }
+}

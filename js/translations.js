@@ -31,10 +31,10 @@ const translations = {
     "about-text":
       "Passionné par la technologie depuis mon plus jeune âge, j'ai rapidement découvert que je m'épanouissais davantage dans l'univers du design. C'est cette affinité qui m'a conduit à orienter ma carrière vers le design UI/UX, un domaine où je peux allier créativité, sens du détail et compréhension des besoins utilisateurs.",
     "exp-1":
-      "Plus d'un an d'expérience dans le design web et mobile UI/UX.",
+      "Plus de 3 ans d'expérience dans le design web et mobile UI/UX.",
     "exp-2":
       "Diplômé en Système Informatique & logiciel à l'UATM Gasa-Formation du Bénin.",
-    "exp-3": "Plus de 20 projets réalisés pour des clients variés.",
+    "exp-3": "Près de 30 projets de design réalisés pour des clients variés.",
     "journey-title": "Mon Parcours",
     "job-1": "Lead Designer web et mobile UI/UX",
     "job-1-company": "Niyi expertise",
@@ -59,7 +59,7 @@ const translations = {
     "who-am-i": "Qui suis-je ?",
     "who-desc":
       "Designer UI/UX passionné par la création d'expériences digitales intuitives, esthétiques et fonctionnelles.",
-    "exp-years": "1+ ans",
+    "exp-years": "3+ ans",
     "exp-years-desc": "Expérience en design et développement digital",
     "exp-design": "UI/UX",
     "exp-design-desc": "Spécialisation en design web & mobile",
@@ -133,10 +133,10 @@ const translations = {
     "about-title": "About Me",
     "about-text":
       "Passionate about technology from a young age, I quickly discovered that I thrive more in the design world. This affinity led me to direct my career towards UI/UX design, a field where I can combine creativity, attention to detail, and understanding of user needs.",
-    "exp-1": "Over 1 year of experience in web and mobile UI/UX design.",
+    "exp-1": "Over 3 years of experience in web and mobile UI/UX design.",
     "exp-2":
       "Graduated in Computer Systems & Software from UATM Gasa-Formation in Benin.",
-    "exp-3": "Over 20 projects completed for various clients.",
+    "exp-3": "Nearly 30 design projects delivered for a wide range of clients.",
     "journey-title": "My Journey",
     "job-1": "Lead Designer web and mobile UI/UX",
     "job-1-company": "Niyi expertise",
@@ -161,7 +161,7 @@ const translations = {
     "who-am-i": "Who Am I?",
     "who-desc":
       "UI/UX Designer passionate about creating intuitive, aesthetic, and functional digital experiences.",
-    "exp-years": "1+ years",
+    "exp-years": "3+ years",
     "exp-years-desc": "Experience in design and digital development",
     "exp-design": "UI/UX",
     "exp-design-desc": "Specialization in web & mobile design",

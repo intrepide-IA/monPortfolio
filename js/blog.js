@@ -72,7 +72,7 @@
           .map(
             (p) => `
         <article class="blog-card holographic rounded-2xl overflow-hidden border border-gray-700/50 hover:border-blue-500/40 transition-colors">
-          <a href="/blog/article.html?slug=${encodeURIComponent(p.slug)}" class="block group">
+          <a href="/blog/article?slug=${encodeURIComponent(p.slug)}" class="block group">
             <div class="aspect-[16/9] overflow-hidden bg-gray-900">
               <img src="${p.coverImage || "/assets/images/preview.png"}" alt="${escapeHtml(p.title)}" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" loading="lazy" decoding="async" width="640" height="360" />
             </div>
@@ -132,7 +132,7 @@
         const { meta, body } = parseFrontmatter(raw);
         const title = post.title || meta.title;
         const desc = post.excerpt || meta.excerpt || "";
-        const fullTitle = title + " | Blog — Imdad ADENON";
+        const fullTitle = title + " | Blog Imdad ADENON";
         
         if (titleEl) titleEl.textContent = title;
         if (dateEl) dateEl.textContent = formatDate(post.date || meta.date);

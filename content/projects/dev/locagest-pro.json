@@ -1,7 +1,7 @@
 {
   "name": "Locagest Pro",
   "featured": false,
-  "order": 10,
+  "order": 70,
   "category": "mobile-application",
   "categoryColor": "green",
   "image": "/assets/images/locagest-pro.png",

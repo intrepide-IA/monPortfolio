@@ -8,7 +8,7 @@
     "fr": {
       "badge": "UI/UX & PRODUCT DESIGN",
       "nameLine": "IMDAD ADENON",
-      "role": "Designer UI/UX — web, mobile, SaaS & fintech",
+      "role": "Designer UI/UX web, mobile, SaaS & fintech",
       "tagline": "Je conçois des expériences simples et efficaces pour aider les entreprises à mieux performer, au Bénin et à l’international.",
       "ctaProjects": "Voir mes projets",
       "ctaDiscuss": "Discutons de votre projet",
@@ -19,8 +19,8 @@
     "en": {
       "badge": "UI/UX & PRODUCT DESIGN",
       "nameLine": "IMDAD ADENON",
-      "role": "UI/UX Designer — web, mobile, SaaS & fintech",
-      "tagline": "I craft simple, effective experiences that help businesses perform better—in Benin and worldwide.",
+      "role": "UI/UX Designer: web, mobile, SaaS & fintech",
+      "tagline": "I craft simple, effective experiences that help businesses perform better, in Benin and worldwide.",
       "ctaProjects": "View my work",
       "ctaDiscuss": "Let’s talk about your project",
       "ctaWhatsapp": "WhatsApp",
@@ -87,17 +87,60 @@
           "fr": "",
           "en": ""
         }
+      },
+      {
+        "name": "Résidence Jodikca",
+        "url": "https://residencejodikca.com/",
+        "logo": "/assets/images/residence-jodikca-logo.png",
+        "description": {
+          "fr": "",
+          "en": ""
+        }
+      },
+      {
+        "name": "GEOBIZ",
+        "url": "https://geobiz-benin.vercel.app/",
+        "logo": "/assets/images/geobiz-logo.png",
+        "description": {
+          "fr": "",
+          "en": ""
+        }
+      },
+      {
+        "name": "Onílé",
+        "url": "https://onileapp.vercel.app/",
+        "logo": "/assets/images/onile-logo.png",
+        "description": {
+          "fr": "",
+          "en": ""
+        }
       }
     ]
   },
   "specializations": {
-    "fr": { "title": "Spécialisations" },
-    "en": { "title": "Focus areas" },
+    "fr": {
+      "title": "Spécialisations"
+    },
+    "en": {
+      "title": "Focus areas"
+    },
     "tags": [
-      { "fr": "Sites vitrines & landing pages", "en": "Websites & landing pages" },
-      { "fr": "Applications mobiles", "en": "Mobile apps" },
-      { "fr": "Dashboards & SaaS", "en": "Dashboards & SaaS" },
-      { "fr": "Design system & prototypes", "en": "Design systems & prototypes" }
+      {
+        "fr": "Sites vitrines & landing pages",
+        "en": "Websites & landing pages"
+      },
+      {
+        "fr": "Applications mobiles",
+        "en": "Mobile apps"
+      },
+      {
+        "fr": "Dashboards & SaaS",
+        "en": "Dashboards & SaaS"
+      },
+      {
+        "fr": "Design system & prototypes",
+        "en": "Design systems & prototypes"
+      }
     ]
   },
   "method": {
@@ -107,38 +150,74 @@
     },
     "en": {
       "title": "How I work",
-      "subtitle": "A clear process—from understanding the need to handoff with developers."
+      "subtitle": "A clear process, from understanding the need to handoff with developers."
     },
     "steps": [
       {
         "icon": "fa-magnifying-glass",
-        "fr": { "title": "Compréhension du besoin", "desc": "Brief, objectifs business, contraintes techniques et utilisateurs cibles." },
-        "en": { "title": "Discovery", "desc": "Brief, business goals, constraints and target users." }
+        "fr": {
+          "title": "Compréhension du besoin",
+          "desc": "Brief, objectifs business, contraintes techniques et utilisateurs cibles."
+        },
+        "en": {
+          "title": "Discovery",
+          "desc": "Brief, business goals, constraints and target users."
+        }
       },
       {
         "icon": "fa-users",
-        "fr": { "title": "Recherche & structure", "desc": "Parcours, contenus, arborescence et priorisation des écrans." },
-        "en": { "title": "Research & IA", "desc": "Flows, content, information architecture and screen priorities." }
+        "fr": {
+          "title": "Recherche & structure",
+          "desc": "Parcours, contenus, arborescence et priorisation des écrans."
+        },
+        "en": {
+          "title": "Research & IA",
+          "desc": "Flows, content, information architecture and screen priorities."
+        }
       },
       {
         "icon": "fa-pen-ruler",
-        "fr": { "title": "Wireframes", "desc": "Mise en page fonctionnelle avant le polish visuel." },
-        "en": { "title": "Wireframes", "desc": "Functional layout before visual polish." }
+        "fr": {
+          "title": "Wireframes",
+          "desc": "Mise en page fonctionnelle avant le polish visuel."
+        },
+        "en": {
+          "title": "Wireframes",
+          "desc": "Functional layout before visual polish."
+        }
       },
       {
         "icon": "fa-palette",
-        "fr": { "title": "UI Design", "desc": "Design system léger, composants, états et responsive." },
-        "en": { "title": "UI design", "desc": "Light design system, components, states and responsive." }
+        "fr": {
+          "title": "UI Design",
+          "desc": "Design system léger, composants, états et responsive."
+        },
+        "en": {
+          "title": "UI design",
+          "desc": "Light design system, components, states and responsive."
+        }
       },
       {
         "icon": "fa-mobile-screen",
-        "fr": { "title": "Prototype", "desc": "Prototype cliquable Figma pour valider avant développement." },
-        "en": { "title": "Prototype", "desc": "Clickable Figma prototype to validate before build." }
+        "fr": {
+          "title": "Prototype",
+          "desc": "Prototype cliquable Figma pour valider avant développement."
+        },
+        "en": {
+          "title": "Prototype",
+          "desc": "Clickable Figma prototype to validate before build."
+        }
       },
       {
         "icon": "fa-code",
-        "fr": { "title": "Livraison & suivi", "desc": "Specs pour les devs, assets et itérations après retours." },
-        "en": { "title": "Handoff & follow-up", "desc": "Specs for devs, assets and iterations after feedback." }
+        "fr": {
+          "title": "Livraison & suivi",
+          "desc": "Specs pour les devs, assets et itérations après retours."
+        },
+        "en": {
+          "title": "Handoff & follow-up",
+          "desc": "Specs for devs, assets and iterations after feedback."
+        }
       }
     ]
   },
@@ -154,34 +233,271 @@
     "items": [
       {
         "icon": "fa-pen-nib",
-        "fr": { "title": "UI/UX Design", "desc": "Interfaces web & mobile centrées utilisateur et objectifs business." },
-        "en": { "title": "UI/UX design", "desc": "User-centered web & mobile interfaces aligned with business goals." }
+        "fr": {
+          "title": "UI/UX Design",
+          "desc": "Interfaces web & mobile centrées utilisateur et objectifs business."
+        },
+        "en": {
+          "title": "UI/UX design",
+          "desc": "User-centered web & mobile interfaces aligned with business goals."
+        }
       },
       {
         "icon": "fa-mobile-screen-button",
-        "fr": { "title": "Design d’applications mobiles", "desc": "Parcours, écrans, design system et prototype." },
-        "en": { "title": "Mobile app design", "desc": "Flows, screens, design system and prototype." }
+        "fr": {
+          "title": "Design d’applications mobiles",
+          "desc": "Parcours, écrans, design system et prototype."
+        },
+        "en": {
+          "title": "Mobile app design",
+          "desc": "Flows, screens, design system and prototype."
+        }
       },
       {
         "icon": "fa-chart-line",
-        "fr": { "title": "Dashboards & SaaS", "desc": "Dense mais lisible : tableaux, filtres, états et empty states." },
-        "en": { "title": "Dashboards & SaaS", "desc": "Dense yet readable: tables, filters, states and empty states." }
+        "fr": {
+          "title": "Dashboards & SaaS",
+          "desc": "Dense mais lisible : tableaux, filtres, états et empty states."
+        },
+        "en": {
+          "title": "Dashboards & SaaS",
+          "desc": "Dense yet readable: tables, filters, states and empty states."
+        }
       },
       {
         "icon": "fa-hand-pointer",
-        "fr": { "title": "Prototype interactif", "desc": "Figma interactif pour tests et validation avec les parties prenantes." },
-        "en": { "title": "Interactive prototype", "desc": "Interactive Figma for testing and stakeholder validation." }
+        "fr": {
+          "title": "Prototype interactif",
+          "desc": "Figma interactif pour tests et validation avec les parties prenantes."
+        },
+        "en": {
+          "title": "Interactive prototype",
+          "desc": "Interactive Figma for testing and stakeholder validation."
+        }
       }
     ]
+  },
+  "offers": {
+    "email": "imdadadenon@gmail.com",
+    "fr": {
+      "cta": "Choisir cette offre",
+      "popular": "Le plus demandé",
+      "note": "Tarifs indicatifs, ajustés après un premier échange sur votre besoin."
+    },
+    "en": {
+      "cta": "Choose this offer",
+      "popular": "Most requested",
+      "note": "Indicative prices, adjusted after a first conversation about your needs."
+    },
+    "design": {
+      "fr": {
+        "title": "Offres design",
+        "subtitle": "Des maquettes claires et prêtes pour le développement. Choisissez une offre : un e-mail pré-rempli s'ouvre pour en discuter."
+      },
+      "en": {
+        "title": "Design offers",
+        "subtitle": "Clear, developer-ready designs. Pick an offer and a pre-filled email opens so we can talk."
+      },
+      "items": [
+        {
+          "highlight": false,
+          "price": {
+            "fr": "À partir de 150 €",
+            "en": "From €150"
+          },
+          "fr": {
+            "title": "Maquette de landing page",
+            "desc": "La maquette d'une page unique pour présenter une offre, un produit ou un événement.",
+            "features": [
+              "Maquette Figma desktop et mobile",
+              "Structure de page pensée pour la conversion",
+              "Prototype cliquable",
+              "Deux séries de modifications",
+              "Fichiers prêts pour le développeur"
+            ]
+          },
+          "en": {
+            "title": "Landing page design",
+            "desc": "The design of a single page to present an offer, a product or an event.",
+            "features": [
+              "Figma design for desktop and mobile",
+              "Page structure built for conversion",
+              "Clickable prototype",
+              "Two rounds of revisions",
+              "Developer-ready files"
+            ]
+          }
+        },
+        {
+          "highlight": true,
+          "price": {
+            "fr": "À partir de 400 €",
+            "en": "From €400"
+          },
+          "fr": {
+            "title": "Maquettes site ou application",
+            "desc": "Les maquettes d'un site vitrine ou d'une application, avec les parcours principaux.",
+            "features": [
+              "Jusqu'à 6 pages ou écrans",
+              "Parcours utilisateurs",
+              "Charte UI : couleurs, typographies, composants",
+              "Versions desktop et mobile",
+              "Prototype interactif et passation aux développeurs"
+            ]
+          },
+          "en": {
+            "title": "Website or app design",
+            "desc": "The design of a business website or an app, including the main user journeys.",
+            "features": [
+              "Up to 6 pages or screens",
+              "User journeys",
+              "UI kit: colours, typography, components",
+              "Desktop and mobile versions",
+              "Interactive prototype and developer handoff"
+            ]
+          }
+        },
+        {
+          "highlight": false,
+          "price": {
+            "fr": "Sur devis",
+            "en": "Custom quote"
+          },
+          "fr": {
+            "title": "Produit sur mesure",
+            "desc": "SaaS, application mobile, dashboard ou administration : un produit conçu de bout en bout.",
+            "features": [
+              "Ateliers de cadrage et parcours utilisateurs",
+              "Wireframes puis maquettes haute fidélité",
+              "Design system complet",
+              "Maquettes web, mobile et administration",
+              "Suivi avec l'équipe de développement"
+            ]
+          },
+          "en": {
+            "title": "Custom product",
+            "desc": "SaaS, mobile app, dashboard or back office: a product designed end to end.",
+            "features": [
+              "Scoping workshops and user journeys",
+              "Wireframes, then high-fidelity designs",
+              "Complete design system",
+              "Web, mobile and back office designs",
+              "Follow-up with the development team"
+            ]
+          }
+        }
+      ]
+    },
+    "dev": {
+      "fr": {
+        "title": "Offres développement",
+        "subtitle": "Des sites et applications rapides, responsives et mis en ligne. Choisissez une offre : un e-mail pré-rempli s'ouvre pour en discuter."
+      },
+      "en": {
+        "title": "Development offers",
+        "subtitle": "Fast, responsive websites and apps, deployed and live. Pick an offer and a pre-filled email opens so we can talk."
+      },
+      "items": [
+        {
+          "highlight": false,
+          "price": {
+            "fr": "À partir de 150 €",
+            "en": "From €150"
+          },
+          "fr": {
+            "title": "Landing page",
+            "desc": "Le développement d'une page unique, à partir de votre maquette ou d'une mise en page simple.",
+            "features": [
+              "Intégration responsive mobile et desktop",
+              "Formulaire de contact ou lien WhatsApp",
+              "Optimisation SEO de base",
+              "Performances et images optimisées",
+              "Mise en ligne"
+            ]
+          },
+          "en": {
+            "title": "Landing page",
+            "desc": "Building a single page, from your design or a simple layout.",
+            "features": [
+              "Responsive build for mobile and desktop",
+              "Contact form or WhatsApp link",
+              "Basic SEO",
+              "Optimised performance and images",
+              "Go-live"
+            ]
+          }
+        },
+        {
+          "highlight": true,
+          "price": {
+            "fr": "À partir de 450 €",
+            "en": "From €450"
+          },
+          "fr": {
+            "title": "Site vitrine",
+            "desc": "Un site de plusieurs pages pour présenter votre activité, vos services et vos réalisations.",
+            "features": [
+              "Jusqu'à 6 pages",
+              "Développement React",
+              "Version bilingue possible",
+              "Espace d'administration simple pour vos contenus",
+              "Optimisation SEO et mise en ligne"
+            ]
+          },
+          "en": {
+            "title": "Business website",
+            "desc": "A multi-page website to present your business, services and work.",
+            "features": [
+              "Up to 6 pages",
+              "Built with React",
+              "Bilingual version available",
+              "Simple back office for your content",
+              "SEO and go-live"
+            ]
+          }
+        },
+        {
+          "highlight": false,
+          "price": {
+            "fr": "Sur devis",
+            "en": "Custom quote"
+          },
+          "fr": {
+            "title": "Application web ou mobile",
+            "desc": "Plateforme web, application mobile ou administration, développée selon votre besoin.",
+            "features": [
+              "React, Next.js, Flutter ou React Native",
+              "Connexion à votre API",
+              "Paiement Mobile Money et notifications",
+              "Tests sur mobile, tablette et desktop",
+              "Déploiement et suivi"
+            ]
+          },
+          "en": {
+            "title": "Web or mobile app",
+            "desc": "Web platform, mobile app or back office, built around your needs.",
+            "features": [
+              "React, Next.js, Flutter or React Native",
+              "Connection to your API",
+              "Mobile Money payment and notifications",
+              "Testing on mobile, tablet and desktop",
+              "Deployment and follow-up"
+            ]
+          }
+        }
+      ]
+    }
   },
   "testimonials": {
     "fr": {
       "title": "Témoignages",
-      "subtitle": "Ce que retiennent les équipes avec lesquelles j’ai travaillé."
+      "subtitle": "Ce que retiennent les équipes avec lesquelles j’ai travaillé.",
+      "leaveReview": "Vous avez travaillé avec moi ? Laissez un avis"
     },
     "en": {
       "title": "Testimonials",
-      "subtitle": "What the teams I’ve worked with say about our collaboration."
+      "subtitle": "What the teams I’ve worked with say about our collaboration.",
+      "leaveReview": "Worked with me? Leave a review"
     },
     "items": [
       {
@@ -200,12 +516,12 @@
       {
         "rating": 5,
         "fr": {
-          "quote": "Communication claire, itérations rapides — exactement ce qu’il nous fallait pour la refonte.",
+          "quote": "Communication claire, itérations rapides, exactement ce qu’il nous fallait pour la refonte.",
           "author": "Refonte web",
           "role": "Design & prototype"
         },
         "en": {
-          "quote": "Clear communication and fast iterations—exactly what we needed for the redesign.",
+          "quote": "Clear communication and fast iterations, exactly what we needed for the redesign.",
           "author": "Website redesign",
           "role": "Design & prototype"
         }
@@ -215,17 +531,24 @@
   "contactExtras": {
     "fr": {
       "privacy": "En envoyant ce formulaire, vous acceptez que vos données soient utilisées uniquement pour répondre à votre demande.",
-      "ctaBar": "Réponse sous 24–48h — ou écrivez-moi directement sur WhatsApp."
+      "ctaBar": "Réponse sous 24 à 48 h, ou écrivez-moi directement sur WhatsApp."
     },
     "en": {
       "privacy": "By submitting this form, you agree your data will be used only to reply to your request.",
-      "ctaBar": "Reply within 24–48h—or message me on WhatsApp."
+      "ctaBar": "Reply within 24 to 48 hours, or message me on WhatsApp."
     }
   },
   "jsonLd": {
     "jobTitle": "UI/UX Designer & Product Designer",
     "descriptionFr": "Designer UI/UX et product design à Cotonou (Bénin). Sites web, applications mobiles, dashboards et prototypes Figma.",
     "descriptionEn": "UI/UX and product designer in Cotonou, Benin. Websites, mobile apps, dashboards and Figma prototypes.",
-    "knowsAbout": ["UI/UX", "Figma", "Design web", "Design mobile", "Prototypage", "Product design"]
+    "knowsAbout": [
+      "UI/UX",
+      "Figma",
+      "Design web",
+      "Design mobile",
+      "Prototypage",
+      "Product design"
+    ]
   }
 }

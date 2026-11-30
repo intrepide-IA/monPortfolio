@@ -1,3 +1,5 @@
 .vercel
 .env*.local
 scripts/.env
+
+node_modules/

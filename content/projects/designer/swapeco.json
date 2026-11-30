@@ -1,7 +1,7 @@
 {
   "name": "SWAPECO",
   "featured": false,
-  "order": 140,
+  "order": 210,
   "category": "eco-platform",
   "categoryColor": "blue",
   "image": "/assets/images/swapeco.png",

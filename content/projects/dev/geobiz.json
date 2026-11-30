@@ -1,0 +1,59 @@
+{
+  "name": "GEOBIZ",
+  "featured": true,
+  "order": 30,
+  "category": "web-platform",
+  "categoryColor": "green",
+  "image": "/assets/images/geobiz.jpg",
+  "demoLink": "https://geobiz-benin.vercel.app/",
+  "githubLink": null,
+  "status": "online",
+  "impact": {
+    "fr": [
+      "Des commerces de proximité rendus visibles sur Google avec des informations vérifiées sur place",
+      "Des missions rémunérées pour des étudiants agents terrain"
+    ],
+    "en": [
+      "Local businesses made visible on Google with information verified on site",
+      "Paid missions for student field agents"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "GEOBIZ, plateforme dont je suis le fondateur, rend les commerces béninois visibles sur Google : un agent vérifié passe photographier l'établissement, l'équipe contrôle chaque information et la fiche Google est créée ou complétée. Paiement par Mobile Money et suivi des missions en ligne.",
+      "categoryLabel": "Plateforme web",
+      "status": "En ligne",
+      "technologies": [
+        "React",
+        "Vite",
+        "Mobile Money"
+      ]
+    },
+    "en": {
+      "description": "GEOBIZ, a platform I founded, makes Beninese businesses visible on Google: a verified agent photographs the premises, the team checks every detail and the Google listing is created or completed. Mobile Money payment and online mission tracking.",
+      "categoryLabel": "Web platform",
+      "status": "Online",
+      "technologies": [
+        "React",
+        "Vite",
+        "Mobile Money"
+      ]
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Beaucoup de maquis, boutiques, pharmacies et salons au Bénin n'ont pas de fiche Google, ou une fiche incomplète.",
+      "problem": "Les clients cherchent « près de moi » sur Google et ne trouvent ni l'adresse, ni les horaires, ni le numéro.",
+      "solution": "Une plateforme où le commerçant s'inscrit, choisit une offre, paie en Mobile Money, puis un agent terrain vient prendre les photos et vérifier les informations. Le commerçant suit l'avancement depuis son espace. Un parcours dédié permet aussi de recruter des agents.",
+      "design": "Développée par moi, en tant que fondateur, en React et Vite. Interface mobile d'abord, offres et frais expliqués clairement, sans renouvellement automatique.",
+      "results": "Plateforme en ligne et en cours de développement."
+    },
+    "en": {
+      "context": "Many eateries, shops, pharmacies and salons in Benin have no Google listing, or an incomplete one.",
+      "problem": "Customers search \"near me\" on Google and can't find the address, opening hours or phone number.",
+      "solution": "A platform where merchants sign up, choose a plan and pay with Mobile Money, then a field agent comes to take photos and check the details. Merchants follow progress from their dashboard. A dedicated flow also recruits agents.",
+      "design": "Built by me as founder with React and Vite. Mobile-first interface, plans and fees explained plainly, no automatic renewal.",
+      "results": "Platform live and under active development."
+    }
+  }
+}

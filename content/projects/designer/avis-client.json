@@ -1,7 +1,7 @@
 {
   "name": "Avis Client",
-  "featured": true,
-  "order": 30,
+  "featured": false,
+  "order": 90,
   "category": "survey-platform",
   "categoryColor": "yellow",
   "image": "/assets/images/avisclient.png",

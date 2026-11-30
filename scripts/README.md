@@ -161,5 +161,5 @@ En attendant : lancer le script avec **`--no-email`** — les fichiers sont quan
 ## Tester en local
 
 - Lancer ton serveur statique habituel (`npm run dev`, etc.).
-- Ouvrir `/blog/` et `/blog/article.html?slug=exemple-bienvenue-blog` (ou ton slug).
+- Ouvrir `/blog/` et `/blog/article.html?slug=bienvenue-blog-design-ux` (ou ton slug).
 - Si l’article est en `published: false`, la page article affichera une erreur : c’est **normal** tant que tu n’as pas passé à `published: true`.

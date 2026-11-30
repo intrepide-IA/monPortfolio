@@ -560,7 +560,7 @@ def main() -> None:
     skip_email = args.no_email or os.environ.get("SKIP_EMAIL") == "1"
     if not skip_email:
         rel_md = md_path.relative_to(ROOT).as_posix()
-        link_article = f"https://imdadadenon.vercel.app/blog/article.html?slug={slug}"
+        link_article = f"https://imdadadenon.vercel.app/blog/article?slug={slug}"
         subj = f"[Blog brouillon] {title}"
         text_body = (
             f"Titre : {title}\nSlug : {slug}\n\n"

@@ -203,3 +203,16 @@ Génération des brouillons, clés API (Gemini, etc.) et **guide complet pour pu
 
 Créé avec ❤️ par Imdad 
 Version : 2.0 - Janvier 2025
+---
+
+ Styles Tailwind
+
+Tailwind n'est plus chargé par CDN : `css/tailwind.css` est compilé (Tailwind v3, config `tailwind.config.js`).
+Après avoir ajouté de nouvelles classes Tailwind dans le HTML ou le JS :
+
+```
+npm install
+npm run build:css
+```
+
+puis committer `css/tailwind.css`.

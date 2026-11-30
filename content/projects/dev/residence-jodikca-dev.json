@@ -1,0 +1,59 @@
+{
+  "name": "Résidence Jodikca",
+  "featured": false,
+  "order": 40,
+  "category": "web-application",
+  "categoryColor": "purple",
+  "image": "/assets/images/residence-jodikca.jpg",
+  "demoLink": "https://residencejodikca.com/",
+  "githubLink": null,
+  "status": "online",
+  "impact": {
+    "fr": [
+      "Site public et administration intégrés de bout en bout",
+      "Interface responsive sur mobile, tablette et desktop"
+    ],
+    "en": [
+      "Public website and back office built end to end",
+      "Responsive interface on mobile, tablet and desktop"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "Développeur frontend sur le projet : intégration des vues du site public et de l'administration de la résidence, jusqu'à la responsivité.",
+      "categoryLabel": "Application web",
+      "status": "En ligne",
+      "technologies": [
+        "React",
+        "Vite",
+        "i18next"
+      ]
+    },
+    "en": {
+      "description": "Frontend developer on the project: built the views of the public website and of the residence's back office, including responsiveness.",
+      "categoryLabel": "Web application",
+      "status": "Online",
+      "technologies": [
+        "React",
+        "Vite",
+        "i18next"
+      ]
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "Résidence hôtelière à Cotonou qui souhaitait un site de réservation et une administration pour gérer l'ensemble de l'établissement.",
+      "problem": "Traduire fidèlement les maquettes en interface fonctionnelle, côté public comme côté administration, sur toutes les tailles d'écran.",
+      "solution": "Intégration des pages publiques (accueil, à propos, galerie, recherche de disponibilités, réservation) et des écrans d'administration, connectés à l'API du projet.",
+      "design": "React, Vite, site bilingue FR/EN avec i18next et choix de la devise d'affichage, mise en page responsive.",
+      "results": "Site en ligne sur residencejodikca.com."
+    },
+    "en": {
+      "context": "A serviced residence in Cotonou that needed a booking website and a back office to run the whole property.",
+      "problem": "Turning the mockups into a working interface, public side and back office, on every screen size.",
+      "solution": "Built the public pages (home, about, gallery, availability search, booking) and the back office screens, connected to the project's API.",
+      "design": "React, Vite, bilingual FR/EN site with i18next and display currency selection, responsive layout.",
+      "results": "Website live at residencejodikca.com."
+    }
+  }
+}

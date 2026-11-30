@@ -1,7 +1,7 @@
 {
   "name": "ORUKO YORUBA",
-  "featured": true,
-  "order": 20,
+  "featured": false,
+  "order": 80,
   "category": "cultural-platform",
   "categoryColor": "red",
   "image": "/assets/images/orukoyoruba.png",

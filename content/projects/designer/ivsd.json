@@ -1,7 +1,7 @@
 {
   "name": "IVSD",
   "featured": false,
-  "order": 80,
+  "order": 150,
   "category": "civic-tech",
   "categoryColor": "blue",
   "image": "/assets/images/ivsd.png",

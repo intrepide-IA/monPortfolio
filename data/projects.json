@@ -1,6 +1,238 @@
 {
   "recentProjects": [
     {
+      "categoryColor": "purple",
+      "status": "online",
+      "id": "residence-jodikca",
+      "name": "Résidence Jodikca",
+      "category": "hospitality-platform",
+      "image": "/assets/images/residence-jodikca.jpg",
+      "figmaLink": "https://www.figma.com/proto/3rdyHpQ0jAJzta67RyMcqI/R%C3%A9sidence-Jodikca?node-id=272-3869&page-id=7%3A465&t=B8FYXYgjUr1g9mEu-1",
+      "websiteLink": "https://residencejodikca.com/",
+      "impact": {
+        "fr": [
+          "Réservation et paiement en ligne directement depuis le site de la résidence",
+          "Une administration unique pour piloter chambres, réservations et contenus"
+        ],
+        "en": [
+          "Online booking and payment directly from the residence website",
+          "A single back office to manage rooms, bookings and content"
+        ]
+      },
+      "translations": {
+        "fr": {
+          "description": "Résidence Jodikca est une résidence hôtelière située à Cadjehoun, à Cotonou. J'ai conçu la maquette du site public, qui présente la résidence et permet de réserver et de payer en ligne, ainsi que l'administration qui gère l'ensemble de la résidence.",
+          "categoryLabel": "Plateforme hôtelière",
+          "status": "en ligne"
+        },
+        "en": {
+          "description": "Résidence Jodikca is a serviced residence in Cadjehoun, Cotonou. I designed the public website, which presents the residence and lets visitors book and pay online, as well as the back office used to run the whole residence.",
+          "categoryLabel": "Hospitality platform",
+          "status": "online"
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "Résidence hôtelière à Cotonou proposant chambres, appartements, restaurant, rooftop et espaces de travail, pour des séjours courts comme longs.",
+          "problem": "Les réservations passaient par le téléphone et les messages, sans vue d'ensemble des disponibilités ni paiement en ligne.",
+          "solution": "Un site vitrine avec recherche de disponibilités, réservation et paiement en ligne, couplé à une administration pour gérer chambres, tarifs, réservations et contenus.",
+          "design": "Maquettes web et mobile du parcours public (découverte, galerie, réservation, paiement) et de l'administration, avec une identité chaleureuse fidèle à l'esprit de la résidence. Site bilingue FR/EN avec choix de devise.",
+          "results": "Site en ligne : les visiteurs consultent les disponibilités et réservent sans intermédiaire."
+        },
+        "en": {
+          "context": "Serviced residence in Cotonou offering rooms, apartments, a restaurant, a rooftop and workspaces, for short and long stays.",
+          "problem": "Bookings went through phone calls and messages, with no overview of availability and no online payment.",
+          "solution": "A showcase website with availability search, online booking and payment, paired with a back office to manage rooms, rates, bookings and content.",
+          "design": "Web and mobile mockups of the public journey (discovery, gallery, booking, payment) and of the back office, with a warm identity true to the residence. Bilingual FR/EN site with currency selection.",
+          "results": "Website live: visitors check availability and book without an intermediary."
+        }
+      }
+    },
+    {
+      "categoryColor": "yellow",
+      "status": "online",
+      "id": "afroqash",
+      "name": "AfroQash",
+      "category": "fintech-mobile",
+      "image": "/assets/images/afroqash-mobile.jpg",
+      "figmaLink": "https://www.figma.com/proto/G0X0GH3rUmINdzoX5WMPQG/AfroQash?node-id=84-628&page-id=84%3A146&t=DwQKoEoiCCdCTmh4-1",
+      "websiteLink": "https://afroqash.com/",
+      "impact": {
+        "fr": [
+          "Paiement sans contact de téléphone à téléphone pour les commerces de proximité",
+          "Parcours pensés pour des commerçants peu à l'aise avec les applications complexes"
+        ],
+        "en": [
+          "Phone-to-phone contactless payment for local shops",
+          "Journeys designed for merchants who are not comfortable with complex apps"
+        ]
+      },
+      "translations": {
+        "fr": {
+          "description": "AfroQash est une application mobile de paiement sans contact par NFC, de smartphone à smartphone, pensée pour les commerces de proximité en Afrique de l'Ouest. J'ai conçu seul l'application mobile.",
+          "categoryLabel": "Fintech mobile",
+          "status": "en ligne"
+        },
+        "en": {
+          "description": "AfroQash is an NFC contactless payment mobile app, phone to phone, built for local shops in West Africa. I designed the mobile app on my own.",
+          "categoryLabel": "Mobile fintech",
+          "status": "online"
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "Dans les boutiques, marchés et restaurants, l'essentiel des paiements se fait encore en espèces.",
+          "problem": "Rendu de monnaie, erreurs de caisse, risque lié aux espèces, contestations de paiement et applications trop complexes pour une partie des commerçants.",
+          "solution": "Une application qui permet d'envoyer et de recevoir de l'argent d'un simple contact entre deux téléphones, avec portefeuille, historique et lien Mobile Money.",
+          "design": "Conception complète de l'application mobile : accueil avec solde et actions rapides (payer, encaisser, recharger, retirer), paiement NFC, confirmation par code PIN, portefeuille et historique, avec des parcours courts et lisibles pour tous les niveaux d'aisance numérique.",
+          "results": "Application disponible sur Android."
+        },
+        "en": {
+          "context": "In shops, markets and restaurants, most payments are still made in cash.",
+          "problem": "Giving change, till errors, cash-related risks, payment disputes and apps too complex for some merchants.",
+          "solution": "An app to send and receive money with a simple tap between two phones, with a wallet, history and Mobile Money link.",
+          "design": "Full design of the mobile app: home screen with balance and quick actions (pay, collect, top up, withdraw), NFC payment, PIN confirmation, wallet and history, with short, readable journeys for every level of digital confidence.",
+          "results": "App available on Android."
+        }
+      }
+    },
+    {
+      "categoryColor": "green",
+      "status": "completed",
+      "id": "gvmlease",
+      "name": "GVMLease",
+      "category": "mobility-fintech",
+      "image": "/assets/images/gvmlease.jpg",
+      "figmaLink": "https://www.figma.com/proto/w64uQSt2AZEgt7wFQSTfEX/GVMLease?node-id=79-29687&page-id=79%3A29686&t=XLitDmX5lioDZuq3-1",
+      "websiteLink": "https://gvm-frontend.web.niyiexpertise.com/",
+      "impact": {
+        "fr": [
+          "Paiement des échéances en Mobile Money sans déplacement en agence",
+          "Contrat, échéancier, moto et stations de recharge réunis dans une seule application"
+        ],
+        "en": [
+          "Instalments paid with Mobile Money, no trip to the agency",
+          "Contract, schedule, motorbike and charging stations in a single app"
+        ]
+      },
+      "translations": {
+        "fr": {
+          "description": "GVMLease permet aux conducteurs qui acquièrent une moto électrique Spiro à crédit de payer leurs échéances, d'être notifiés à chaque échéance, de suivre leur contrat et de trouver les stations de recharge. J'ai conçu l'application mobile, le site web et l'administration.",
+          "categoryLabel": "Mobilité et paiement",
+          "status": "terminé"
+        },
+        "en": {
+          "description": "GVMLease lets riders who buy a Spiro electric motorbike on credit pay their instalments, get notified before each due date, follow their contract and find charging stations. I designed the mobile app, the website and the back office.",
+          "categoryLabel": "Mobility & payments",
+          "status": "completed"
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "Des conducteurs de moto électrique Spiro remboursent leur moto par petites échéances quotidiennes ou périodiques.",
+          "problem": "Suivre les paiements, les retards et les contrats à la main est lourd pour les conducteurs comme pour le gestionnaire.",
+          "solution": "Une application mobile pour payer, consulter son échéancier et son contrat, recevoir des rappels et localiser les stations, et une administration pour tout paramétrer : packages, contrats, motos, blocage en cas d'impayé.",
+          "design": "Maquettes de l'application mobile, du site web et de l'administration : parcours en huit étapes du choix du package au premier paiement, contrat numérique signé et renvoyé depuis l'application, tableau de suivi financier.",
+          "results": "Parcours complet conçu de bout en bout, du conducteur à l'administrateur."
+        },
+        "en": {
+          "context": "Spiro electric motorbike riders repay their bike through small daily or periodic instalments.",
+          "problem": "Tracking payments, late payments and contracts by hand is heavy for riders and for the operator.",
+          "solution": "A mobile app to pay, check the schedule and contract, get reminders and find stations, plus a back office to configure everything: packages, contracts, motorbikes, blocking in case of unpaid instalments.",
+          "design": "Mockups of the mobile app, website and back office: an eight-step journey from choosing a package to the first payment, a digital contract signed and returned from the app, and a financial tracking dashboard.",
+          "results": "A complete journey designed end to end, from rider to administrator."
+        }
+      }
+    }
+  ],
+  "allProjects": [
+    {
+      "categoryColor": "blue",
+      "status": "completed",
+      "id": "praudex",
+      "name": "PRAUDEX",
+      "category": "corporate-website",
+      "image": "/assets/images/praudex.jpg",
+      "figmaLink": "https://www.figma.com/proto/qWCjZJsCVMHgEq3quebyiF/Praudex?node-id=443-1066&page-id=0%3A1&t=Mm7cjMocyqObJORJ-1",
+      "websiteLink": "https://praudex.front.niyiexpertise.com/p/home",
+      "impact": {
+        "fr": [
+          "Une vitrine claire des expertises du cabinet et de ses implantations en Afrique",
+          "Une administration pour publier événements, formations, références et publications"
+        ],
+        "en": [
+          "A clear showcase of the firm's expertise and its offices across Africa",
+          "A back office to publish events, trainings, references and publications"
+        ]
+      },
+      "translations": {
+        "fr": {
+          "description": "PRAUDEX est un cabinet international de services et de conseil aux entreprises : audit interne, gouvernance, risques et conformité, systèmes d'information. J'ai conçu la maquette du site web, sa version mobile et l'administration du site.",
+          "categoryLabel": "Site institutionnel",
+          "status": "terminé"
+        },
+        "en": {
+          "description": "PRAUDEX is an international business services and consulting firm: internal audit, governance, risk and compliance, information systems. I designed the website, its mobile version and the site's back office.",
+          "categoryLabel": "Corporate website",
+          "status": "completed"
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "Cabinet présent dans plusieurs pays d'Afrique de l'Ouest et du Centre, qui accompagne les organisations sur la gouvernance, la maîtrise des risques et la digitalisation.",
+          "problem": "Présenter des expertises techniques, des événements et une bibliothèque de publications de façon lisible pour des décideurs.",
+          "solution": "Un site structuré autour des expertises, des événements et formations, des références, de la bibliothèque Docutech et des opportunités, géré depuis une administration.",
+          "design": "Maquettes desktop et mobile du site public et de l'administration, avec une identité sobre et institutionnelle, une navigation par expertise et des appels à l'action vers le contact.",
+          "results": "Maquettes livrées et intégrées par l'équipe de développement."
+        },
+        "en": {
+          "context": "A firm operating in several West and Central African countries, supporting organisations on governance, risk management and digitalisation.",
+          "problem": "Presenting technical expertise, events and a library of publications in a way decision-makers can read at a glance.",
+          "solution": "A website structured around expertise, events and trainings, references, the Docutech library and opportunities, managed from a back office.",
+          "design": "Desktop and mobile mockups of the public site and back office, with a sober, institutional identity, navigation by area of expertise and calls to action towards contact.",
+          "results": "Mockups delivered and built by the development team."
+        }
+      }
+    },
+    {
+      "categoryColor": "blue",
+      "status": "completed",
+      "id": "dmk-exchange",
+      "name": "DMK Exchange",
+      "category": "fintech",
+      "image": "/assets/images/dmkexchange.png",
+      "figmaLink": "https://www.figma.com/proto/yumwWlSRi3QrPbk8clS727/DKM-Exchange?node-id=2008-4&viewport=-569%2C481%2C0.47&t=uUl5zRKoXmusQCen-1&scaling=min-zoom&content-scaling=fixed&page-id=2003%3A2",
+      "websiteLink": "",
+      "translations": {
+        "fr": {
+          "description": "DMK Exchange est une solution desktop développée sur mesure pour une entreprise spécialisée dans l’échange de monnaies FCFA et Naira afin de gérer efficacement les opérations internes.",
+          "categoryLabel": "Solution fintech",
+          "status": "privé"
+        },
+        "en": {
+          "description": "DMK Exchange is a custom desktop solution designed for a company specialized in FCFA and Naira currency exchange operations.",
+          "categoryLabel": "Fintech solution",
+          "status": "private"
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "L’entreprise avait besoin d’un outil interne adapté à ses processus métier spécifiques.",
+          "problem": "Gestion manuelle complexe des opérations de change et manque d’outils adaptés.",
+          "solution": "Création d’une application desktop locale répondant aux besoins opérationnels du client.",
+          "design": "Conception UX/UI centrée sur l’efficacité opérationnelle, la rapidité d’exécution et la clarté des interfaces.",
+          "results": "Amélioration de l’organisation des opérations et meilleure efficacité de traitement."
+        },
+        "en": {
+          "context": "The company needed an internal tool tailored to its operational workflow.",
+          "problem": "Complex manual handling of exchange operations and lack of suitable tools.",
+          "solution": "Development of a local desktop application matching the client’s operational requirements.",
+          "design": "UX/UI design focused on operational efficiency, execution speed and interface clarity.",
+          "results": "Improved organization and operational efficiency."
+        }
+      }
+    },
+    {
       "categoryColor": "green",
       "status": "completed",
       "id": "nutrition-tv",
@@ -97,6 +329,44 @@
       }
     },
     {
+      "categoryColor": "green",
+      "status": "completed",
+      "id": "scanr",
+      "name": "SCANR",
+      "category": "saas-platform",
+      "image": "/assets/images/scanrsite.png",
+      "figmaLink": "",
+      "websiteLink": "https://scanr.site/",
+      "translations": {
+        "fr": {
+          "description": "Scanr est une plateforme SaaS qui permet aux restaurants de créer, gérer et vendre leurs menus en ligne, avec génération de QR codes et portail dédié à chaque établissement.",
+          "categoryLabel": "Plateforme SaaS",
+          "status": "en ligne"
+        },
+        "en": {
+          "description": "Scanr is a SaaS platform that enables restaurants to create, manage and sell their menus online, with QR code generation and a dedicated portal for each business.",
+          "categoryLabel": "SaaS platform",
+          "status": "online"
+        }
+      },
+      "caseStudy": {
+        "fr": {
+          "context": "Les restaurants ont besoin de solutions digitales pour gérer leurs menus et offrir une expérience moderne aux clients.",
+          "problem": "Gestion manuelle des menus, manque de visibilité en ligne et expérience client limitée.",
+          "solution": "Plateforme centralisée permettant la création de menus, la génération de QR codes et la vente en ligne.",
+          "design": "Intervention UX : recommandations sur la structure des pages, amélioration des parcours utilisateurs et optimisation de l’accessibilité des menus.",
+          "results": "Expérience utilisateur plus fluide et meilleure accessibilité des services (aucune donnée chiffrée publique disponible)."
+        },
+        "en": {
+          "context": "Restaurants need digital tools to manage menus and provide a modern customer experience.",
+          "problem": "Manual menu management, low online visibility and limited customer experience.",
+          "solution": "Centralized platform for menu creation, QR code generation and online ordering.",
+          "design": "UX contribution: recommendations on page structure, user flows improvement and menu accessibility optimization.",
+          "results": "Smoother user experience and better service accessibility (no public metrics available)."
+        }
+      }
+    },
+    {
       "categoryColor": "yellow",
       "status": "completed",
       "id": "avis-client",
@@ -143,84 +413,6 @@
           "results": "Better campaign organization and simplified access to user feedback."
         }
       }
-    }
-  ],
-  "allProjects": [
-    {
-      "categoryColor": "blue",
-      "status": "completed",
-      "id": "dmk-exchange",
-      "name": "DMK Exchange",
-      "category": "fintech",
-      "image": "/assets/images/dmkexchange.png",
-      "figmaLink": "https://www.figma.com/proto/yumwWlSRi3QrPbk8clS727/DKM-Exchange?node-id=2008-4&viewport=-569%2C481%2C0.47&t=uUl5zRKoXmusQCen-1&scaling=min-zoom&content-scaling=fixed&page-id=2003%3A2",
-      "websiteLink": "",
-      "translations": {
-        "fr": {
-          "description": "DMK Exchange est une solution desktop développée sur mesure pour une entreprise spécialisée dans l’échange de monnaies FCFA et Naira afin de gérer efficacement les opérations internes.",
-          "categoryLabel": "Solution fintech",
-          "status": "privé"
-        },
-        "en": {
-          "description": "DMK Exchange is a custom desktop solution designed for a company specialized in FCFA and Naira currency exchange operations.",
-          "categoryLabel": "Fintech solution",
-          "status": "private"
-        }
-      },
-      "caseStudy": {
-        "fr": {
-          "context": "L’entreprise avait besoin d’un outil interne adapté à ses processus métier spécifiques.",
-          "problem": "Gestion manuelle complexe des opérations de change et manque d’outils adaptés.",
-          "solution": "Création d’une application desktop locale répondant aux besoins opérationnels du client.",
-          "design": "Conception UX/UI centrée sur l’efficacité opérationnelle, la rapidité d’exécution et la clarté des interfaces.",
-          "results": "Amélioration de l’organisation des opérations et meilleure efficacité de traitement."
-        },
-        "en": {
-          "context": "The company needed an internal tool tailored to its operational workflow.",
-          "problem": "Complex manual handling of exchange operations and lack of suitable tools.",
-          "solution": "Development of a local desktop application matching the client’s operational requirements.",
-          "design": "UX/UI design focused on operational efficiency, execution speed and interface clarity.",
-          "results": "Improved organization and operational efficiency."
-        }
-      }
-    },
-    {
-      "categoryColor": "green",
-      "status": "completed",
-      "id": "scanr",
-      "name": "SCANR",
-      "category": "saas-platform",
-      "image": "/assets/images/scanrsite.png",
-      "figmaLink": "",
-      "websiteLink": "https://scanr.site/",
-      "translations": {
-        "fr": {
-          "description": "Scanr est une plateforme SaaS qui permet aux restaurants de créer, gérer et vendre leurs menus en ligne, avec génération de QR codes et portail dédié à chaque établissement.",
-          "categoryLabel": "Plateforme SaaS",
-          "status": "en ligne"
-        },
-        "en": {
-          "description": "Scanr is a SaaS platform that enables restaurants to create, manage and sell their menus online, with QR code generation and a dedicated portal for each business.",
-          "categoryLabel": "SaaS platform",
-          "status": "online"
-        }
-      },
-      "caseStudy": {
-        "fr": {
-          "context": "Les restaurants ont besoin de solutions digitales pour gérer leurs menus et offrir une expérience moderne aux clients.",
-          "problem": "Gestion manuelle des menus, manque de visibilité en ligne et expérience client limitée.",
-          "solution": "Plateforme centralisée permettant la création de menus, la génération de QR codes et la vente en ligne.",
-          "design": "Intervention UX : recommandations sur la structure des pages, amélioration des parcours utilisateurs et optimisation de l’accessibilité des menus.",
-          "results": "Expérience utilisateur plus fluide et meilleure accessibilité des services (aucune donnée chiffrée publique disponible)."
-        },
-        "en": {
-          "context": "Restaurants need digital tools to manage menus and provide a modern customer experience.",
-          "problem": "Manual menu management, low online visibility and limited customer experience.",
-          "solution": "Centralized platform for menu creation, QR code generation and online ordering.",
-          "design": "UX contribution: recommendations on page structure, user flows improvement and menu accessibility optimization.",
-          "results": "Smoother user experience and better service accessibility (no public metrics available)."
-        }
-      }
     },
     {
       "categoryColor": "blue",
@@ -256,7 +448,7 @@
           "problem": "Scattered information and a weak journey for prospects.",
           "solution": "Content architecture, visual hierarchy and a simpler contact flow.",
           "design": "Figma mockups, reusable components, responsive adaptation.",
-          "results": "Clearer journey and stronger expertise positioning—add your metrics."
+          "results": "Clearer journey and stronger expertise positioning."
         }
       }
     },
@@ -321,14 +513,14 @@
       },
       "caseStudy": {
         "fr": {
-          "context": "Landing pour une app éducative — conversion vers l’abonnement.",
+          "context": "Landing page pour une app éducative, pensée pour convertir vers l’abonnement.",
           "problem": "Message valeur peu immédiat au-dessus de la ligne de flottaison.",
           "solution": "Storytelling produit, preuves sociales, CTA répétés sans agresser.",
           "design": "Sections modulaires, illustration cohérente avec la marque.",
           "results": "Meilleure lisibilité de l’offre (à mesurer côté analytics)."
         },
         "en": {
-          "context": "Landing page for an educational app—subscription conversion.",
+          "context": "Landing page for an educational app, built to convert to subscription.",
           "problem": "Value proposition not immediate enough above the fold.",
           "solution": "Product storytelling, social proof, repeated CTAs without noise.",
           "design": "Modular sections, brand-consistent visuals.",
@@ -359,7 +551,7 @@
       },
       "caseStudy": {
         "fr": {
-          "context": "E-commerce agroalimentaire pour des jus d’ananas — commande en ligne.",
+          "context": "E-commerce agroalimentaire pour des jus d’ananas, avec commande en ligne.",
           "problem": "Mettre en valeur le produit, la marque et le tunnel d’achat sans surcharger la page.",
           "solution": "Grille produit claire, fiches détaillées, CTA de commande visibles.",
           "design": "UI fraîche alignée sur l’univers naturel, responsive e-commerce.",
@@ -370,7 +562,7 @@
           "problem": "Showcase product, brand and checkout flow without cluttering the page.",
           "solution": "Clear product grid, detailed pages, visible purchase CTAs.",
           "design": "Fresh UI aligned with a natural brand, responsive e-commerce.",
-          "results": "Simpler purchase path and stronger product image—tune with your analytics."
+          "results": "Simpler purchase path and stronger product image."
         }
       }
     },
@@ -473,7 +665,7 @@
       },
       "caseStudy": {
         "fr": {
-          "context": "App mobile — mise en relation voyageurs / expéditeurs.",
+          "context": "App mobile de mise en relation voyageurs / expéditeurs.",
           "problem": "Parcours d’offre et de recherche à rendre fluide sur petit écran.",
           "solution": "Écrans priorisés, états vides, feedback utilisateur.",
           "design": "Prototype navigable, composants mobiles, accessibilité de base.",
@@ -553,14 +745,14 @@
           "problem": "Expliquer l’offre d’abonnement et le dépôt de titres sans complexifier l’interface.",
           "solution": "Onboarding artiste, présentation des formules, suivi de campagne simplifié.",
           "design": "Identité dynamique « musique », parcours mobile-first pour les créateurs.",
-          "results": "Compréhension de l’offre améliorée — à valider en production."
+          "results": "Compréhension de l’offre améliorée."
         },
         "en": {
           "context": "Music promotion platform for emerging artists and partner radios.",
           "problem": "Explain subscription and track upload without a heavy UI.",
           "solution": "Artist onboarding, plan presentation, simplified campaign tracking.",
           "design": "Dynamic music identity, mobile-first flows for creators.",
-          "results": "Clearer offer understanding—to validate in production."
+          "results": "Clearer offer understanding."
         }
       }
     },
@@ -598,7 +790,7 @@
           "problem": "Reassure users on a sensitive topic with clear legal steps.",
           "solution": "Case-based flows, educational content, visible forms and CTAs.",
           "design": "Sober, credible tone and strong hierarchy for long-form reading.",
-          "results": "Better user guidance in their steps—refine with real feedback."
+          "results": "Better user guidance in their steps."
         }
       }
     },
@@ -821,7 +1013,7 @@
         },
         "en": {
           "context": "Smart notebook with AI-assisted structuring (in design).",
-          "problem": "Avoid cognitive overload—AI should assist without imposing.",
+          "problem": "Avoid cognitive overload: AI should assist without imposing.",
           "solution": "Clear input areas, subtle suggestions, block history.",
           "design": "Minimal UI focused on typography and note hierarchy.",
           "results": "Mocks ready for user testing on AI value."

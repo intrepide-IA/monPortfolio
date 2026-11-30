@@ -13,16 +13,16 @@
     <link rel="apple-touch-icon" href="./assets/images/favicon.png" />
 
     <!-- Title : même nom fort que la home pour la marque personnelle -->
-    <title>Imdad ADENON — Portfolio développeur | Frontend web & mobile (Cotonou)</title>
+    <title>Imdad ADENON | Portfolio développeur | Frontend web & mobile (Cotonou)</title>
 
     <!-- Meta Tags de base -->
     <meta
       name="title"
-      content="Imdad ADENON — Portfolio développeur | Frontend web & mobile"
+      content="Imdad ADENON | Portfolio développeur | Frontend web & mobile"
     />
     <meta
       name="description"
-      content="Imdad ADENON — portfolio développeur officiel. Frontend web & mobile : React, Flutter, Laravel. Projets, études de cas & contact — Cotonou, Bénin."
+      content="Imdad ADENON, portfolio développeur officiel. Frontend web & mobile : React, Flutter, Laravel. Projets, études de cas & contact. Cotonou, Bénin."
     />
     <meta
       name="keywords"
@@ -34,14 +34,14 @@
     <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://imdadadenon.vercel.app/developer" />
-    <meta property="og:site_name" content="Imdad ADENON — Portfolio" />
+    <meta property="og:site_name" content="Imdad ADENON | Portfolio" />
     <meta
       property="og:title"
-      content="Imdad ADENON — Portfolio développeur | Frontend web & mobile"
+      content="Imdad ADENON | Portfolio développeur | Frontend web & mobile"
     />
     <meta
       property="og:description"
-      content="Imdad ADENON — portfolio développeur. Web & mobile : React, Flutter, Laravel. Projets & études de cas — Cotonou, Bénin."
+      content="Imdad ADENON, portfolio développeur. Web & mobile : React, Flutter, Laravel. Projets & études de cas. Cotonou, Bénin."
     />
     <meta
       property="og:image"
@@ -68,11 +68,11 @@
     <meta name="twitter:creator" content="@imdadadenon" />
     <meta
       name="twitter:title"
-      content="Imdad ADENON — Portfolio développeur | Frontend"
+      content="Imdad ADENON | Portfolio développeur | Frontend"
     />
     <meta
       name="twitter:description"
-      content="Portfolio développeur d’Imdad ADENON — web & mobile, React, Flutter. Cotonou, Bénin."
+      content="Portfolio développeur d’Imdad ADENON : web & mobile, React, Flutter. Cotonou, Bénin."
     />
     <meta
       name="twitter:image"
@@ -93,8 +93,8 @@
         "@type": "WebPage",
         "@id": "https://imdadadenon.vercel.app/developer#webpage",
         "url": "https://imdadadenon.vercel.app/developer",
-        "name": "Imdad ADENON — Portfolio développeur frontend",
-        "description": "Portfolio développeur d’Imdad ADENON : React, Flutter, Laravel, applications web et mobile — Cotonou, Bénin.",
+        "name": "Imdad ADENON | Portfolio développeur frontend",
+        "description": "Portfolio développeur d’Imdad ADENON : React, Flutter, Laravel, applications web et mobile, à Cotonou (Bénin).",
         "isPartOf": { "@id": "https://imdadadenon.vercel.app/#website" },
         "about": { "@id": "https://imdadadenon.vercel.app/#person" },
         "primaryImageOfPage": {
@@ -105,7 +105,7 @@
     </script>
 
     <!-- Scripts externes -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind compilé : npm run build:css -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
@@ -115,6 +115,7 @@
 
     <!-- Styles personnalisés -->
     <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/tailwind.css" />
   </head>
 
   <body>
@@ -483,7 +484,7 @@
                   </div>
                   <div class="ml-3">
                     <p class="text-gray-300" data-i18n="exp-1">
-                      Plus de 1 an d'expérience en développement web et mobile
+                      Plus de 3 ans d'expérience en développement web et mobile
                       frontend.
                     </p>
                   </div>
@@ -515,8 +516,8 @@
                   </div>
                   <div class="ml-3">
                     <p class="text-gray-300" data-i18n="exp-3">
-                      Plus de 25 projets frontend développés pour des clients et
-                      entreprises.
+                      10 projets web et mobile développés, pour des clients et
+                      pour mes propres produits.
                     </p>
                   </div>
                 </div>
@@ -723,6 +724,14 @@
     </section>
 
     <!-- ========== QUI SUIS-JE ? ========== -->
+    <!-- Offres développement (site-content.json → offers.dev) -->
+    <section
+      id="offres"
+      class="py-20 relative overflow-hidden px-4 border-t border-gray-800/80"
+    >
+      <div id="offers-section" data-profile="dev"></div>
+    </section>
+
     <section class="py-20 relative overflow-hidden px-4">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div
@@ -744,7 +753,7 @@
                   class="text-4xl font-bold gradient-text-dev mb-2 tech-font"
                   data-i18n="exp-years"
                 >
-                  1+ ans
+                  3+ ans
                 </div>
                 <p class="text-gray-400" data-i18n="exp-years-desc">
                   Expérience en développement web et mobile
@@ -1029,7 +1038,7 @@
                   <i class="fab fa-facebook"></i>
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/imdad-adenon-304975275"
+                  href="https://www.linkedin.com/in/imdad-adenon-65b6a2447/"
                   target="_blank"
                   class="w-10 h-10 bg-gray-800 hover:bg-purple-400 rounded-full flex items-center justify-center transition-all duration-300"
                 >
@@ -1081,7 +1090,7 @@
                 <i class="fab fa-facebook"></i>
               </a>
               <a
-                href="https://www.linkedin.com/in/imdad-adenon-304975275"
+                href="https://www.linkedin.com/in/imdad-adenon-65b6a2447/"
                 target="_blank"
                 class="text-gray-400 hover:text-purple-400 transition-colors duration-300 text-lg"
               >
@@ -1243,7 +1252,9 @@
 
     <!-- Charger les modules dans l'ordre -->
     <script src="./js/translation_dev.js"></script>
+    <script src="./js/pagination.js"></script>
     <script src="./js/projects-manager-dev.js"></script>
+    <script src="./js/offers.js"></script>
     <script src="./js/three-animations-dev.js"></script>
     <script src="./js/form-handler.js"></script>
     <script src="./js/main.js"></script>

@@ -26,11 +26,11 @@ const translations = {
     "about-text":
       "Passionné par la technologie et le développement web depuis mon plus jeune âge, je suis un développeur frontend motivé par la création d'expériences utilisateur exceptionnelles. Ma spécialité réside dans la transformation de concepts en applications performantes et intuitives sur web et mobile, en combinant design réfléchi et code de qualité.",
     "exp-1":
-      "Plus de 1 an d'expérience en développement web et mobile frontend.",
+      "Plus de 3 ans d'expérience en développement web et mobile frontend.",
     "exp-2":
       "Diplômé en Système Informatique & logiciel à l'UATM Gasa-Formation du Bénin.",
     "exp-3":
-      "Plus de 5 projets frontend développés pour des clients et entreprises.",
+      "10 projets web et mobile développés, pour des clients et pour mes propres produits.",
     "journey-title": "Mon Parcours",
     "job-1": "Lead Développeur Frontend web et mobile",
     "job-1-company": "Niyi expertise",
@@ -55,7 +55,7 @@ const translations = {
     "who-am-i": "Qui suis-je ?",
     "who-desc":
       "Développeur Frontend passionné par la création d'applications web et mobile performantes, modernes et faciles à utiliser.",
-    "exp-years": "1+ ans",
+    "exp-years": "3+ ans",
     "exp-years-desc": "Expérience en développement web et mobile",
     "exp-technologies": "Fullstack",
     "exp-technologies-desc":
@@ -126,11 +126,11 @@ const translations = {
     "about-text":
       "Passionate about technology and web development since a young age, I'm a frontend developer motivated by creating exceptional user experiences. My specialty lies in transforming concepts into performant and intuitive applications on web and mobile, combining thoughtful design with quality code.",
     "exp-1":
-      "Over 1 year of experience in frontend web and mobile development.",
+      "Over 3 years of experience in frontend web and mobile development.",
     "exp-2":
       "Graduated in Computer Systems & Software from UATM Gasa-Formation in Benin.",
     "exp-3":
-      "Over 25 frontend projects developed for various clients and companies.",
+      "10 web and mobile projects built, for clients and for my own products.",
     "journey-title": "My Journey",
     "job-1": "Lead Frontend Developer web and mobile",
     "job-1-company": "Niyi expertise",
@@ -155,7 +155,7 @@ const translations = {
     "who-am-i": "Who am I?",
     "who-desc":
       "Frontend Developer passionate about creating performant, modern and user-friendly web and mobile applications.",
-    "exp-years": "1+ years",
+    "exp-years": "3+ years",
     "exp-years-desc": "Experience in web and mobile development",
     "exp-technologies": "Fullstack",
     "exp-technologies-desc":
@@ -242,6 +242,9 @@ class TranslationManager {
 
       // Mettre à jour les options du formulaire
       this.updateFormOptions();
+
+      // Offres (js/offers.js)
+      if (typeof window.renderOffers === "function") window.renderOffers();
     }
   }
 

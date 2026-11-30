@@ -1,7 +1,7 @@
 {
   "name": "La Boussole BTP",
-  "featured": true,
-  "order": 30,
+  "featured": false,
+  "order": 100,
   "category": "web-application",
   "categoryColor": "blue",
   "image": "/assets/images/la-boussole-btp.png",

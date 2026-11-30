@@ -1,7 +1,7 @@
 {
   "name": "SUPRIZ",
   "featured": false,
-  "order": 40,
+  "order": 110,
   "category": "event-platform",
   "categoryColor": "pink",
   "image": "/assets/images/supriz.png",

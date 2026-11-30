@@ -1,7 +1,7 @@
 {
   "name": "KILOFREE",
   "featured": false,
-  "order": 90,
+  "order": 160,
   "category": "mobile-application",
   "categoryColor": "green",
   "image": "/assets/images/kilofree.png",
@@ -22,7 +22,7 @@
   },
   "caseStudy": {
     "fr": {
-      "context": "App mobile — mise en relation voyageurs / expéditeurs.",
+      "context": "App mobile de mise en relation voyageurs / expéditeurs.",
       "problem": "Parcours d’offre et de recherche à rendre fluide sur petit écran.",
       "solution": "Écrans priorisés, états vides, feedback utilisateur.",
       "design": "Prototype navigable, composants mobiles, accessibilité de base.",

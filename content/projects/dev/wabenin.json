@@ -1,7 +1,7 @@
 {
   "name": "WABENIN",
   "featured": false,
-  "order": 20,
+  "order": 90,
   "category": "web-platform",
   "categoryColor": "purple",
   "image": "/assets/images/wabenin.png",

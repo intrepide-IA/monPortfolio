@@ -1,0 +1,57 @@
+{
+  "name": "OCD Live",
+  "featured": true,
+  "order": 10,
+  "category": "web-platform",
+  "categoryColor": "orange",
+  "image": "/assets/images/ocd-africa.jpg",
+  "demoLink": "https://ocdlive-africa.vercel.app/",
+  "githubLink": null,
+  "status": "online",
+  "impact": {
+    "fr": [
+      "Réservation d'un live TikTok en studio ou à distance en quelques clics",
+      "Site réalisé dans le cadre d'un challenge public"
+    ],
+    "en": [
+      "Booking a TikTok live session in the studio or remotely in a few clicks",
+      "Website built as part of a public challenge"
+    ]
+  },
+  "translations": {
+    "fr": {
+      "description": "Site que j'ai développé pour le challenge lancé par l'influenceur Bovann sur TikTok autour de son projet OCD Live : les vendeurs réservent un live pour présenter leurs produits, au studio à Lomé ou depuis chez eux.",
+      "categoryLabel": "Plateforme web",
+      "status": "En ligne",
+      "technologies": [
+        "Next.js",
+        "React"
+      ]
+    },
+    "en": {
+      "description": "Website I built for the challenge launched by TikTok influencer Bovann around his OCD Live project: sellers book a live session to present their products, at the studio in Lomé or from home.",
+      "categoryLabel": "Web platform",
+      "status": "Online",
+      "technologies": [
+        "Next.js",
+        "React"
+      ]
+    }
+  },
+  "caseStudy": {
+    "fr": {
+      "context": "OCD Live aide les vendeurs à présenter leurs produits en direct sur TikTok. L'influenceur Bovann a ouvert un challenge pour imaginer le site du projet.",
+      "problem": "Expliquer l'offre et amener le visiteur à réserver son live le plus vite possible.",
+      "solution": "Une page d'accueil centrée sur deux formats (présentiel au studio, à distance), avec packages, fonctionnement, FAQ et parcours de réservation.",
+      "design": "Next.js, mise en page responsive, appels à l'action visibles dès le premier écran.",
+      "results": "Site en ligne, proposé dans le cadre du challenge."
+    },
+    "en": {
+      "context": "OCD Live helps sellers present their products live on TikTok. Influencer Bovann opened a challenge to design the project's website.",
+      "problem": "Explaining the offer and getting visitors to book their live session as quickly as possible.",
+      "solution": "A home page built around two formats (in the studio, remote), with packages, how it works, FAQ and a booking flow.",
+      "design": "Next.js, responsive layout, calls to action visible from the first screen.",
+      "results": "Website live, submitted for the challenge."
+    }
+  }
+}

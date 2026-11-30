@@ -1,7 +1,7 @@
 {
   "name": "OKTOPUS",
   "featured": false,
-  "order": 180,
+  "order": 250,
   "category": "smart-note",
   "categoryColor": "purple",
   "image": "/assets/images/Oktopus.png",
@@ -30,7 +30,7 @@
     },
     "en": {
       "context": "Smart notebook with AI-assisted structuring (in design).",
-      "problem": "Avoid cognitive overload—AI should assist without imposing.",
+      "problem": "Avoid cognitive overload: AI should assist without imposing.",
       "solution": "Clear input areas, subtle suggestions, block history.",
       "design": "Minimal UI focused on typography and note hierarchy.",
       "results": "Mocks ready for user testing on AI value."

@@ -1,7 +1,7 @@
 {
   "name": "KOWO Web",
-  "featured": true,
-  "order": 10,
+  "featured": false,
+  "order": 60,
   "category": "admin-dashboard",
   "categoryColor": "purple",
   "image": "/assets/images/kowoweb.png",

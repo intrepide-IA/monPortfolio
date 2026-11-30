@@ -1,7 +1,7 @@
 {
   "name": "PROMORADIO",
   "featured": false,
-  "order": 110,
+  "order": 180,
   "category": "music-promotion",
   "categoryColor": "pink",
   "image": "/assets/images/promoradio.png",
@@ -26,14 +26,14 @@
       "problem": "Expliquer l’offre d’abonnement et le dépôt de titres sans complexifier l’interface.",
       "solution": "Onboarding artiste, présentation des formules, suivi de campagne simplifié.",
       "design": "Identité dynamique « musique », parcours mobile-first pour les créateurs.",
-      "results": "Compréhension de l’offre améliorée — à valider en production."
+      "results": "Compréhension de l’offre améliorée."
     },
     "en": {
       "context": "Music promotion platform for emerging artists and partner radios.",
       "problem": "Explain subscription and track upload without a heavy UI.",
       "solution": "Artist onboarding, plan presentation, simplified campaign tracking.",
       "design": "Dynamic music identity, mobile-first flows for creators.",
-      "results": "Clearer offer understanding—to validate in production."
+      "results": "Clearer offer understanding."
     }
   }
 }

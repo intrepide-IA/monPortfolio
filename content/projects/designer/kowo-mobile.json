@@ -1,7 +1,7 @@
 {
   "name": "KOWO Mobile",
-  "featured": true,
-  "order": 20,
+  "featured": false,
+  "order": 70,
   "category": "fintech-mobile",
   "categoryColor": "orange",
   "image": "/assets/images/kowomobile.png",

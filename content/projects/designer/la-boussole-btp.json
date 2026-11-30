@@ -1,7 +1,7 @@
 {
   "name": "LA BOUSSOLE BTP",
   "featured": false,
-  "order": 30,
+  "order": 100,
   "category": "corporate-website",
   "categoryColor": "blue",
   "image": "/assets/images/la-boussole-btp.png",
@@ -33,7 +33,7 @@
       "problem": "Scattered information and a weak journey for prospects.",
       "solution": "Content architecture, visual hierarchy and a simpler contact flow.",
       "design": "Figma mockups, reusable components, responsive adaptation.",
-      "results": "Clearer journey and stronger expertise positioning—add your metrics."
+      "results": "Clearer journey and stronger expertise positioning."
     }
   }
 }
