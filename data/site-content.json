@@ -282,12 +282,12 @@
     "fr": {
       "cta": "Choisir cette offre",
       "popular": "Le plus demandé",
-      "note": "Tarifs indicatifs, ajustés après un premier échange sur votre besoin."
+      "note": "Tarifs indicatifs, confirmés après un premier échange. Nom de domaine et hébergement non inclus."
     },
     "en": {
       "cta": "Choose this offer",
       "popular": "Most requested",
-      "note": "Indicative prices, adjusted after a first conversation about your needs."
+      "note": "Indicative prices, confirmed after a first conversation. Domain name and hosting not included."
     },
     "design": {
       "fr": {
@@ -302,58 +302,58 @@
         {
           "highlight": false,
           "price": {
-            "fr": "À partir de 150 €",
-            "en": "From €150"
+            "fr": "À partir de 120 €",
+            "en": "From €120"
           },
           "fr": {
-            "title": "Maquette de landing page",
-            "desc": "La maquette d'une page unique pour présenter une offre, un produit ou un événement.",
+            "title": "Landing page",
+            "desc": "Pour lancer un produit, un événement ou une offre avec une page claire qui donne envie d'agir.",
             "features": [
               "Maquette Figma desktop et mobile",
-              "Structure de page pensée pour la conversion",
-              "Prototype cliquable",
-              "Deux séries de modifications",
-              "Fichiers prêts pour le développeur"
+              "Structure pensée pour la conversion",
+              "Mise en page de vos textes",
+              "2 séries de modifications",
+              "Livraison en 3 à 5 jours"
             ]
           },
           "en": {
-            "title": "Landing page design",
-            "desc": "The design of a single page to present an offer, a product or an event.",
+            "title": "Landing page",
+            "desc": "To launch a product, an event or an offer with a clear page that makes people act.",
             "features": [
               "Figma design for desktop and mobile",
-              "Page structure built for conversion",
-              "Clickable prototype",
-              "Two rounds of revisions",
-              "Developer-ready files"
+              "Structure built for conversion",
+              "Layout of your copy",
+              "2 rounds of revisions",
+              "Delivered in 3 to 5 days"
             ]
           }
         },
         {
           "highlight": true,
           "price": {
-            "fr": "À partir de 400 €",
-            "en": "From €400"
+            "fr": "À partir de 350 €",
+            "en": "From €350"
           },
           "fr": {
-            "title": "Maquettes site ou application",
-            "desc": "Les maquettes d'un site vitrine ou d'une application, avec les parcours principaux.",
+            "title": "Site vitrine",
+            "desc": "Pour une PME, un hôtel, un cabinet ou une association qui veut présenter son activité avec une image professionnelle.",
             "features": [
-              "Jusqu'à 6 pages ou écrans",
-              "Parcours utilisateurs",
-              "Charte UI : couleurs, typographies, composants",
-              "Versions desktop et mobile",
-              "Prototype interactif et passation aux développeurs"
+              "Maquettes desktop et mobile",
+              "Guide de style : couleurs, typographies, boutons",
+              "Prototype cliquable",
+              "3 séries de modifications",
+              "Fichiers prêts pour le développeur"
             ]
           },
           "en": {
-            "title": "Website or app design",
-            "desc": "The design of a business website or an app, including the main user journeys.",
+            "title": "Business website",
+            "desc": "For a small business, hotel, firm or association that wants to present its activity with a professional image.",
             "features": [
-              "Up to 6 pages or screens",
-              "User journeys",
-              "UI kit: colours, typography, components",
-              "Desktop and mobile versions",
-              "Interactive prototype and developer handoff"
+              "Desktop and mobile designs",
+              "Style guide: colours, typography, buttons",
+              "Clickable prototype",
+              "3 rounds of revisions",
+              "Developer-ready files"
             ]
           }
         },
@@ -364,25 +364,25 @@
             "en": "Custom quote"
           },
           "fr": {
-            "title": "Produit sur mesure",
-            "desc": "SaaS, application mobile, dashboard ou administration : un produit conçu de bout en bout.",
+            "title": "Application web ou mobile",
+            "desc": "Pour une startup ou un produit numérique : une application conçue de bout en bout, de l'idée aux écrans finaux.",
             "features": [
-              "Ateliers de cadrage et parcours utilisateurs",
-              "Wireframes puis maquettes haute fidélité",
-              "Design system complet",
-              "Maquettes web, mobile et administration",
-              "Suivi avec l'équipe de développement"
+              "Parcours utilisateurs et wireframes",
+              "Écrans haute fidélité",
+              "Design system",
+              "Prototype interactif",
+              "Passation et suivi avec les développeurs"
             ]
           },
           "en": {
-            "title": "Custom product",
-            "desc": "SaaS, mobile app, dashboard or back office: a product designed end to end.",
+            "title": "Web or mobile app",
+            "desc": "For a startup or a digital product: an app designed end to end, from the idea to the final screens.",
             "features": [
-              "Scoping workshops and user journeys",
-              "Wireframes, then high-fidelity designs",
-              "Complete design system",
-              "Web, mobile and back office designs",
-              "Follow-up with the development team"
+              "User journeys and wireframes",
+              "High-fidelity screens",
+              "Design system",
+              "Interactive prototype",
+              "Handoff and follow-up with developers"
             ]
           }
         }
@@ -406,53 +406,53 @@
           },
           "fr": {
             "title": "Landing page",
-            "desc": "Le développement d'une page unique, à partir de votre maquette ou d'une mise en page simple.",
+            "desc": "Une page en ligne rapidement, à partir de votre maquette ou d'une mise en page simple.",
             "features": [
               "Intégration responsive mobile et desktop",
               "Formulaire de contact ou lien WhatsApp",
-              "Optimisation SEO de base",
-              "Performances et images optimisées",
-              "Mise en ligne"
+              "SEO de base",
+              "Mise en ligne",
+              "Livraison en 5 à 7 jours"
             ]
           },
           "en": {
             "title": "Landing page",
-            "desc": "Building a single page, from your design or a simple layout.",
+            "desc": "A page online quickly, from your design or a simple layout.",
             "features": [
               "Responsive build for mobile and desktop",
               "Contact form or WhatsApp link",
               "Basic SEO",
-              "Optimised performance and images",
-              "Go-live"
+              "Go-live",
+              "Delivered in 5 to 7 days"
             ]
           }
         },
         {
           "highlight": true,
           "price": {
-            "fr": "À partir de 450 €",
-            "en": "From €450"
+            "fr": "À partir de 500 €",
+            "en": "From €500"
           },
           "fr": {
             "title": "Site vitrine",
-            "desc": "Un site de plusieurs pages pour présenter votre activité, vos services et vos réalisations.",
+            "desc": "Un site complet pour présenter votre activité, vos services et vos réalisations.",
             "features": [
-              "Jusqu'à 6 pages",
-              "Développement React",
-              "Version bilingue possible",
-              "Espace d'administration simple pour vos contenus",
-              "Optimisation SEO et mise en ligne"
+              "Développement React, rapide et responsive",
+              "Contenus modifiables sans coder",
+              "Version bilingue FR/EN en option",
+              "SEO de base et statistiques de visites",
+              "Mise en ligne en 2 à 3 semaines"
             ]
           },
           "en": {
             "title": "Business website",
-            "desc": "A multi-page website to present your business, services and work.",
+            "desc": "A complete website to present your business, services and work.",
             "features": [
-              "Up to 6 pages",
-              "Built with React",
-              "Bilingual version available",
-              "Simple back office for your content",
-              "SEO and go-live"
+              "Fast, responsive React build",
+              "Content you can edit without code",
+              "Optional FR/EN bilingual version",
+              "Basic SEO and visitor analytics",
+              "Live in 2 to 3 weeks"
             ]
           }
         },
@@ -464,12 +464,12 @@
           },
           "fr": {
             "title": "Application web ou mobile",
-            "desc": "Plateforme web, application mobile ou administration, développée selon votre besoin.",
+            "desc": "Plateforme web, application mobile ou back-office, développée selon votre besoin.",
             "features": [
-              "React, Next.js, Flutter ou React Native",
-              "Connexion à votre API",
+              "Web : React ou Next.js",
+              "Mobile : React Native ou Flutter",
+              "Back-office et comptes utilisateurs",
               "Paiement Mobile Money et notifications",
-              "Tests sur mobile, tablette et desktop",
               "Déploiement et suivi"
             ]
           },
@@ -477,10 +477,10 @@
             "title": "Web or mobile app",
             "desc": "Web platform, mobile app or back office, built around your needs.",
             "features": [
-              "React, Next.js, Flutter or React Native",
-              "Connection to your API",
+              "Web: React or Next.js",
+              "Mobile: React Native or Flutter",
+              "Back office and user accounts",
               "Mobile Money payment and notifications",
-              "Testing on mobile, tablet and desktop",
               "Deployment and follow-up"
             ]
           }
